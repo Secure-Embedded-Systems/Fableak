@@ -1,0 +1,412 @@
+prjxray/chipdb per-class R,C timing table  (NOT an SPEF file)
+device: xc7a35tftg256-2   generator: prjxray   source: /tmp/xc7a35tftg256-2.bin
+NOTE: values are PER-CLASS (shared by every wire/PIP of that class), lumped, no coupling.
+units: prjxray integer-encoded R (ohm-ish) and C (fF-ish) from the .bba timing model.
+
+SUMMARY
+  wire_classes: 127 (126 with C>0)  C median=7536  mean=20283  min=1 max=194420
+  pip_classes : 268 (49 with C>0)  C median=8473  mean=8483  min=1 max=15097
+  total classes: 395
+
+================================================================
+WIRE CLASSES  (idx : resistance : capacitance)
+================================================================
+  w000 : R=0          C=0         
+  w001 : R=268920     C=60430     
+  w002 : R=268920     C=55660     
+  w003 : R=268920     C=64292     
+  w004 : R=0          C=24300     
+  w005 : R=0          C=22200     
+  w006 : R=0          C=25100     
+  w007 : R=0          C=22000     
+  w008 : R=0          C=23600     
+  w009 : R=0          C=8400      
+  w010 : R=0          C=24900     
+  w011 : R=0          C=28600     
+  w012 : R=0          C=30800     
+  w013 : R=0          C=18800     
+  w014 : R=0          C=11400     
+  w015 : R=0          C=29200     
+  w016 : R=0          C=31700     
+  w017 : R=0          C=33200     
+  w018 : R=0          C=16300     
+  w019 : R=0          C=50000     
+  w020 : R=12860      C=51040     
+  w021 : R=2800       C=13000     
+  w022 : R=0          C=1000      
+  w023 : R=5230       C=1000      
+  w024 : R=0          C=1111      
+  w025 : R=325400     C=83787     
+  w026 : R=325400     C=64544     
+  w027 : R=325400     C=89773     
+  w028 : R=15560      C=61760     
+  w029 : R=0          C=20000     
+  w030 : R=45632      C=4690      
+  w031 : R=79184      C=5564      
+  w032 : R=0          C=5682      
+  w033 : R=0          C=7955      
+  w034 : R=0          C=6818      
+  w035 : R=0          C=9091      
+  w036 : R=0          C=4545      
+  w037 : R=0          C=2484      
+  w038 : R=0          C=1665      
+  w039 : R=0          C=2273      
+  w040 : R=0          C=1136      
+  w041 : R=0          C=2417      
+  w042 : R=0          C=1268      
+  w043 : R=0          C=10227     
+  w044 : R=0          C=1980      
+  w045 : R=0          C=1398      
+  w046 : R=0          C=1964      
+  w047 : R=0          C=836       
+  w048 : R=0          C=1273      
+  w049 : R=87581      C=5469      
+  w050 : R=80091      C=5884      
+  w051 : R=79040      C=5065      
+  w052 : R=78932      C=5896      
+  w053 : R=51272      C=6105      
+  w054 : R=82696      C=5801      
+  w055 : R=52151      C=4690      
+  w056 : R=90496      C=5564      
+  w057 : R=100092     C=5469      
+  w058 : R=91532      C=5884      
+  w059 : R=90332      C=5065      
+  w060 : R=90208      C=5896      
+  w061 : R=58596      C=6105      
+  w062 : R=94510      C=5801      
+  w063 : R=0          C=28208     
+  w064 : R=0          C=12362     
+  w065 : R=0          C=17100     
+  w066 : R=317510     C=22067     
+  w067 : R=317510     C=18000     
+  w068 : R=317510     C=25000     
+  w069 : R=15190      C=60260     
+  w070 : R=0          C=7117      
+  w071 : R=0          C=856       
+  w072 : R=0          C=712       
+  w073 : R=0          C=9959      
+  w074 : R=0          C=857       
+  w075 : R=0          C=1039      
+  w076 : R=0          C=4460      
+  w077 : R=0          C=1713      
+  w078 : R=0          C=34000     
+  w079 : R=0          C=208       
+  w080 : R=39         C=623       
+  w081 : R=36         C=1039      
+  w082 : R=0          C=5507      
+  w083 : R=39         C=1039      
+  w084 : R=36         C=623       
+  w085 : R=0          C=3948      
+  w086 : R=0          C=499       
+  w087 : R=619        C=16624     
+  w088 : R=0          C=457       
+  w089 : R=619        C=12156     
+  w090 : R=0          C=395       
+  w091 : R=0          C=3221      
+  w092 : R=0          C=1766      
+  w093 : R=0          C=3117      
+  w094 : R=0          C=5195      
+  w095 : R=0          C=16312     
+  w096 : R=0          C=33        
+  w097 : R=0          C=57597     
+  w098 : R=0          C=45835     
+  w099 : R=0          C=31998     
+  w100 : R=47430      C=11000     
+  w101 : R=47430      C=11900     
+  w102 : R=2270       C=9000      
+  w103 : R=0          C=127700    
+  w104 : R=0          C=100       
+  w105 : R=0          C=109       
+  w106 : R=0          C=13000     
+  w107 : R=0          C=31166     
+  w108 : R=1          C=1         
+  w109 : R=0          C=29530     
+  w110 : R=154960     C=21478     
+  w111 : R=154960     C=22944     
+  w112 : R=154960     C=16660     
+  w113 : R=154960     C=17411     
+  w114 : R=1024400    C=150000    
+  w115 : R=48990      C=194420    
+  w116 : R=87290      C=4200      
+  w117 : R=4520       C=13120     
+  w118 : R=0          C=2000      
+  w119 : R=487600     C=64166     
+  w120 : R=487600     C=60227     
+  w121 : R=487600     C=73164     
+  w122 : R=23320      C=92540     
+  w123 : R=12110      C=1620      
+  w124 : R=580        C=2300      
+  w125 : R=43670      C=5840      
+  w126 : R=2090       C=8290      
+
+================================================================
+PIP CLASSES  (idx : buffered : min_ps : max_ps : R : C)
+================================================================
+  p000 : buf=1 min=57    max=186   R=1325892    C=5962      
+  p001 : buf=0 min=0     max=0     R=1          C=0         
+  p002 : buf=0 min=0     max=0     R=855937     C=0         
+  p003 : buf=0 min=0     max=0     R=0          C=0         
+  p004 : buf=1 min=10000 max=10000 R=0          C=0         
+  p005 : buf=0 min=0     max=0     R=860062     C=0         
+  p006 : buf=1 min=38    max=134   R=737319     C=0         
+  p007 : buf=1 min=0     max=0     R=0          C=0         
+  p008 : buf=1 min=106   max=338   R=0          C=0         
+  p009 : buf=1 min=105   max=312   R=424875     C=1111      
+  p010 : buf=0 min=0     max=0     R=237187     C=0         
+  p011 : buf=0 min=3     max=3     R=206250     C=0         
+  p012 : buf=0 min=18    max=58    R=0          C=1615      
+  p013 : buf=0 min=4709  max=5000  R=237187     C=0         
+  p014 : buf=0 min=0     max=0     R=240625     C=0         
+  p015 : buf=0 min=0     max=0     R=175312     C=0         
+  p016 : buf=0 min=1     max=11    R=0          C=0         
+  p017 : buf=0 min=0     max=0     R=1326187    C=0         
+  p018 : buf=0 min=172   max=516   R=0          C=0         
+  p019 : buf=0 min=170   max=507   R=0          C=0         
+  p020 : buf=0 min=107   max=344   R=0          C=0         
+  p021 : buf=0 min=86    max=284   R=0          C=0         
+  p022 : buf=0 min=33    max=112   R=0          C=0         
+  p023 : buf=0 min=2     max=5     R=0          C=0         
+  p024 : buf=0 min=0     max=0     R=1852976    C=0         
+  p025 : buf=0 min=0     max=0     R=1427937    C=0         
+  p026 : buf=0 min=0     max=0     R=1404562    C=0         
+  p027 : buf=0 min=171   max=518   R=0          C=0         
+  p028 : buf=0 min=170   max=506   R=0          C=0         
+  p029 : buf=0 min=109   max=349   R=0          C=0         
+  p030 : buf=0 min=86    max=282   R=0          C=0         
+  p031 : buf=0 min=34    max=116   R=0          C=0         
+  p032 : buf=0 min=1     max=2     R=0          C=0         
+  p033 : buf=0 min=0     max=0     R=1869345    C=0         
+  p034 : buf=0 min=0     max=0     R=1453375    C=0         
+  p035 : buf=0 min=173   max=517   R=0          C=0         
+  p036 : buf=0 min=171   max=507   R=0          C=0         
+  p037 : buf=0 min=110   max=351   R=0          C=0         
+  p038 : buf=0 min=87    max=281   R=0          C=0         
+  p039 : buf=0 min=33    max=114   R=0          C=0         
+  p040 : buf=0 min=0     max=0     R=1826785    C=0         
+  p041 : buf=0 min=0     max=0     R=687500     C=0         
+  p042 : buf=0 min=0     max=0     R=1408000    C=0         
+  p043 : buf=0 min=174   max=522   R=0          C=0         
+  p044 : buf=0 min=171   max=509   R=0          C=0         
+  p045 : buf=0 min=109   max=346   R=0          C=0         
+  p046 : buf=0 min=88    max=284   R=0          C=0         
+  p047 : buf=0 min=33    max=113   R=0          C=0         
+  p048 : buf=0 min=3     max=5     R=0          C=0         
+  p049 : buf=0 min=0     max=0     R=1463687    C=0         
+  p050 : buf=0 min=180   max=531   R=0          C=0         
+  p051 : buf=0 min=174   max=512   R=0          C=0         
+  p052 : buf=0 min=114   max=372   R=0          C=0         
+  p053 : buf=0 min=91    max=303   R=0          C=0         
+  p054 : buf=0 min=38    max=126   R=0          C=0         
+  p055 : buf=0 min=7     max=16    R=0          C=0         
+  p056 : buf=0 min=0     max=0     R=1833333    C=0         
+  p057 : buf=0 min=175   max=521   R=0          C=0         
+  p058 : buf=0 min=172   max=504   R=0          C=0         
+  p059 : buf=0 min=114   max=370   R=0          C=0         
+  p060 : buf=0 min=90    max=300   R=0          C=0         
+  p061 : buf=0 min=42    max=137   R=0          C=0         
+  p062 : buf=0 min=5     max=13    R=0          C=0         
+  p063 : buf=0 min=0     max=0     R=1898809    C=0         
+  p064 : buf=0 min=0     max=0     R=1401125    C=0         
+  p065 : buf=0 min=176   max=521   R=0          C=0         
+  p066 : buf=0 min=172   max=506   R=0          C=0         
+  p067 : buf=0 min=113   max=368   R=0          C=0         
+  p068 : buf=0 min=89    max=300   R=0          C=0         
+  p069 : buf=0 min=40    max=133   R=0          C=0         
+  p070 : buf=0 min=5     max=12    R=0          C=0         
+  p071 : buf=0 min=0     max=0     R=1417625    C=0         
+  p072 : buf=0 min=145   max=540   R=0          C=0         
+  p073 : buf=0 min=141   max=520   R=0          C=0         
+  p074 : buf=0 min=88    max=377   R=0          C=0         
+  p075 : buf=0 min=73    max=317   R=0          C=0         
+  p076 : buf=0 min=31    max=137   R=0          C=0         
+  p077 : buf=0 min=3     max=22    R=0          C=0         
+  p078 : buf=0 min=0     max=0     R=1859523    C=0         
+  p079 : buf=0 min=1     max=1     R=0          C=0         
+  p080 : buf=1 min=68    max=191   R=0          C=0         
+  p081 : buf=1 min=26    max=96    R=0          C=0         
+  p082 : buf=1 min=20    max=72    R=0          C=0         
+  p083 : buf=1 min=64    max=228   R=0          C=0         
+  p084 : buf=1 min=153   max=308   R=0          C=0         
+  p085 : buf=1 min=16    max=52    R=0          C=0         
+  p086 : buf=1 min=119   max=398   R=0          C=0         
+  p087 : buf=1 min=152   max=665   R=0          C=0         
+  p088 : buf=1 min=100   max=424   R=0          C=0         
+  p089 : buf=1 min=20    max=127   R=0          C=0         
+  p090 : buf=1 min=100   max=341   R=0          C=0         
+  p091 : buf=1 min=168   max=302   R=0          C=0         
+  p092 : buf=0 min=5     max=14    R=983        C=0         
+  p093 : buf=1 min=0     max=0     R=412500     C=0         
+  p094 : buf=1 min=0     max=0     R=1506312    C=0         
+  p095 : buf=1 min=73    max=249   R=0          C=0         
+  p096 : buf=1 min=37    max=119   R=0          C=0         
+  p097 : buf=1 min=40    max=126   R=0          C=0         
+  p098 : buf=1 min=99    max=265   R=0          C=0         
+  p099 : buf=1 min=96    max=262   R=0          C=0         
+  p100 : buf=1 min=97    max=262   R=0          C=0         
+  p101 : buf=1 min=95    max=259   R=0          C=0         
+  p102 : buf=1 min=93    max=255   R=0          C=0         
+  p103 : buf=1 min=35    max=111   R=0          C=0         
+  p104 : buf=1 min=34    max=108   R=0          C=0         
+  p105 : buf=1 min=36    max=113   R=0          C=0         
+  p106 : buf=1 min=92    max=251   R=0          C=0         
+  p107 : buf=1 min=90    max=248   R=0          C=0         
+  p108 : buf=1 min=94    max=253   R=0          C=0         
+  p109 : buf=1 min=93    max=253   R=0          C=0         
+  p110 : buf=1 min=96    max=260   R=0          C=0         
+  p111 : buf=1 min=91    max=253   R=0          C=0         
+  p112 : buf=1 min=92    max=253   R=0          C=0         
+  p113 : buf=1 min=93    max=256   R=0          C=0         
+  p114 : buf=1 min=94    max=256   R=0          C=0         
+  p115 : buf=1 min=94    max=257   R=0          C=0         
+  p116 : buf=1 min=97    max=261   R=0          C=0         
+  p117 : buf=1 min=96    max=261   R=0          C=0         
+  p118 : buf=1 min=98    max=263   R=0          C=0         
+  p119 : buf=1 min=94    max=252   R=0          C=0         
+  p120 : buf=1 min=93    max=252   R=0          C=0         
+  p121 : buf=1 min=92    max=249   R=0          C=0         
+  p122 : buf=1 min=90    max=246   R=0          C=0         
+  p123 : buf=1 min=89    max=245   R=0          C=0         
+  p124 : buf=1 min=89    max=244   R=0          C=0         
+  p125 : buf=1 min=91    max=248   R=0          C=0         
+  p126 : buf=1 min=86    max=254   R=0          C=0         
+  p127 : buf=1 min=85    max=254   R=0          C=0         
+  p128 : buf=1 min=89    max=265   R=0          C=0         
+  p129 : buf=1 min=78    max=248   R=0          C=0         
+  p130 : buf=1 min=71    max=237   R=0          C=0         
+  p131 : buf=1 min=94    max=304   R=0          C=0         
+  p132 : buf=1 min=87    max=276   R=0          C=0         
+  p133 : buf=1 min=140   max=459   R=0          C=0         
+  p134 : buf=1 min=137   max=453   R=0          C=0         
+  p135 : buf=1 min=137   max=455   R=0          C=0         
+  p136 : buf=1 min=158   max=480   R=0          C=0         
+  p137 : buf=1 min=158   max=481   R=0          C=0         
+  p138 : buf=1 min=154   max=474   R=0          C=0         
+  p139 : buf=1 min=155   max=476   R=0          C=0         
+  p140 : buf=1 min=176   max=516   R=0          C=0         
+  p141 : buf=1 min=177   max=517   R=0          C=0         
+  p142 : buf=1 min=173   max=510   R=0          C=0         
+  p143 : buf=1 min=174   max=513   R=0          C=0         
+  p144 : buf=1 min=32    max=103   R=0          C=0         
+  p145 : buf=1 min=36    max=111   R=0          C=0         
+  p146 : buf=1 min=100   max=263   R=0          C=0         
+  p147 : buf=1 min=31    max=97    R=0          C=0         
+  p148 : buf=1 min=30    max=90    R=0          C=0         
+  p149 : buf=1 min=33    max=100   R=0          C=0         
+  p150 : buf=1 min=131   max=400   R=0          C=0         
+  p151 : buf=1 min=63    max=215   R=0          C=0         
+  p152 : buf=1 min=78    max=241   R=0          C=0         
+  p153 : buf=1 min=72    max=231   R=0          C=0         
+  p154 : buf=1 min=92    max=281   R=0          C=0         
+  p155 : buf=1 min=76    max=255   R=0          C=0         
+  p156 : buf=1 min=31    max=101   R=0          C=0         
+  p157 : buf=1 min=34    max=103   R=0          C=0         
+  p158 : buf=1 min=31    max=95    R=0          C=0         
+  p159 : buf=1 min=33    max=101   R=0          C=0         
+  p160 : buf=1 min=34    max=107   R=0          C=0         
+  p161 : buf=1 min=86    max=275   R=0          C=0         
+  p162 : buf=1 min=95    max=306   R=0          C=0         
+  p163 : buf=1 min=149   max=468   R=0          C=0         
+  p164 : buf=1 min=152   max=475   R=0          C=0         
+  p165 : buf=1 min=146   max=462   R=0          C=0         
+  p166 : buf=1 min=149   max=470   R=0          C=0         
+  p167 : buf=1 min=152   max=472   R=0          C=0         
+  p168 : buf=1 min=151   max=470   R=0          C=0         
+  p169 : buf=1 min=180   max=523   R=0          C=0         
+  p170 : buf=1 min=181   max=523   R=0          C=0         
+  p171 : buf=1 min=176   max=514   R=0          C=0         
+  p172 : buf=1 min=114   max=352   R=0          C=0         
+  p173 : buf=1 min=157   max=478   R=0          C=0         
+  p174 : buf=1 min=99    max=267   R=0          C=0         
+  p175 : buf=1 min=39    max=120   R=0          C=0         
+  p176 : buf=1 min=37    max=118   R=0          C=0         
+  p177 : buf=1 min=40    max=124   R=0          C=0         
+  p178 : buf=1 min=61    max=223   R=0          C=0         
+  p179 : buf=0 min=1     max=1     R=1712202    C=0         
+  p180 : buf=0 min=1     max=1     R=1337678    C=0         
+  p181 : buf=0 min=1     max=1     R=0          C=1         
+  p182 : buf=1 min=289   max=791   R=1040118    C=0         
+  p183 : buf=1 min=26    max=85    R=1040118    C=0         
+  p184 : buf=1 min=237   max=623   R=0          C=0         
+  p185 : buf=1 min=290   max=794   R=0          C=0         
+  p186 : buf=1 min=393   max=1104  R=0          C=0         
+  p187 : buf=1 min=228   max=593   R=0          C=0         
+  p188 : buf=1 min=393   max=1124  R=0          C=0         
+  p189 : buf=1 min=85    max=273   R=0          C=0         
+  p190 : buf=1 min=163   max=503   R=0          C=0         
+  p191 : buf=1 min=168   max=526   R=0          C=0         
+  p192 : buf=1 min=165   max=521   R=0          C=0         
+  p193 : buf=1 min=134   max=467   R=0          C=0         
+  p194 : buf=1 min=125   max=407   R=0          C=0         
+  p195 : buf=1 min=81    max=264   R=0          C=0         
+  p196 : buf=1 min=158   max=493   R=0          C=0         
+  p197 : buf=1 min=167   max=524   R=0          C=0         
+  p198 : buf=1 min=187   max=604   R=0          C=0         
+  p199 : buf=1 min=202   max=598   R=0          C=0         
+  p200 : buf=1 min=299   max=836   R=0          C=0         
+  p201 : buf=1 min=147   max=432   R=0          C=0         
+  p202 : buf=1 min=130   max=350   R=0          C=0         
+  p203 : buf=1 min=148   max=426   R=0          C=0         
+  p204 : buf=1 min=100   max=196   R=0          C=0         
+  p205 : buf=1 min=32    max=73    R=0          C=0         
+  p206 : buf=1 min=59    max=175   R=0          C=0         
+  p207 : buf=1 min=92    max=511   R=0          C=0         
+  p208 : buf=1 min=72    max=193   R=0          C=0         
+  p209 : buf=1 min=49    max=178   R=1476488    C=0         
+  p210 : buf=1 min=45    max=179   R=3489880    C=0         
+  p211 : buf=1 min=0     max=0     R=0          C=7570      
+  p212 : buf=1 min=38    max=138   R=1610714    C=7713      
+  p213 : buf=1 min=59    max=170   R=1643452    C=7485      
+  p214 : buf=1 min=50    max=189   R=3391666    C=6325      
+  p215 : buf=1 min=50    max=139   R=1185118    C=8473      
+  p216 : buf=1 min=57    max=165   R=1237500    C=9404      
+  p217 : buf=1 min=35    max=123   R=1162202    C=8429      
+  p218 : buf=1 min=36    max=124   R=1162202    C=8429      
+  p219 : buf=1 min=33    max=134   R=1185118    C=8473      
+  p220 : buf=1 min=62    max=176   R=1584523    C=9979      
+  p221 : buf=1 min=50    max=132   R=1185118    C=8473      
+  p222 : buf=1 min=67    max=180   R=1584523    C=9979      
+  p223 : buf=1 min=46    max=132   R=1162202    C=8429      
+  p224 : buf=1 min=33    max=138   R=1185118    C=8473      
+  p225 : buf=1 min=63    max=177   R=1584523    C=9979      
+  p226 : buf=1 min=44    max=131   R=1162202    C=8429      
+  p227 : buf=1 min=50    max=134   R=1185118    C=8473      
+  p228 : buf=1 min=70    max=189   R=1584523    C=9979      
+  p229 : buf=1 min=64    max=177   R=1584523    C=9979      
+  p230 : buf=1 min=35    max=124   R=1162202    C=8429      
+  p231 : buf=1 min=36    max=122   R=1162202    C=8429      
+  p232 : buf=1 min=59    max=167   R=1237500    C=9404      
+  p233 : buf=1 min=34    max=139   R=1185118    C=8473      
+  p234 : buf=1 min=50    max=133   R=1185118    C=8473      
+  p235 : buf=1 min=69    max=185   R=1584523    C=9979      
+  p236 : buf=1 min=46    max=131   R=1162202    C=8429      
+  p237 : buf=1 min=34    max=138   R=1185118    C=8473      
+  p238 : buf=1 min=64    max=179   R=1584523    C=9979      
+  p239 : buf=1 min=49    max=131   R=1185118    C=8473      
+  p240 : buf=1 min=71    max=189   R=1584523    C=9979      
+  p241 : buf=1 min=65    max=180   R=1584523    C=9979      
+  p242 : buf=1 min=108   max=301   R=756937     C=13478     
+  p243 : buf=1 min=58    max=175   R=1915178    C=15097     
+  p244 : buf=1 min=64    max=178   R=1584523    C=9979      
+  p245 : buf=1 min=62    max=175   R=1584523    C=9979      
+  p246 : buf=1 min=59    max=168   R=1237500    C=9404      
+  p247 : buf=1 min=33    max=137   R=1185118    C=8473      
+  p248 : buf=1 min=34    max=124   R=1162202    C=8429      
+  p249 : buf=1 min=52    max=143   R=1185118    C=8473      
+  p250 : buf=1 min=44    max=130   R=1162202    C=8429      
+  p251 : buf=1 min=47    max=140   R=1162202    C=8429      
+  p252 : buf=1 min=33    max=132   R=1185118    C=8473      
+  p253 : buf=1 min=34    max=123   R=1162202    C=8429      
+  p254 : buf=1 min=35    max=140   R=1185118    C=8473      
+  p255 : buf=1 min=52    max=142   R=1185118    C=8473      
+  p256 : buf=1 min=1     max=1     R=0          C=0         
+  p257 : buf=1 min=4     max=30    R=0          C=0         
+  p258 : buf=1 min=123   max=393   R=0          C=0         
+  p259 : buf=1 min=100   max=1156  R=0          C=0         
+  p260 : buf=1 min=350   max=1102  R=0          C=0         
+  p261 : buf=1 min=29    max=92    R=0          C=0         
+  p262 : buf=1 min=0     max=83    R=0          C=0         
+  p263 : buf=1 min=243   max=815   R=0          C=0         
+  p264 : buf=1 min=47    max=129   R=0          C=0         
+  p265 : buf=1 min=47    max=138   R=0          C=0         
+  p266 : buf=1 min=55    max=190   R=0          C=0         
+  p267 : buf=0 min=0     max=0     R=1375000    C=0         

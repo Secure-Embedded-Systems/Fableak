@@ -1,0 +1,69 @@
+
+=== 32 samples per cycle (3.0 MHz), 2000 traces, fit 1000 / test 1000 ===
+-- input L1
+   baseline, load-cycle estimate alone vs each sample: peak r -0.474 (min) 0.348 (max)
+   FIR held-out: R2 over window 0.007, peak |r| 0.474 at 0.06 cycles after load
+   RC1 held-out: R2 over window 0.004, peak |r| 0.474 at 0.06 cycles after load  tau [0.167] cycles, amp [-0.001]
+   RC2 held-out: R2 over window 0.006, peak |r| 0.474 at 0.06 cycles after load  tau [0.028 0.1  ] cycles, amp [ 0.003 -0.003]
+   FIR h: most negative tap -0.0012 at lag 0.03 cycles, most positive tap 0.0003 at lag 0.38 cycles, negative area -0.008, positive area 0.004
+   FIR h per quarter cycle: [-0.    -0.    -0.006  0.001  0.    -0.     0.     0.    -0.     0.     0.     0.    -0.     0.   ]
+-- input L3
+   baseline, load-cycle estimate alone vs each sample: peak r -0.374 (min) 0.290 (max)
+   FIR held-out: R2 over window 0.004, peak |r| 0.372 at 0.06 cycles after load
+   RC1 held-out: R2 over window 0.002, peak |r| 0.374 at 0.06 cycles after load  tau [0.167] cycles, amp [-0.]
+   RC2 held-out: R2 over window 0.003, peak |r| 0.374 at 0.06 cycles after load  tau [0.028 0.1  ] cycles, amp [ 0. -0.]
+   FIR h: most negative tap -0.0000 at lag 0.06 cycles, most positive tap 0.0000 at lag 0.44 cycles, negative area -0.000, positive area 0.000
+   FIR h per quarter cycle: [-0.  0. -0.  0.  0. -0.  0.  0.  0.  0.  0.  0.  0.  0.]
+-- input L1+L3
+   baseline, load-cycle estimate alone vs each sample: peak r -0.374 (min) 0.290 (max)
+   FIR held-out: R2 over window 0.004, peak |r| 0.372 at 0.06 cycles after load
+   RC1 held-out: R2 over window 0.002, peak |r| 0.374 at 0.06 cycles after load  tau [0.167] cycles, amp [-0.]
+   RC2 held-out: R2 over window 0.003, peak |r| 0.374 at 0.06 cycles after load  tau [0.028 0.1  ] cycles, amp [ 0. -0.]
+   FIR h: most negative tap -0.0000 at lag 0.06 cycles, most positive tap 0.0000 at lag 0.44 cycles, negative area -0.000, positive area 0.000
+   FIR h per quarter cycle: [-0.  0. -0.  0.  0. -0.  0.  0.  0.  0.  0.  0.  0.  0.]
+
+=== 64 samples per cycle (1.5 MHz), 2000 traces, fit 1000 / test 1000 ===
+-- input L1
+   baseline, load-cycle estimate alone vs each sample: peak r -0.480 (min) 0.333 (max)
+   FIR held-out: R2 over window 0.007, peak |r| 0.480 at 0.03 cycles after load
+   RC1 held-out: R2 over window 0.004, peak |r| 0.480 at 0.03 cycles after load  tau [0.085] cycles, amp [-0.001]
+   RC2 held-out: R2 over window 0.005, peak |r| 0.480 at 0.03 cycles after load  tau [0.02 0.1 ] cycles, amp [ 0.001 -0.001]
+   FIR h: most negative tap -0.0013 at lag 0.02 cycles, most positive tap 0.0003 at lag 0.20 cycles, negative area -0.007, positive area 0.004
+   FIR h per quarter cycle: [ 0.     0.    -0.005  0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.   ]
+-- input L3
+   baseline, load-cycle estimate alone vs each sample: peak r -0.378 (min) 0.262 (max)
+   FIR held-out: R2 over window 0.004, peak |r| 0.378 at 0.03 cycles after load
+   RC1 held-out: R2 over window 0.002, peak |r| 0.378 at 0.03 cycles after load  tau [0.1] cycles, amp [-0.]
+   RC2 held-out: R2 over window 0.003, peak |r| 0.378 at 0.03 cycles after load  tau [0.02 0.1 ] cycles, amp [ 0. -0.]
+   FIR h: most negative tap -0.0000 at lag 0.03 cycles, most positive tap 0.0000 at lag 0.22 cycles, negative area -0.000, positive area 0.000
+   FIR h per quarter cycle: [-0. -0. -0.  0.  0.  0. -0.  0.  0.  0. -0.  0.  0.  0.]
+-- input L1+L3
+   baseline, load-cycle estimate alone vs each sample: peak r -0.378 (min) 0.262 (max)
+   FIR held-out: R2 over window 0.004, peak |r| 0.378 at 0.03 cycles after load
+   RC1 held-out: R2 over window 0.002, peak |r| 0.378 at 0.03 cycles after load  tau [0.1] cycles, amp [-0.]
+   RC2 held-out: R2 over window 0.003, peak |r| 0.378 at 0.03 cycles after load  tau [0.02 0.1 ] cycles, amp [ 0. -0.]
+   FIR h: most negative tap -0.0000 at lag 0.03 cycles, most positive tap 0.0000 at lag 0.22 cycles, negative area -0.000, positive area 0.000
+   FIR h per quarter cycle: [-0. -0. -0.  0.  0.  0. -0.  0.  0.  0. -0.  0.  0.  0.]
+
+=== 16 samples per cycle (6.0 MHz), 2000 traces, fit 1000 / test 1000 ===
+-- input L1
+   baseline, load-cycle estimate alone vs each sample: peak r -0.516 (min) 0.356 (max)
+   FIR held-out: R2 over window 0.101, peak |r| 0.520 at 0.06 cycles after load
+   RC1 held-out: R2 over window 0.076, peak |r| 0.514 at 0.06 cycles after load  tau [0.256] cycles, amp [-0.001]
+   RC2 held-out: R2 over window 0.089, peak |r| 0.515 at 0.06 cycles after load  tau [0.102 0.117] cycles, amp [ 0.019 -0.02 ]
+   FIR h: most negative tap -0.0012 at lag 0.06 cycles, most positive tap 0.0003 at lag 0.75 cycles, negative area -0.007, positive area 0.002
+   FIR h per quarter cycle: [-0.    -0.    -0.004 -0.002  0.001  0.001  0.    -0.    -0.     0.     0.     0.     0.     0.   ]
+-- input L3
+   baseline, load-cycle estimate alone vs each sample: peak r -0.429 (min) 0.258 (max)
+   FIR held-out: R2 over window 0.074, peak |r| 0.435 at 0.06 cycles after load
+   RC1 held-out: R2 over window 0.061, peak |r| 0.427 at 0.06 cycles after load  tau [0.256] cycles, amp [-0.]
+   RC2 held-out: R2 over window 0.066, peak |r| 0.429 at 0.06 cycles after load  tau [0.102 0.117] cycles, amp [ 0. -0.]
+   FIR h: most negative tap -0.0000 at lag 0.06 cycles, most positive tap 0.0000 at lag 0.81 cycles, negative area -0.000, positive area 0.000
+   FIR h per quarter cycle: [-0.  0. -0. -0.  0.  0.  0. -0. -0.  0. -0. -0.  0.  0.]
+-- input L1+L3
+   baseline, load-cycle estimate alone vs each sample: peak r -0.429 (min) 0.258 (max)
+   FIR held-out: R2 over window 0.074, peak |r| 0.435 at 0.06 cycles after load
+   RC1 held-out: R2 over window 0.061, peak |r| 0.427 at 0.06 cycles after load  tau [0.256] cycles, amp [-0.]
+   RC2 held-out: R2 over window 0.066, peak |r| 0.429 at 0.06 cycles after load  tau [0.102 0.117] cycles, amp [ 0. -0.]
+   FIR h: most negative tap -0.0000 at lag 0.06 cycles, most positive tap 0.0000 at lag 0.81 cycles, negative area -0.000, positive area 0.000
+   FIR h per quarter cycle: [-0.  0. -0. -0.  0.  0.  0. -0. -0.  0. -0. -0.  0.  0.]

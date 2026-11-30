@@ -1,0 +1,12 @@
+N=2000 traces
+register bits                      state register                 cycles 9,10,11:   63.9   63.9   64.1  sample shares [1. 0. 0. 0.]
+register bits                      key register                   cycles 9,10,11:  126.0  134.0  124.0  sample shares [1. 0. 0. 0.]
+register bits                      ciphertext and other registers cycles 9,10,11:    2.0   16.0   66.9  sample shares [1. 0. 0. 0.]
+transitions (cell delays)          SubBytes                       cycles 9,10,11:  683.2  685.5  686.2  sample shares [1. 0. 0. 0.]
+transitions (cell delays)          ShiftRows and MixColumns       cycles 9,10,11:  305.5  262.2  297.8  sample shares [1. 0. 0. 0.]
+transitions (cell delays)          AddRoundKey                    cycles 9,10,11:  536.6  527.2  416.0  sample shares [1. 0. 0. 0.]
+transitions (cell delays)          key schedule                   cycles 9,10,11:  810.0  853.0  772.0  sample shares [1. 0. 0. 0.]
+transitions (interconnect delays)  SubBytes                       cycles 9,10,11: 1229.9 1232.7 1233.6  sample shares [1. 0. 0. 0.]
+transitions (interconnect delays)  ShiftRows and MixColumns       cycles 9,10,11:  485.3  368.2  521.2  sample shares [0.88 0.12 0.   0.  ]
+transitions (interconnect delays)  AddRoundKey                    cycles 9,10,11:  563.0  548.4  532.0  sample shares [0.83 0.17 0.   0.  ]
+transitions (interconnect delays)  key schedule                   cycles 9,10,11: 1074.0 1095.0  868.0  sample shares [0.81 0.19 0.   0.  ]

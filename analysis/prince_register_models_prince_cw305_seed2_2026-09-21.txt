@@ -1,0 +1,28 @@
+PRINCE cone N=1000; per-nibble CPA on the nibble's own four nets; models: whole-design L1 scalar, input-register nibble HD, four input bits, cell activity
+  r(input nibble HD, hypothesis) mean -0.000; r(L1, input nibble HD) mean 0.257
+
+  eta=0   trace                                nib@0 mean rank
+          L3 cone raw                          16/16      0.00
+          L2 cone raw                          16/16      0.00
+          L3 | L1 scalar, in-sample            16/16      0.00
+          L3 | input nibble HD, cross-fit      16/16      0.00
+          L3 | 4 input bits, cross-fit         16/16      0.00
+          L3 | 64 input bits, cross-fit        16/16      0.00
+          L3 | L2 same nibble, in-sample        0/16     15.00
+          L3 | L2 same nibble, cross-fit        0/16     15.00
+          L2 | input nibble HD, cross-fit      16/16      0.00
+          L2 | 4 input bits, cross-fit         16/16      0.00
+
+  eta=1   trace                                nib@0 mean rank
+          L3 cone raw                           4/16      6.19
+          L2 cone raw                          16/16      0.00
+          L3 | L1 scalar, in-sample             4/16      6.31
+          L3 | input nibble HD, cross-fit       4/16      7.06
+          L3 | 4 input bits, cross-fit          1/16      8.25
+          L3 | 64 input bits, cross-fit         2/16      8.00
+          L3 | L2 same nibble, in-sample        0/16     15.00
+          L3 | L2 same nibble, cross-fit        0/16     15.00
+          L2 | input nibble HD, cross-fit      16/16      0.00
+          L2 | 4 input bits, cross-fit         16/16      0.00
+
+wrote prince_register_models_prince_cw305_seed2_2026-09-21.json

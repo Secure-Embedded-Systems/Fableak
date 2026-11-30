@@ -1,0 +1,14 @@
+==========================================================================
+F. THE GLITCH STREAM SCORED ALONE -- PRINCE round-1 cone, N=1000
+   1000-permutation null on the mean |r| over 16 nibbles
+==========================================================================
+   annotation                mean r  mean |r|   null p95      nibbles
+   L2  cell annotation            -         -          -  no glitches
+   L3  routing annotation    -0.058     0.280      0.033          0/16
+   FULL cells + routing      -0.085     0.313      0.034          0/16
+
+   The dependence is real: mean |r| clears the permutation null by an
+   order of magnitude. It is also unusable against a transition-count
+   hypothesis: the per-nibble sign is inconsistent, so no nibble ranks
+   first. Glitches add leakage a detection test registers and variance
+   a recovery hypothesis leaves unused.

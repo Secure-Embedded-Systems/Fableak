@@ -1,0 +1,21 @@
+==============================================================================
+D. GLITCH CONTENT OF EACH ANNOTATION -- PRINCE, N=100 traces
+   evaluation cycle only; T = F + G exactly, by parity
+==============================================================================
+   annot.   scope        nets  sw/trace      %T>1      T/F      G/T
+   l2       cone           64      31.2      0.0%    1.000    0.000
+   l2       deep         9679    3336.6     85.5%    9.917    0.899
+   l2       design       9743    3367.8     84.7%    9.764    0.898
+   l2                gap widths: median 360 ps, quartiles 160/480 ps, p90 820 ps
+
+   l3       cone           64      44.5     37.6%    2.101    0.524
+   l3       deep         9679    3428.8     90.4%   14.282    0.930
+   l3       design       9743    3473.3     89.7%   14.073    0.929
+   l3                gap widths: median 740 ps, quartiles 400/1000 ps, p90 1160 ps
+
+   full     cone           64      44.1     36.1%    2.036    0.509
+   full     deep         9679    3439.4     91.4%   15.706    0.936
+   full     design       9743    3483.5     90.7%   15.472    0.935
+   full              gap widths: median 760 ps, quartiles 440/1010 ps, p90 1170 ps
+
+   wrote an_glitch_audit.npz

@@ -1,0 +1,79 @@
+PRINCE-P1, simulation, N = 1000, hypothesis = predicted transitions of the 4 round-1 S-box outputs of a nibble
+
+Recovered nibbles (rank 0) per set of observed nets
+observed nets                            cell delays            interconnect delays   
+S-box round 1, 4 nets of the nibble      16                      4  [0, 2, 9, 12]
+whitening in, 4 nets of the nibble        8                      0  []
+S-box round 1, all 64 nets               16                      2  [3, 12]
+M-layer round 1, all 64 nets              1                      7  [0, 1, 3, 7, 8, 9, 12]
+key addition round 1, all 64 nets         1                      2  [1, 7]
+round 1, all 256 nets                    15                      7  [0, 1, 2, 3, 7, 8, 12]
+S-box round 2, all 64 nets                0                      3  [1, 7, 8]
+all 2240 core nets                        1                      1  [13]
+
+Per nibble, S-box round 1 nets, interconnect delays
+nibble  rank   r true   func glitches r(gl,hyp) glitch sd  recovered
+     0     0   +0.761   2.01     0.50    +0.004      0.87        yes
+     1     6   +0.498   2.01     2.12    -0.075      1.53           
+     2     0   +0.592   2.01     1.40    +0.014      1.38        yes
+     3     1   +0.747   1.98     1.48    +0.359      1.47           
+     4     1   +0.786   1.96     0.98    +0.439      1.41           
+     5     9   +0.337   1.99     1.67    -0.334      1.47           
+     6     2   +0.732   2.01     0.72    +0.203      1.18           
+     7     3   +0.645   1.96     2.56    +0.295      1.95           
+     8    13   +0.065   2.02     2.92    -0.393      2.19           
+     9     0   +0.775   1.93     0.35    -0.084      0.76        yes
+    10    13   +0.053   1.99     2.59    -0.479      1.85           
+    11    15   +0.009   2.00     3.27    -0.497      1.99           
+    12     0   +0.791   2.02     1.20    +0.456      1.44        yes
+    13     9   +0.155   2.02     4.20    -0.351      2.06           
+    14     1   +0.481   1.99     3.28    +0.009      1.82           
+    15    13   -0.014   2.06     5.58    -0.496      2.05           
+recovered nibbles: mean glitches 0.86, glitch sd 1.11; not recovered: mean glitches 2.61, glitch sd 1.75
+correlation over the 16 nibbles between r of the correct key and mean glitches: -0.82
+
+Most transitions on average, S-box round 1 (interconnect delays)
+signal     net (site and output pin)            trans    cell    r(hyp)
+LS0_60     CLBLM_L_X32Y71_SLICE_X50Y71_DO5       2.52    0.53    +0.292
+LS0_31     CLBLM_R_X33Y76_SLICE_X53Y76_AO6       2.25    0.50    +0.470
+LS0_52     CLBLL_R_X31Y76_SLICE_X49Y76_AO5       2.13    0.49    +0.147
+LS0_47     CLBLM_L_X32Y83_SLICE_X50Y83_AO5       2.02    0.51    -0.147
+LS0_62     CLBLM_L_X32Y71_SLICE_X51Y71_CO6       1.76    0.50    -0.393
+LS0_61     CLBLM_L_X32Y71_SLICE_X50Y71_BO6       1.72    0.51    +0.126
+
+Most transitions on average, M-layer round 1 (interconnect delays)
+signal     net (site and output pin)            trans    cell    r(hyp)
+LM0_20     CLBLM_R_X29Y74_SLICE_X46Y74_DO6       3.32    0.49    -0.033
+LM0_60     CLBLM_R_X27Y74_SLICE_X42Y74_CO5       2.35    0.53    +0.041
+LM0_8      CLBLM_R_X27Y74_SLICE_X43Y74_AO6       2.31    0.52    -0.021
+LM0_18     CLBLM_L_X32Y83_SLICE_X50Y83_CO6       2.07    0.50    +0.009
+LM0_9      CLBLM_R_X29Y76_SLICE_X47Y76_DO6       2.06    0.51    +0.062
+LM0_16     CLBLL_R_X31Y85_SLICE_X48Y85_AO5       2.01    0.48    -0.012
+
+Most transitions on average, key addition round 1 (interconnect delays)
+signal     net (site and output pin)            trans    cell    r(hyp)
+LA0_9      CLBLM_R_X29Y76_SLICE_X47Y76_CO6       3.05    1.50    +0.060
+LA0_18     CLBLM_L_X32Y83_SLICE_X50Y83_DO5       2.97    1.50    +0.010
+LA0_60     CLBLM_R_X27Y75_SLICE_X42Y75_AO6       2.56    1.52    +0.042
+LA0_44     CLBLL_R_X31Y77_SLICE_X49Y77_BO5       2.09    1.51    +0.029
+LA0_8      CLBLM_R_X27Y76_SLICE_X43Y76_DO5       2.09    0.52    -0.008
+LA0_62     CLBLM_R_X27Y75_SLICE_X43Y75_DO6       2.06    1.52    +0.255
+
+Most transitions on average, whitening in (interconnect delays)
+signal     net (site and output pin)            trans    cell    r(hyp)
+IW62       CLBLM_L_X32Y71_SLICE_X51Y71_DO6       1.52    0.48    -0.275
+IW39       CLBLM_L_X32Y75_SLICE_X51Y75_AO6       1.52    0.48    -0.635
+IW29       CLBLM_R_X35Y76_SLICE_X54Y76_AO6       1.52    0.48    -0.114
+IW28       CLBLM_R_X35Y76_SLICE_X54Y76_BO6       1.51    0.49    -0.513
+IW18       CLBLM_R_X33Y82_SLICE_X52Y82_BO5       1.51    0.49    -0.265
+IW47       CLBLM_L_X32Y73_SLICE_X51Y73_BO5       1.51    0.49    -0.635
+
+Most transitions on average, whole core (interconnect delays)
+RS4_12     CLBLM_R_X29Y57_SLICE_X46Y57_AO5      29.19    8.58
+RM4_17     CLBLM_R_X29Y63_SLICE_X47Y63_CO5      28.45    8.36
+RM4_15     CLBLM_R_X29Y58_SLICE_X46Y58_AO5      28.09    9.83
+RM4_29     CLBLM_R_X29Y63_SLICE_X47Y63_AO6      27.89    8.26
+RS4_32     CLBLL_L_X28Y72_SLICE_X45Y72_AO5      27.89    5.96
+RS4_15     CLBLM_R_X29Y57_SLICE_X46Y57_AO6      27.65    8.33
+RM4_5      CLBLM_R_X29Y59_SLICE_X46Y59_DO6      26.45   10.29
+RM4_55     CLBLL_L_X28Y67_SLICE_X45Y67_DO5      26.23    4.16

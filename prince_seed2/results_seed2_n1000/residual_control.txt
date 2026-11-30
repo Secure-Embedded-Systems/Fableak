@@ -1,0 +1,62 @@
+============================================================================
+PRINCE residual control, N=1000, whole-design layer scalars (stored S, eta=1)
+============================================================================
+  corr(L1,L2)=-0.0163  corr(L1,L3)=+0.0685  corr(L2,L3)=+0.039333  corr(L1,L3full)=+0.0558
+  trace             nib@0  mean rank   TVLA max|t| (null p95)
+  L1 raw             1/16       7.56   7.87 (3.43)
+  L2 raw             1/16       6.81   2.50 (3.44)
+  L3 raw             0/16       6.69   2.59 (3.25)
+  L3full raw         2/16       7.19   3.10 (3.38)
+  L3 | L1            0/16       6.44   2.48 (3.43)
+  L1 | L3            1/16       7.62   7.91 (3.43)
+  L3 | L2            0/16       6.69   2.67 (3.37)
+  L2 | L3            1/16       6.62   2.50 (3.41)
+  L2 | L1            1/16       6.69   2.52 (3.41)
+  L1 | L2            1/16       7.50   7.87 (3.31)
+  L3full | L1        2/16       7.50   3.06 (3.30)
+
+============================================================================
+Round-1 cone (64 nets, 4 per nibble), per-nibble power, E = F + eta*G
+  L2 cone: cell annotation x C_LUT; L3 cone: routing annotation x C_ROUTE
+  L1 = whole-design register scalar (the cone holds no register)
+============================================================================
+
+  eta=0  mean per-nibble corr: r(L1,L3)=-0.0063  r(L2,L3)=+1.0000  r(L3,hyp)=+1.0000  r(L2,hyp)=+1.0000 ; totals r(L1,L3tot)=-0.0253 r(L2tot,L3tot)=+1.0000
+  trace                     nib@0  mean rank
+  L2 cone raw               16/16       0.00
+  L3 cone raw               16/16       0.00
+  L3full cone raw           16/16       0.00
+  L3 | L1                   16/16       0.00
+  L3full | L1               16/16       0.00
+  L2 | L1                   16/16       0.00
+  L3 | L2 (same nib)       zero-variance residual (undefined; all guesses tie)
+  L2 | L3 (same nib)       zero-variance residual (undefined; all guesses tie)
+  L1 | L3cone total          1/16       7.50
+  L1 | L3 layer              1/16       7.62
+  L1 raw                     1/16       7.56
+
+  eta=1  mean per-nibble corr: r(L1,L3)=+0.1031  r(L2,L3)=+0.3079  r(L3,hyp)=+0.3079  r(L2,hyp)=+1.0000 ; totals r(L1,L3tot)=+0.4164 r(L2tot,L3tot)=+0.2772
+  trace                     nib@0  mean rank
+  L2 cone raw               16/16       0.00
+  L3 cone raw                4/16       6.19
+  L3full cone raw            4/16       5.94
+  L3 | L1                    4/16       6.31
+  L3full | L1                4/16       5.94
+  L2 | L1                   16/16       0.00
+  L3 | L2 (same nib)         0/16      15.00
+  L2 | L3 (same nib)        15/16       0.06
+  L1 | L3cone total          0/16       7.69
+  L1 | L3 layer              1/16       7.62
+  L1 raw                     1/16       7.56
+
+  eta sweep on the cone (nibbles at rank 0): raw L3 vs L3|L1
+    eta=0.000  raw 16/16   L3|L1 16/16
+    eta=0.250  raw 16/16   L3|L1 16/16
+    eta=0.500  raw  9/16   L3|L1  9/16
+    eta=0.637  raw  7/16   L3|L1  7/16
+    eta=0.700  raw  7/16   L3|L1  7/16
+    eta=0.850  raw  5/16   L3|L1  6/16
+    eta=0.908  raw  5/16   L3|L1  5/16
+    eta=1.000  raw  4/16   L3|L1  4/16
+
+wrote /media/dillibabu/PortableSSD/code/MX_SE_SCA/prince_cw305_seed2_2026-09-21/sca/prince_residual_control.json

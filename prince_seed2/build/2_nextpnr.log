@@ -1,0 +1,1611 @@
+Info: Packing constants..
+Info: Inserting IO buffers..
+Info:     IO port 'j16_sel' driven by IBUF '$iopadmap$cw305_top.j16_sel'
+Info:     IO port 'k15_sel' driven by IBUF '$iopadmap$cw305_top.k15_sel'
+Info:     IO port 'k16_sel' driven by IBUF '$iopadmap$cw305_top.k16_sel'
+Info:     IO port 'l14_sel' driven by IBUF '$iopadmap$cw305_top.l14_sel'
+Info:     IO port 'led1' driven by OBUF '$iopadmap$cw305_top.led1'
+Info:     IO port 'led2' driven by OBUF '$iopadmap$cw305_top.led2'
+Info:     IO port 'led3' driven by OBUF '$iopadmap$cw305_top.led3'
+Info:     IO port 'pll_clk1' driven by IBUF '$iopadmap$cw305_top.pll_clk1'
+Info:     IO port 'pushbutton' driven by IBUF '$iopadmap$cw305_top.pushbutton'
+Info:     IO port 'tio_clkin' driven by IBUF '$iopadmap$cw305_top.tio_clkin'
+Info:     IO port 'tio_clkout' driven by OBUF '$iopadmap$cw305_top.tio_clkout'
+Info:     IO port 'tio_trigger' driven by OBUF '$iopadmap$cw305_top.tio_trigger'
+Info:     IO port 'usb_cen' driven by IBUF '$iopadmap$cw305_top.usb_cen'
+Info:     IO port 'usb_clk' driven by IBUF 'U_clocks.clkibuf'
+Info:     IO port 'usb_rdn' driven by IBUF '$iopadmap$cw305_top.usb_rdn'
+Info:     IO port 'usb_trigger' driven by IBUF '$iopadmap$cw305_top.usb_trigger'
+Info:     IO port 'usb_wrn' driven by IBUF '$iopadmap$cw305_top.usb_wrn'
+Info:     IO port 'usb_addr[0]' driven by IBUF '$iopadmap$cw305_top.usb_addr'
+Info:     IO port 'usb_addr[1]' driven by IBUF '$iopadmap$cw305_top.usb_addr_1'
+Info:     IO port 'usb_addr[10]' driven by IBUF '$iopadmap$cw305_top.usb_addr_10'
+Info:     IO port 'usb_addr[11]' driven by IBUF '$iopadmap$cw305_top.usb_addr_11'
+Info:     IO port 'usb_addr[12]' driven by IBUF '$iopadmap$cw305_top.usb_addr_12'
+Info:     IO port 'usb_addr[13]' driven by IBUF '$iopadmap$cw305_top.usb_addr_13'
+Info:     IO port 'usb_addr[14]' driven by IBUF '$iopadmap$cw305_top.usb_addr_14'
+Info:     IO port 'usb_addr[15]' driven by IBUF '$iopadmap$cw305_top.usb_addr_15'
+Info:     IO port 'usb_addr[16]' driven by IBUF '$iopadmap$cw305_top.usb_addr_16'
+Info:     IO port 'usb_addr[17]' driven by IBUF '$iopadmap$cw305_top.usb_addr_17'
+Info:     IO port 'usb_addr[18]' driven by IBUF '$iopadmap$cw305_top.usb_addr_18'
+Info:     IO port 'usb_addr[19]' driven by IBUF '$iopadmap$cw305_top.usb_addr_19'
+Info:     IO port 'usb_addr[2]' driven by IBUF '$iopadmap$cw305_top.usb_addr_2'
+Info:     IO port 'usb_addr[20]' driven by IBUF '$iopadmap$cw305_top.usb_addr_20'
+Info:     IO port 'usb_addr[3]' driven by IBUF '$iopadmap$cw305_top.usb_addr_3'
+Info:     IO port 'usb_addr[4]' driven by IBUF '$iopadmap$cw305_top.usb_addr_4'
+Info:     IO port 'usb_addr[5]' driven by IBUF '$iopadmap$cw305_top.usb_addr_5'
+Info:     IO port 'usb_addr[6]' driven by IBUF '$iopadmap$cw305_top.usb_addr_6'
+Info:     IO port 'usb_addr[7]' driven by IBUF '$iopadmap$cw305_top.usb_addr_7'
+Info:     IO port 'usb_addr[8]' driven by IBUF '$iopadmap$cw305_top.usb_addr_8'
+Info:     IO port 'usb_addr[9]' driven by IBUF '$iopadmap$cw305_top.usb_addr_9'
+Info:     IO port 'usb_data[0]' driven by IOBUF '$iopadmap$cw305_top.usb_data[0]'
+Info:     IO port 'usb_data[1]' driven by IOBUF '$iopadmap$cw305_top.usb_data[1]'
+Info:     IO port 'usb_data[2]' driven by IOBUF '$iopadmap$cw305_top.usb_data[2]'
+Info:     IO port 'usb_data[3]' driven by IOBUF '$iopadmap$cw305_top.usb_data[3]'
+Info:     IO port 'usb_data[4]' driven by IOBUF '$iopadmap$cw305_top.usb_data[4]'
+Info:     IO port 'usb_data[5]' driven by IOBUF '$iopadmap$cw305_top.usb_data[5]'
+Info:     IO port 'usb_data[6]' driven by IOBUF '$iopadmap$cw305_top.usb_data[6]'
+Info:     IO port 'usb_data[7]' driven by IOBUF '$iopadmap$cw305_top.usb_data[7]'
+Info:     Constraining 'j16_sel' to site 'IOB_X0Y53'
+Info:     Tile 'LIOB33_X0Y53'
+Info:     Constraining 'k15_sel' to site 'IOB_X0Y46'
+Info:     Tile 'LIOB33_X0Y45'
+Info:     Constraining 'k16_sel' to site 'IOB_X0Y45'
+Info:     Tile 'LIOB33_X0Y45'
+Info:     Constraining 'l14_sel' to site 'IOB_X0Y42'
+Info:     Tile 'LIOB33_X0Y41'
+Info:     Constraining 'led1' to site 'IOB_X1Y33'
+Info:     Tile 'RIOB33_X43Y33'
+Info:     Constraining 'led2' to site 'IOB_X1Y31'
+Info:     Tile 'RIOB33_X43Y31'
+Info:     Constraining 'led3' to site 'IOB_X1Y32'
+Info:     Tile 'RIOB33_X43Y31'
+Info:     Constraining 'pll_clk1' to site 'IOB_X0Y28'
+Info:     Tile 'LIOB33_X0Y27'
+Info:     Constraining 'pushbutton' to site 'IOB_X1Y35'
+Info:     Tile 'RIOB33_X43Y35'
+Info:     Constraining 'tio_clkin' to site 'IOB_X0Y26'
+Info:     Tile 'LIOB33_X0Y25'
+Info:     Constraining 'tio_clkout' to site 'IOB_X0Y36'
+Info:     Tile 'LIOB33_X0Y35'
+Info:     Constraining 'tio_trigger' to site 'IOB_X0Y30'
+Info:     Tile 'LIOB33_X0Y29'
+Info:     Constraining 'usb_cen' to site 'IOB_X1Y91'
+Info:     Tile 'RIOB33_X43Y91'
+Info:     Constraining 'usb_clk' to site 'IOB_X1Y74'
+Info:     Tile 'RIOB33_X43Y73'
+Info:     Constraining 'usb_rdn' to site 'IOB_X1Y93'
+Info:     Tile 'RIOB33_X43Y93'
+Info:     Constraining 'usb_trigger' to site 'IOB_X1Y94'
+Info:     Tile 'RIOB33_X43Y93'
+Info:     Constraining 'usb_wrn' to site 'IOB_X1Y85'
+Info:     Tile 'RIOB33_X43Y85'
+Info:     Constraining 'usb_addr[0]' to site 'IOB_X1Y72'
+Info:     Tile 'RIOB33_X43Y71'
+Info:     Constraining 'usb_addr[1]' to site 'IOB_X1Y68'
+Info:     Tile 'RIOB33_X43Y67'
+Info:     Constraining 'usb_addr[10]' to site 'IOB_X1Y79'
+Info:     Tile 'RIOB33_X43Y79'
+Info:     Constraining 'usb_addr[11]' to site 'IOB_X1Y82'
+Info:     Tile 'RIOB33_X43Y81'
+Info:     Constraining 'usb_addr[12]' to site 'IOB_X1Y52'
+Info:     Tile 'RIOB33_X43Y51'
+Info:     Constraining 'usb_addr[13]' to site 'IOB_X1Y53'
+Info:     Tile 'RIOB33_X43Y53'
+Info:     Constraining 'usb_addr[14]' to site 'IOB_X1Y58'
+Info:     Tile 'RIOB33_X43Y57'
+Info:     Constraining 'usb_addr[15]' to site 'IOB_X1Y84'
+Info:     Tile 'RIOB33_X43Y83'
+Info:     Constraining 'usb_addr[16]' to site 'IOB_X1Y90'
+Info:     Tile 'RIOB33_X43Y89'
+Info:     Constraining 'usb_addr[17]' to site 'IOB_X1Y89'
+Info:     Tile 'RIOB33_X43Y89'
+Info:     Constraining 'usb_addr[18]' to site 'IOB_X1Y88'
+Info:     Tile 'RIOB33_X43Y87'
+Info:     Constraining 'usb_addr[19]' to site 'IOB_X1Y75'
+Info:     Tile 'RIOB33_X43Y75'
+Info:     Constraining 'usb_addr[2]' to site 'IOB_X1Y55'
+Info:     Tile 'RIOB33_X43Y55'
+Info:     Constraining 'usb_addr[20]' to site 'IOB_X1Y87'
+Info:     Tile 'RIOB33_X43Y87'
+Info:     Constraining 'usb_addr[3]' to site 'IOB_X1Y59'
+Info:     Tile 'RIOB33_X43Y59'
+Info:     Constraining 'usb_addr[4]' to site 'IOB_X1Y60'
+Info:     Tile 'RIOB33_X43Y59'
+Info:     Constraining 'usb_addr[5]' to site 'IOB_X1Y65'
+Info:     Tile 'RIOB33_X43Y65'
+Info:     Constraining 'usb_addr[6]' to site 'IOB_X1Y66'
+Info:     Tile 'RIOB33_X43Y65'
+Info:     Constraining 'usb_addr[7]' to site 'IOB_X1Y70'
+Info:     Tile 'RIOB33_X43Y69'
+Info:     Constraining 'usb_addr[8]' to site 'IOB_X1Y69'
+Info:     Tile 'RIOB33_X43Y69'
+Info:     Constraining 'usb_addr[9]' to site 'IOB_X1Y80'
+Info:     Tile 'RIOB33_X43Y79'
+Info:     Constraining 'usb_data[0]' to site 'IOB_X1Y97'
+Info:     Tile 'RIOB33_X43Y97'
+Info:     Constraining 'usb_data[1]' to site 'IOB_X1Y96'
+Info:     Tile 'RIOB33_X43Y95'
+Info:     Constraining 'usb_data[2]' to site 'IOB_X1Y77'
+Info:     Tile 'RIOB33_X43Y77'
+Info:     Constraining 'usb_data[3]' to site 'IOB_X1Y78'
+Info:     Tile 'RIOB33_X43Y77'
+Info:     Constraining 'usb_data[4]' to site 'IOB_X1Y71'
+Info:     Tile 'RIOB33_X43Y71'
+Info:     Constraining 'usb_data[5]' to site 'IOB_X1Y95'
+Info:     Tile 'RIOB33_X43Y95'
+Info:     Constraining 'usb_data[6]' to site 'IOB_X1Y56'
+Info:     Tile 'RIOB33_X43Y55'
+Info:     Constraining 'usb_data[7]' to site 'IOB_X1Y51'
+Info:     Tile 'RIOB33_X43Y51'
+Info: Generating input buffer for '$iopadmap$cw305_top.j16_sel'
+Info: Generating input buffer for '$iopadmap$cw305_top.k15_sel'
+Info: Generating input buffer for '$iopadmap$cw305_top.k16_sel'
+Info: Generating input buffer for '$iopadmap$cw305_top.l14_sel'
+Info: Generating output buffer for '$iopadmap$cw305_top.led1'
+Info: Generating output buffer for '$iopadmap$cw305_top.led2'
+Info: Generating output buffer for '$iopadmap$cw305_top.led3'
+Info: Generating input buffer for '$iopadmap$cw305_top.pll_clk1'
+Info: Generating input buffer for '$iopadmap$cw305_top.pushbutton'
+Info: Generating input buffer for '$iopadmap$cw305_top.tio_clkin'
+Info: Generating output buffer for '$iopadmap$cw305_top.tio_clkout'
+Info: Generating output buffer for '$iopadmap$cw305_top.tio_trigger'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_cen'
+Info: Generating input buffer for 'U_clocks.clkibuf'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_rdn'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_trigger'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_wrn'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_1'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_10'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_11'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_12'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_13'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_14'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_15'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_16'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_17'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_18'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_19'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_2'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_20'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_3'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_4'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_5'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_6'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_7'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_8'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_9'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[0]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[0]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[1]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[1]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[2]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[2]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[3]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[3]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[4]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[4]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[5]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[5]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[6]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[6]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[7]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[7]'
+Info:     Created 46 PAD cells from:
+Info:             46x PAD
+Info: Preparing clocking...
+Info: Packing constants..
+Info: Packing cfg...
+Info: Packing PLLs...
+Info: Packing Gigabit Transceivers..
+Info: Packing global buffers...
+Info:     Constrained BUFGCTRL 'U_clocks.CCLK_MUX' to bel 'BUFGCTRL_X0Y0/BUFGCTRL' based on dedicated routing
+Info:     Constrained BUFGCTRL 'U_clocks.clkbuf' to bel 'BUFGCTRL_X0Y16/BUFGCTRL' based on dedicated routing
+Info: Packing MUX[789]s..
+Info: Packing carries..
+Info:    Grouped 88 MUXCYs and 88 XORCYs into 3 chains.
+Info:    Blasted 0 non-chain MUXCYs and 0 non-chain XORCYs to soft logic
+Info: Packing LUTs..
+Info:     Created 3764 SLICE_LUTX cells from:
+Info:            493x LUT1
+Info:             59x LUT2
+Info:           1463x LUT3
+Info:            942x LUT4
+Info:            307x LUT5
+Info:            500x LUT6
+Info: Packing DRAM..
+Info:    Transformed 0 tied-low DRAM address inputs to be tied-high
+Info: Packing BRAM..
+Info: Packing DSPs..
+Info: Packing flipflops..
+Info:     Created 1077 SLICE_FFX cells from:
+Info:           1076x FDRE
+Info:              1x FDSE
+Info:     Created 339 SELMUX2_1 cells from:
+Info:            279x MUXF7
+Info:             60x MUXF8
+Info: Constrained 446 LUTFF pairs.
+
+Info: Annotating ports with timing budgets for target frequency 12.00 MHz
+Info: Checksum: 0x6f64b4d6
+
+Info: Device utilisation:
+Info: 	          SLICE_LUTX:  3764/65200     5%
+Info: 	           SLICE_FFX:  1077/65200     1%
+Info: 	              CARRY4:    22/ 8150     0%
+Info: 	          PSEUDO_GND:     1/18055     0%
+Info: 	          PSEUDO_VCC:     1/18055     0%
+Info: 	               HARD0:     0/ 1980     0%
+Info: 	            RAMB18E1:     0/  150     0%
+Info: 	            FIFO18E1:     0/   75     0%
+Info: 	        RAMBFIFO36E1:     0/   75     0%
+Info: 	            RAMB36E1:     0/   75     0%
+Info: 	             DSP48E1:     0/  120     0%
+Info: 	                 PAD:    46/  512     8%
+Info: 	       IOB33M_OUTBUF:     0/  120     0%
+Info: 	       IOB33S_OUTBUF:     0/  120     0%
+Info: 	        IOB33_OUTBUF:    13/  250     5%
+Info: 	     IOB33M_INBUF_EN:     0/  120     0%
+Info: 	     IOB33S_INBUF_EN:     0/  120     0%
+Info: 	      IOB33_INBUF_EN:    41/  250    16%
+Info: 	IOB33M_TERM_OVERRIDE:     0/  120     0%
+Info: 	IOB33S_TERM_OVERRIDE:     0/  120     0%
+Info: 	 IOB33_TERM_OVERRIDE:     0/  250     0%
+Info: 	       PULL_OR_KEEP1:     0/  490     0%
+Info: 	            IDELAYE2:     0/  250     0%
+Info: 	        OLOGICE3_TFF:     0/  250     0%
+Info: 	      OLOGICE3_OUTFF:     1/  250     0%
+Info: 	       OLOGICE3_MISR:     0/  250     0%
+Info: 	           OSERDESE2:     0/  250     0%
+Info: 	        ILOGICE3_IFF:     0/  250     0%
+Info: 	ILOGICE3_ZHOLD_DELAY:     0/  250     0%
+Info: 	           ISERDESE2:     0/  250     0%
+Info: 	                BUFR:     0/   20     0%
+Info: 	               BUFIO:     0/   20     0%
+Info: 	          IDELAYCTRL:     0/    5     0%
+Info: 	            BUFGCTRL:     2/   32     6%
+Info: 	            PCIE_2_1:     0/    1     0%
+Info: 	               BSCAN:     0/    4     0%
+Info: 	                BUFG:     0/   32     0%
+Info: 	              BUFHCE:     0/   72     0%
+Info: 	            DCIRESET:     0/    1     0%
+Info: 	            DNA_PORT:     0/    1     0%
+Info: 	           EFUSE_USR:     0/    1     0%
+Info: 	           FRAME_ECC:     0/    1     0%
+Info: 	       GTPE2_CHANNEL:     0/    4     0%
+Info: 	        GTPE2_COMMON:     0/    1     0%
+Info: 	         IBUFDS_GTE2:     0/    2     0%
+Info: 	                ICAP:     0/    2     0%
+Info: 	            INVERTER:     0/  120     0%
+Info: 	          MMCME2_ADV:     0/    5     0%
+Info: 	        OLOGICE2_TFF:     0/  250     0%
+Info: 	      OLOGICE2_OUTFF:     0/  250     0%
+Info: 	           PLLE2_ADV:     0/    5     0%
+Info: 	           SELMUX2_1:   339/25450     1%
+Info: 	             STARTUP:     0/    1     0%
+Info: 	          USR_ACCESS:     1/    1   100%
+Info: 	              BUFFER:     0/   22     0%
+Info: 	        ILOGICE2_IFF:     0/  250     0%
+Info: 	       OLOGICE2_MISR:     0/  250     0%
+
+Info: Placed 103 cells based on constraints.
+Info: Creating initial analytic placement for 3884 cells, random placement wirelen = 807989.
+Info:     at initial placer iter 0, wirelen = 4324
+Info:     at initial placer iter 1, wirelen = 3256
+Info:     at initial placer iter 2, wirelen = 3221
+Info:     at initial placer iter 3, wirelen = 3275
+Info: Running main analytical placer.
+Info:     at iteration #1, type ALL: wirelen solved = 3286, spread = 141226, legal = 147225; time = 0.10s
+Info:     at iteration #2, type ALL: wirelen solved = 7142, spread = 77315, legal = 83381; time = 0.10s
+Info:     at iteration #3, type ALL: wirelen solved = 9480, spread = 78160, legal = 82892; time = 0.10s
+Info:     at iteration #4, type ALL: wirelen solved = 13618, spread = 78759, legal = 84035; time = 0.10s
+Info:     at iteration #5, type ALL: wirelen solved = 16854, spread = 73453, legal = 78786; time = 0.10s
+Info:     at iteration #6, type ALL: wirelen solved = 18917, spread = 77661, legal = 84031; time = 0.09s
+Info:     at iteration #7, type ALL: wirelen solved = 21033, spread = 74189, legal = 80163; time = 0.09s
+Info:     at iteration #8, type ALL: wirelen solved = 22514, spread = 74767, legal = 81080; time = 0.09s
+Info:     at iteration #9, type ALL: wirelen solved = 24262, spread = 73088, legal = 79837; time = 0.09s
+Info:     at iteration #10, type ALL: wirelen solved = 26478, spread = 67023, legal = 73931; time = 0.10s
+Info:     at iteration #11, type ALL: wirelen solved = 27700, spread = 64788, legal = 71518; time = 0.09s
+Info:     at iteration #12, type ALL: wirelen solved = 29142, spread = 61573, legal = 68879; time = 0.09s
+Info:     at iteration #13, type ALL: wirelen solved = 30328, spread = 58423, legal = 65489; time = 0.09s
+Info:     at iteration #14, type ALL: wirelen solved = 31432, spread = 57322, legal = 64792; time = 0.10s
+Info:     at iteration #15, type ALL: wirelen solved = 32167, spread = 58390, legal = 64683; time = 0.09s
+Info:     at iteration #16, type ALL: wirelen solved = 33399, spread = 61440, legal = 67853; time = 0.11s
+Info:     at iteration #17, type ALL: wirelen solved = 35238, spread = 62076, legal = 68557; time = 0.11s
+Info:     at iteration #18, type ALL: wirelen solved = 36967, spread = 58308, legal = 65654; time = 0.10s
+Info:     at iteration #19, type ALL: wirelen solved = 36573, spread = 61809, legal = 67735; time = 0.08s
+Info:     at iteration #20, type ALL: wirelen solved = 39185, spread = 60187, legal = 66818; time = 0.08s
+Info: HeAP Placer Time: 2.44s
+Info:   of which solving equations: 1.29s
+Info:   of which spreading cells: 0.35s
+Info:   of which strict legalisation: 0.33s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 4437, wirelen = 64683
+Info:   at iteration #5: temp = 0.000000, timing cost = 3606, wirelen = 56240
+Info:   at iteration #10: temp = 0.000000, timing cost = 3435, wirelen = 54538
+Info:   at iteration #15: temp = 0.000000, timing cost = 3318, wirelen = 54136
+Info:   at iteration #20: temp = 0.000000, timing cost = 3233, wirelen = 54068
+Info:   at iteration #20: temp = 0.000000, timing cost = 3232, wirelen = 54075 
+Info: SA placement time 2.84s
+
+Info: Max frequency for clock 'usb_clk_buf': 70.29 MHz (PASS at 12.00 MHz)
+Info: Max frequency for clock   'crypt_clk': 28.81 MHz (PASS at 12.00 MHz)
+
+Info: Max delay posedge crypt_clk   -> posedge usb_clk_buf: 2.43 ns
+Info: Max delay posedge usb_clk_buf -> posedge crypt_clk  : 2.24 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 8 endpoint(s)
+Info:          + represents [1,8) endpoint(s)
+Info: [ 48620,  50339) |******+
+Info: [ 50339,  52058) |+
+Info: [ 52058,  53777) | 
+Info: [ 53777,  55496) | 
+Info: [ 55496,  57215) | 
+Info: [ 57215,  58934) | 
+Info: [ 58934,  60653) | 
+Info: [ 60653,  62372) | 
+Info: [ 62372,  64091) | 
+Info: [ 64091,  65810) | 
+Info: [ 65810,  67529) | 
+Info: [ 67529,  69248) |*+
+Info: [ 69248,  70967) |**********************************+
+Info: [ 70967,  72686) |*******+
+Info: [ 72686,  74405) |+
+Info: [ 74405,  76124) |+
+Info: [ 76124,  77843) |***********************************+
+Info: [ 77843,  79562) |**********************+
+Info: [ 79562,  81281) |*************+
+Info: [ 81281,  83000) |************************************************************ 
+Info: Checksum: 0x92a5a614
+Info: Running post-placement legalisation...
+Info: Routing global clocks...
+Info:     routing clock 'usb_clk_buf'
+Info:     routing clock 'crypt_clk'
+Info: Running router2...
+Info: Setting up routing resources...
+Info: Running main router loop...
+Info:     iter=1 wires=86818 overused=1843 overuse=1862 archfail=NA
+Info:     iter=2 wires=87949 overused=15 overuse=15 archfail=NA
+Info:     iter=3 wires=87961 overused=0 overuse=0 archfail=0
+Info: 1000 slowest nets by runtime:
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19079.A[5]    203 646.7ms
+                                                                             crypt_start    194 544.0ms
+                                                                    U_reg_aes.done_pulse     64 490.6ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19061.A[5]     85 451.1ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19079.A[6]    197 319.8ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19085.A[5]     54 289.5ms
+                                                                          reg_address[2]     68 214.4ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19080.A[3]     81 196.4ms
+                                 $abc$18446$auto$opt_dff.cc:251:make_patterns_logic$1993     64 193.7ms
+                                                                          reg_address[0]    102 187.6ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19061.A[2]    125 177.9ms
+                                                                         $PACKER_GND_NET   1662 174.9ms
+                                                                          reg_address[1]    108 169.1ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19081.A[5]     69 158.9ms
+                                                                          reg_bytecnt[0]    140 156.9ms
+                                                                          reg_bytecnt[1]     63 156.4ms
+                                                                          reg_address[3]     69 153.5ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19061.A[1]     73 139.4ms
+                     $techmap20581$abc$18446$auto$blifparse.cc:557:parse_blif$18447.A[3]     82 137.3ms
+                     $techmap21188$abc$18446$auto$blifparse.cc:557:parse_blif$19148.A[0]     66 134.8ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18684.A[7]    106 127.2ms
+                                              $auto$alumacc.cc:512:replace_alu$2013.Y[4]    108 123.2ms
+                                              $auto$alumacc.cc:512:replace_alu$2013.Y[5]    241 117.9ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18580.A[7]    116 114.2ms
+                                              $auto$alumacc.cc:512:replace_alu$2013.Y[3]     99 113.4ms
+                     $techmap21319$abc$18446$auto$blifparse.cc:557:parse_blif$19421.A[0]     61 108.3ms
+                                 $abc$18446$auto$opt_dff.cc:251:make_patterns_logic$1974     69 95.0ms
+                     $techmap20724$abc$18446$auto$blifparse.cc:557:parse_blif$18620.A[1]     89 93.9ms
+                     $techmap21320$abc$18446$auto$blifparse.cc:557:parse_blif$19420.A[1]     75 86.6ms
+                                              $auto$alumacc.cc:512:replace_alu$2013.Y[2]     61 75.0ms
+                                 $abc$18446$auto$opt_dff.cc:251:make_patterns_logic$1980     69 74.9ms
+                     $techmap21151$abc$18446$auto$blifparse.cc:557:parse_blif$19075.A[3]     42 74.8ms
+                                             $abc$18446$auto$rtlil.cc:3492:NotGate$18303      8 62.2ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18624.A[0]     43 55.2ms
+                                 $abc$18446$auto$opt_dff.cc:251:make_patterns_logic$1977    114 53.5ms
+                                                                    U_reg_aes.O_user_led      2 49.6ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18637.A[3]     53 47.5ms
+                                                                         $PACKER_VCC_NET   1539 43.8ms
+                     $techmap20621$abc$18446$auto$blifparse.cc:557:parse_blif$18508.A[0]     48 41.1ms
+                                                                              crypt_busy      5 38.4ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18506.A[0]     40 36.3ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18602.A[0]     44 33.9ms
+                                                                 usb_timer_heartbeat[24]      2 30.6ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18602.A[1]     45 30.1ms
+                                             $abc$18446$auto$rtlil.cc:3492:NotGate$18401      8 29.4ms
+                                                                            read_data[7]      1 27.7ms
+                     $techmap21162$abc$18446$auto$blifparse.cc:557:parse_blif$19104.A[3]     20 27.2ms
+                                                                          reg_bytecnt[3]     23 26.3ms
+                                                                          reg_bytecnt[2]     30 24.1ms
+                                                          U_reg_aes.reg_crypt_textin[51]      3 21.8ms
+                     $techmap20635$abc$18446$auto$blifparse.cc:557:parse_blif$18524.A[3]     21 21.7ms
+                                                                   prince_core.Key_r[12]     12 21.5ms
+                                                                   prince_core.Key_r[23]     12 20.1ms
+                                                                 crypt_clk_heartbeat[22]      2 19.9ms
+                                              $auto$alumacc.cc:512:replace_alu$2013.Y[8]     34 18.9ms
+                                                                            read_data[1]      1 18.4ms
+                                                                   prince_core.Key_r[20]     12 18.4ms
+                                                                   prince_core.Key_r[55]     12 18.2ms
+                                              $auto$alumacc.cc:512:replace_alu$2013.Y[7]     13 18.1ms
+                                                                            read_data[6]      1 16.3ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19187.A[5]     10 16.2ms
+                                                                    prince_core.Key_r[6]     12 15.7ms
+                                                                    prince_core.Key_r[7]     12 15.2ms
+                                                                            read_data[3]      1 14.2ms
+                                                                   prince_core.Key_r[25]     12 14.0ms
+                                                                           crypt_key[94]      1 13.6ms
+                                                              U_reg_aes.reg_crypt_key[7]      4 13.3ms
+                                                         U_reg_aes.reg_crypt_textin[123]      3 13.2ms
+                                                                   prince_core.Key_r[40]     12 13.0ms
+                                                                   prince_core.Key_r[62]     12 12.8ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18624.A[6]     24 12.7ms
+                                                             U_reg_aes.reg_crypt_key[41]      4 12.3ms
+                                                          U_reg_aes.reg_crypt_textin[35]      4 12.1ms
+                     $techmap21140$abc$18446$auto$blifparse.cc:557:parse_blif$19062.A[3]     17 12.0ms
+                                                                   prince_core.Key_r[35]     12 11.8ms
+                                                                                  resetn     20 11.5ms
+                                                                   prince_core.Key_r[33]     12 11.3ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18614.A[1]     31 11.3ms
+                                                                   prince_core.Key_r[41]     12 11.2ms
+                     $techmap20624$abc$18446$auto$blifparse.cc:557:parse_blif$18512.A[0]     26 11.0ms
+                                              $auto$alumacc.cc:512:replace_alu$2013.Y[1]     26 11.0ms
+                                                                            read_data[5]      1 11.0ms
+                                                                       crypt_textout[38]      1 10.7ms
+                                                                            read_data[0]      1 10.7ms
+                                                                   prince_core.Key_r[29]     12 10.4ms
+                     $techmap20664$abc$18446$auto$blifparse.cc:557:parse_blif$18554.A[0]     12 10.3ms
+                                                                    prince_core.Key_r[2]     12 10.3ms
+                                                                   prince_core.Key_r[21]     12 10.3ms
+                                                                   prince_core.Key_r[39]     12 10.0ms
+                                                                   prince_core.Key_r[18]     12 10.0ms
+                                                                   prince_core.Key_r[43]     12 9.9ms
+                                                             U_reg_aes.reg_crypt_key[20]      4 9.9ms
+                                                                    prince_core.Key_r[1]     12 9.9ms
+                                 $abc$18446$auto$opt_dff.cc:251:make_patterns_logic$1988      5 9.9ms
+                                                                   prince_core.Key_r[14]     12 9.8ms
+                                                                   prince_core.Key_r[10]     12 9.7ms
+                                                                      crypt_cipherin[24]      1 9.7ms
+                                                                   prince_core.Key_r[26]     12 9.7ms
+                                                                   prince_core.Key_r[53]     12 9.7ms
+                                                                   prince_core.Key_r[28]     12 9.6ms
+                                                                   prince_core.Key_r[34]     12 9.6ms
+                                                                   prince_core.Key_r[44]     12 9.5ms
+                                                                   prince_core.Key_r[32]     12 9.5ms
+                     $techmap20581$abc$18446$auto$blifparse.cc:557:parse_blif$18447.A[0]     24 9.2ms
+                                                            U_reg_aes.reg_crypt_key[100]      5 9.2ms
+                                                                   prince_core.Key_r[50]     12 9.2ms
+                                                                   prince_core.Key_r[61]     12 9.2ms
+                                                                    prince_core.Key_r[4]     12 9.1ms
+                                                                   prince_core.Key_r[56]     12 9.0ms
+                                                                   prince_core.Key_r[22]     12 8.9ms
+                                                                          crypt_key[119]      1 8.7ms
+                                                                   prince_core.Key_r[46]     12 8.7ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18624.A[1]     21 8.7ms
+                                                                            read_data[4]      1 8.6ms
+                                              $auto$alumacc.cc:512:replace_alu$2013.Y[6]     12 8.5ms
+                                                                   prince_core.Key_r[47]     12 8.5ms
+                                                                   prince_core.Key_r[16]     12 8.4ms
+                                                                      crypt_cipherin[61]      1 8.3ms
+                                                                      crypt_cipherin[17]      1 8.3ms
+                                                                    prince_core.Key_r[8]     12 8.3ms
+                     $techmap20621$abc$18446$auto$blifparse.cc:557:parse_blif$18508.A[2]     36 8.2ms
+                                                   U_reg_aes.reg_crypt_cipherout_usb[12]      1 8.1ms
+                                                                   prince_core.Key_r[58]     12 8.1ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19108.A[6]      2 8.1ms
+                                                                   prince_core.Key_r[30]     12 8.1ms
+                                                                   prince_core.Key_r[36]     12 8.0ms
+                                                          U_reg_aes.reg_crypt_textin[11]      4 8.0ms
+                                                                   prince_core.Key_r[17]     12 8.0ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19138.A[1]     11 7.9ms
+                                                                    prince_core.Key_r[0]     12 7.9ms
+                                                        U_reg_aes.reg_crypt_cipherin[15]      2 7.9ms
+                                                                       crypt_textout[47]      1 7.9ms
+                                                                    prince_core.Key_r[5]     12 7.9ms
+                     $techmap20655$abc$18446$auto$blifparse.cc:557:parse_blif$18544.A[1]     12 7.9ms
+                                                            U_reg_aes.reg_crypt_key[124]      4 7.8ms
+                                                                   prince_core.Key_r[63]     12 7.7ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18517.A[7]     29 7.7ms
+                                                             U_reg_aes.reg_crypt_key[28]      4 7.7ms
+                                                          U_reg_aes.reg_crypt_textin[60]      3 7.6ms
+                                                                   prince_core.Key_r[19]     12 7.6ms
+                                                                   prince_core.Key_r[57]     12 7.6ms
+                                                                   prince_core.Key_r[15]     12 7.5ms
+                                                                   prince_core.Key_r[31]     12 7.5ms
+                                                          U_reg_aes.reg_crypt_textin[15]      3 7.5ms
+                                                          U_reg_aes.reg_crypt_textin[27]      3 7.5ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19101.A[0]      8 7.4ms
+                                                          prince_core.u_plcore.sb[7][39]      3 7.4ms
+                                                                   prince_core.Key_r[54]     12 7.4ms
+                                                                   prince_core.Key_r[60]     12 7.3ms
+                                                                   prince_core.Key_r[37]     12 7.3ms
+                                                           U_reg_aes.reg_crypt_textin[3]      3 7.3ms
+                                                                   prince_core.Key_r[24]     12 7.3ms
+                                                                   prince_core.Key_r[13]     12 7.2ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18624.A[2]     20 7.1ms
+                                                                U_usb_reg_fe.usb_addr[7]      1 7.1ms
+                                                                   prince_core.Key_r[48]     12 7.1ms
+                                                                       crypt_cipherin[9]      1 7.1ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19291.A[6]      1 7.0ms
+                                                          U_reg_aes.reg_crypt_textin[44]      3 7.0ms
+                                                                 U_reg_aes.buildtime[12]      1 6.9ms
+                                                                      crypt_cipherin[40]      1 6.9ms
+                                                                   prince_core.Key_r[38]     12 6.9ms
+                                                             U_reg_aes.reg_crypt_key[92]      4 6.9ms
+                                                            U_reg_aes.reg_crypt_key[117]      3 6.9ms
+                                                          U_reg_aes.reg_crypt_textin[59]      4 6.8ms
+                                                                       crypt_textout[53]      1 6.8ms
+                                                                    prince_core.Key_r[9]     12 6.8ms
+                                                                   prince_core.Key_r[45]     12 6.7ms
+                                                             U_reg_aes.reg_crypt_key[61]      3 6.7ms
+                                                                   prince_core.Key_r[42]     12 6.7ms
+                                                            U_reg_aes.reg_crypt_key[108]      4 6.7ms
+                                                          U_reg_aes.reg_crypt_textin[54]      3 6.7ms
+                                                                   prince_core.Key_r[27]     12 6.7ms
+                                                                       crypt_textout[52]      1 6.7ms
+                                                                           write_data[0]      5 6.6ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18506.A[2]      6 6.6ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18624.A[3]     24 6.6ms
+                                                                   prince_core.Key_r[49]     12 6.5ms
+                                                            U_reg_aes.reg_crypt_key[116]      4 6.5ms
+                                                             U_reg_aes.reg_crypt_key[26]      4 6.4ms
+                                                                            read_data[2]      1 6.4ms
+                                                                   prince_core.Key_r[52]     12 6.4ms
+                                                                    prince_core.Key_r[3]     12 6.3ms
+                                                          U_reg_aes.reg_crypt_textin[55]      3 6.3ms
+                                                        U_reg_aes.reg_crypt_cipherin[96]      2 6.3ms
+                                                          U_reg_aes.reg_crypt_textin[36]      4 6.3ms
+                                             $abc$18446$auto$rtlil.cc:3492:NotGate$18427      1 6.3ms
+                                                                   prince_core.Key_r[11]     12 6.3ms
+                                                            U_reg_aes.reg_crypt_key[123]      3 6.2ms
+                                                          U_reg_aes.reg_crypt_textin[43]      4 6.1ms
+                                                              U_reg_aes.reg_crypt_key[1]      4 6.1ms
+                     $techmap21318$abc$18446$auto$blifparse.cc:557:parse_blif$19422.A[0]      4 6.1ms
+                                                                      crypt_cipherin[41]      1 6.1ms
+                                                                    U_usb_reg_fe.usb_rdn      3 6.1ms
+                                                             U_reg_aes.reg_crypt_key[19]      3 6.0ms
+                                                                  U_reg_aes.buildtime[3]      1 6.0ms
+                                                             U_reg_aes.reg_crypt_key[46]      4 6.0ms
+                                                             U_reg_aes.reg_crypt_key[12]      3 6.0ms
+                                                                   prince_core.Key_r[51]     12 6.0ms
+                                                          U_reg_aes.reg_crypt_textin[29]      3 6.0ms
+                     $techmap20676$abc$18446$auto$blifparse.cc:557:parse_blif$18565.A[3]      3 6.0ms
+                                                          prince_core.u_plcore.ak[5][56]      1 6.0ms
+                                                          U_reg_aes.reg_crypt_textin[52]      3 5.9ms
+                                                                   prince_core.Key_r[59]     12 5.9ms
+                                                             U_reg_aes.reg_crypt_key[29]      4 5.9ms
+                                                             U_reg_aes.reg_crypt_key[67]      3 5.9ms
+                                                           U_reg_aes.reg_crypt_textin[5]      3 5.8ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19258.A[6]      2 5.8ms
+                                                            U_reg_aes.reg_crypt_key[125]      3 5.8ms
+                                                             U_reg_aes.reg_crypt_key[38]      4 5.8ms
+                                                   U_reg_aes.reg_crypt_cipherout_usb[15]      1 5.8ms
+                     $techmap20624$abc$18446$auto$blifparse.cc:557:parse_blif$18512.A[2]     11 5.7ms
+                                                             U_reg_aes.reg_crypt_key[70]      3 5.7ms
+                                                             U_reg_aes.reg_crypt_key[51]      4 5.7ms
+                     $techmap20593$abc$18446$auto$blifparse.cc:557:parse_blif$18470.A[2]     12 5.7ms
+                                                          U_reg_aes.reg_crypt_textin[20]      3 5.7ms
+                                                           prince_core.u_plcore.ml[6][6]      4 5.7ms
+                                                                      crypt_cipherin[16]      1 5.6ms
+                                                          U_reg_aes.reg_crypt_textin[26]      3 5.6ms
+                                                          U_reg_aes.reg_crypt_textin[57]      3 5.6ms
+                                                             U_reg_aes.reg_crypt_key[27]      3 5.6ms
+                                                          U_reg_aes.reg_crypt_textin[30]      3 5.6ms
+                                             $auto$alumacc.cc:512:replace_alu$2007.Y[18]      1 5.5ms
+                                                                  U_reg_aes.buildtime[5]      1 5.5ms
+                                                             U_reg_aes.reg_crypt_key[15]      4 5.5ms
+                                                                      crypt_cipherin[56]      1 5.5ms
+                                                             U_reg_aes.reg_crypt_key[14]      4 5.5ms
+                                                          prince_core.u_plcore.sb[9][63]      3 5.4ms
+                                                             prince_core.u_plcore.in[42]      4 5.4ms
+                                                          prince_core.u_plcore.sb[9][33]      3 5.4ms
+                     $techmap20615$abc$18446$auto$blifparse.cc:557:parse_blif$18504.A[0]     14 5.4ms
+                                                                          crypt_key[105]      1 5.4ms
+                     $techmap21188$abc$18446$auto$blifparse.cc:557:parse_blif$19148.A[1]      7 5.4ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18517.A[3]      6 5.4ms
+                                                                            crypt_key[6]      1 5.3ms
+                                                                           crypt_key[85]      1 5.3ms
+                                                             U_reg_aes.reg_crypt_key[84]      4 5.3ms
+                                                             U_reg_aes.reg_crypt_key[35]      5 5.2ms
+                     $techmap20642$abc$18446$auto$blifparse.cc:557:parse_blif$18530.A[0]     12 5.2ms
+                                                                           crypt_key[91]      1 5.2ms
+                                                             U_reg_aes.reg_crypt_key[64]      3 5.1ms
+                                                                 U_reg_aes.buildtime[21]      1 5.1ms
+                                 $abc$18446$auto$opt_dff.cc:251:make_patterns_logic$1984      1 5.1ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18517.A[2]      4 5.1ms
+                                                                           crypt_key[81]      1 5.0ms
+                                                             U_reg_aes.reg_crypt_key[49]      4 5.0ms
+                                                                        crypt_textout[3]      1 5.0ms
+                                                             U_reg_aes.reg_crypt_key[68]      3 4.9ms
+                                                           U_reg_aes.reg_crypt_textin[6]      3 4.9ms
+                                                                       crypt_textout[35]      1 4.9ms
+                                                                 U_reg_aes.buildtime[18]      1 4.9ms
+                                                                 U_reg_aes.buildtime[24]      1 4.8ms
+                                                             U_reg_aes.reg_crypt_key[65]      3 4.8ms
+                                                             U_reg_aes.reg_crypt_key[58]      3 4.8ms
+                                                             U_reg_aes.reg_crypt_key[10]      3 4.8ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19187.A[3]      2 4.7ms
+                                                              U_reg_aes.reg_crypt_key[0]      4 4.7ms
+                                                                          crypt_key[126]      1 4.7ms
+                                             $auto$alumacc.cc:512:replace_alu$2010.Y[17]      1 4.7ms
+                                                              U_reg_aes.reg_crypt_key[6]      4 4.7ms
+                                                          U_reg_aes.reg_crypt_textin[23]      3 4.7ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19296.A[3]      1 4.7ms
+                                                                      crypt_cipherin[34]      1 4.7ms
+                                                          U_reg_aes.reg_crypt_textin[63]      3 4.7ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19090.A[6]      2 4.6ms
+                                                                           crypt_key[65]      1 4.6ms
+                                                        U_reg_aes.reg_crypt_cipherin[93]      2 4.6ms
+                                                          U_reg_aes.reg_crypt_textin[47]      3 4.6ms
+                                                             U_reg_aes.reg_crypt_key[79]      3 4.6ms
+                     $techmap20811$abc$18446$auto$blifparse.cc:557:parse_blif$18717.A[2]     18 4.6ms
+                                                          prince_core.u_plcore.sb[7][50]      3 4.6ms
+                                                           prince_core.u_plcore.sb[8][3]      3 4.5ms
+                                                                           crypt_key[76]      1 4.5ms
+                                                                      crypt_cipherin[35]      1 4.5ms
+                                                          prince_core.u_plcore.ml[6][28]      4 4.5ms
+                                                                           crypt_key[99]      1 4.5ms
+                                                             U_reg_aes.reg_crypt_key[62]      3 4.5ms
+                     $techmap20721$abc$18446$auto$blifparse.cc:557:parse_blif$18617.A[2]     15 4.5ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19111.A[0]      2 4.5ms
+                                                             U_reg_aes.reg_crypt_key[21]      4 4.4ms
+                                                        U_reg_aes.reg_crypt_cipherin[63]      2 4.4ms
+                     $techmap20659$abc$18446$auto$blifparse.cc:557:parse_blif$18549.A[2]     12 4.4ms
+                                                          prince_core.u_plcore.ml[6][46]      4 4.4ms
+                                                          prince_core.u_plcore.sb[2][19]      3 4.4ms
+                                                            U_reg_aes.reg_crypt_key[127]      3 4.3ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18625.A[3]      4 4.3ms
+                                                           prince_core.u_plcore.ak[2][4]      4 4.3ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18532.A[1]      8 4.3ms
+                                                                      crypt_cipherin[28]      1 4.3ms
+                     $techmap20650$abc$18446$auto$blifparse.cc:557:parse_blif$18538.A[0]     12 4.3ms
+                                                             U_reg_aes.reg_crypt_key[43]      3 4.2ms
+                                                             U_reg_aes.reg_crypt_key[60]      3 4.2ms
+                                                                           crypt_key[56]      1 4.2ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18517.A[0]      4 4.2ms
+                                                          prince_core.u_plcore.ak[4][31]      4 4.2ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19398.A[6]      1 4.2ms
+                                                                           crypt_key[95]      1 4.2ms
+                                                             U_reg_aes.reg_crypt_key[78]      3 4.2ms
+                                                          U_reg_aes.reg_crypt_textin[28]      3 4.2ms
+                                                           U_reg_aes.reg_crypt_textin[1]      3 4.2ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18506.A[3]      7 4.1ms
+                                                             U_reg_aes.reg_crypt_key[83]      3 4.1ms
+                     $techmap20613$abc$18446$auto$blifparse.cc:557:parse_blif$18497.A[1]     12 4.1ms
+                                                          U_reg_aes.reg_crypt_textin[19]      3 4.1ms
+                                                            U_reg_aes.reg_crypt_key[126]      3 4.1ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18450.A[4]      4 4.1ms
+                                                           prince_core.u_plcore.ml[9][8]      4 4.1ms
+                                                             prince_core.u_plcore.in[37]      4 4.1ms
+                                                          prince_core.u_plcore.sb[2][24]      3 4.1ms
+                                                        U_reg_aes.reg_crypt_cipherin[79]      2 4.1ms
+                                              $auto$alumacc.cc:512:replace_alu$2013.Y[0]     16 4.1ms
+                     $techmap21203$abc$18446$auto$blifparse.cc:557:parse_blif$19188.A[0]      6 4.1ms
+                                                          prince_core.u_plcore.ml[0][39]      1 4.1ms
+                     $techmap20610$abc$18446$auto$blifparse.cc:557:parse_blif$18498.A[1]     13 4.0ms
+                     $techmap20578$abc$18446$auto$blifparse.cc:557:parse_blif$18460.A[0]      4 4.0ms
+                                                         prince_core.u_plcore.ml[10][29]      4 4.0ms
+                                                                      crypt_cipherin[19]      1 4.0ms
+                                                                          crypt_key[123]      1 4.0ms
+                                                             U_reg_aes.reg_crypt_key[94]      3 4.0ms
+                                                          U_reg_aes.reg_crypt_textin[75]      3 4.0ms
+                                                           prince_core.u_plcore.sb[9][0]      3 4.0ms
+                                             $auto$alumacc.cc:512:replace_alu$2010.Y[18]      1 4.0ms
+                                                         U_reg_aes.reg_crypt_textin[109]      2 4.0ms
+                                                          prince_core.u_plcore.sb[3][13]      3 4.0ms
+                                                             U_reg_aes.reg_crypt_key[36]      5 4.0ms
+                                                       U_reg_aes.reg_crypt_cipherin[123]      3 3.9ms
+                     $techmap20667$abc$18446$auto$blifparse.cc:557:parse_blif$18557.A[0]     12 3.9ms
+                                             $auto$alumacc.cc:512:replace_alu$2007.Y[17]      1 3.9ms
+                                                          prince_core.u_plcore.sb[7][29]      3 3.9ms
+                                                             U_reg_aes.reg_crypt_key[55]      4 3.9ms
+                                              $auto$alumacc.cc:512:replace_alu$2007.Y[9]      1 3.9ms
+                                                           prince_core.u_plcore.sb[7][2]      3 3.8ms
+                                                        U_reg_aes.reg_crypt_cipherin[28]      2 3.8ms
+                                                          prince_core.u_plcore.sb[8][58]      3 3.8ms
+                                                           prince_core.u_plcore.sb[7][5]      3 3.8ms
+                                                             U_reg_aes.reg_crypt_key[11]      5 3.8ms
+                                                          U_reg_aes.reg_crypt_textin[22]      3 3.8ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18637.A[2]      9 3.8ms
+                     $techmap20608$abc$18446$auto$blifparse.cc:557:parse_blif$18489.A[0]     12 3.8ms
+                                                         prince_core.u_plcore.sb[10][15]      3 3.8ms
+                                                          prince_core.u_plcore.sb[9][58]      3 3.8ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19301.A[1]      1 3.7ms
+                                                         prince_core.u_plcore.ml[10][42]      4 3.7ms
+                                                                           crypt_key[12]      1 3.7ms
+                                                                           crypt_key[40]      1 3.7ms
+                                                             U_reg_aes.reg_crypt_key[32]      3 3.7ms
+                                                                          crypt_key[115]      1 3.7ms
+                                                                       crypt_textout[60]      1 3.7ms
+                                                                      U_reg_aes.busy_usb      1 3.7ms
+                                                          prince_core.u_plcore.ak[1][22]      4 3.7ms
+                                                             prince_core.u_plcore.in[61]      4 3.7ms
+                                                                           write_data[2]      3 3.7ms
+                                                          prince_core.u_plcore.sb[6][53]      3 3.7ms
+                                                        U_reg_aes.reg_crypt_cipherin[95]      2 3.7ms
+                                             $auto$alumacc.cc:512:replace_alu$2007.Y[23]      1 3.7ms
+                                                          prince_core.u_plcore.ml[0][36]      1 3.7ms
+                                                               U_usb_reg_fe.usb_addr[17]      1 3.7ms
+                                                                           crypt_key[32]      1 3.6ms
+                                                                      crypt_cipherin[55]      1 3.6ms
+                                                                      crypt_cipherin[45]      1 3.6ms
+                                                          U_reg_aes.reg_crypt_textin[12]      3 3.6ms
+                                                          U_reg_aes.reg_crypt_textin[18]      3 3.6ms
+                                                          prince_core.u_plcore.sb[7][34]      3 3.6ms
+                                                             U_reg_aes.reg_crypt_key[40]      3 3.6ms
+                                                              prince_core.u_plcore.in[8]      4 3.6ms
+                                                             U_reg_aes.reg_crypt_key[56]      3 3.6ms
+                                                          U_reg_aes.reg_crypt_textin[46]      3 3.6ms
+                                                              U_reg_aes.reg_crypt_key[3]      3 3.6ms
+                                                                       crypt_textout[11]      1 3.5ms
+                     $techmap21147$abc$18446$auto$blifparse.cc:557:parse_blif$19065.A[0]      1 3.5ms
+                                                          prince_core.u_plcore.sb[4][51]      3 3.5ms
+                                                                       crypt_textout[44]      1 3.5ms
+                                                                            crypt_key[9]      1 3.5ms
+                                                          prince_core.u_plcore.sb[6][35]      3 3.5ms
+                                                          prince_core.u_plcore.sb[6][55]      3 3.5ms
+                                                          prince_core.u_plcore.sb[0][45]      3 3.5ms
+                                                                      crypt_cipherin[20]      1 3.5ms
+                                                                       crypt_textout[33]      1 3.5ms
+                                                              U_reg_aes.reg_crypt_key[8]      3 3.5ms
+                                                          U_reg_aes.reg_crypt_textin[58]      3 3.5ms
+                                                          prince_core.u_plcore.sb[3][53]      3 3.5ms
+                                                          prince_core.u_plcore.ml[6][47]      4 3.5ms
+                                                             U_reg_aes.reg_crypt_key[80]      3 3.4ms
+                                                        U_reg_aes.reg_crypt_cipherin[12]      2 3.4ms
+                                             $auto$alumacc.cc:512:replace_alu$2007.Y[10]      1 3.4ms
+                                                                       crypt_textout[31]      1 3.4ms
+                                                                           crypt_key[92]      1 3.4ms
+                                                                  U_reg_aes.buildtime[6]      1 3.4ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19098.A[6]      1 3.4ms
+                                                       U_reg_aes.reg_crypt_cipherout[21]      1 3.4ms
+                     $techmap20632$abc$18446$auto$blifparse.cc:557:parse_blif$18518.A[0]     12 3.4ms
+                                             $auto$alumacc.cc:512:replace_alu$2013.Y[21]      4 3.4ms
+                                                       U_reg_aes.reg_crypt_cipherin[119]      2 3.4ms
+                                                          prince_core.u_plcore.ak[2][19]      4 3.4ms
+                                                                           crypt_key[20]      1 3.4ms
+                                                                       crypt_textout[43]      1 3.4ms
+                     $techmap20618$abc$18446$auto$blifparse.cc:557:parse_blif$18502.A[0]     12 3.4ms
+                                                           prince_core.u_plcore.ak[1][7]      4 3.4ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19333.A[6]      1 3.4ms
+                     $techmap20613$abc$18446$auto$blifparse.cc:557:parse_blif$18497.A[0]     12 3.4ms
+                                                          prince_core.u_plcore.sb[0][30]      3 3.4ms
+                                                             U_reg_aes.reg_crypt_key[86]      3 3.4ms
+                                                          prince_core.u_plcore.sb[8][18]      3 3.4ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19265.A[6]      2 3.4ms
+                                                        U_reg_aes.reg_crypt_cipherin[19]      2 3.4ms
+                                                          prince_core.u_plcore.sb[7][56]      3 3.3ms
+                                                          prince_core.u_plcore.sb[2][37]      3 3.3ms
+                                                             U_reg_aes.reg_crypt_key[52]      4 3.3ms
+                                                          prince_core.u_plcore.sb[1][53]      3 3.3ms
+                                                         prince_core.u_plcore.ml[10][31]      4 3.3ms
+                                                                           crypt_key[49]      1 3.3ms
+                                                                          reg_address[9]      1 3.3ms
+                                                       U_reg_aes.reg_crypt_cipherout[11]      1 3.3ms
+                                                       U_reg_aes.reg_crypt_cipherin[107]      3 3.3ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19291.A[3]      1 3.3ms
+                                                                            crypt_key[5]      1 3.3ms
+                     $techmap21143$abc$18446$auto$blifparse.cc:557:parse_blif$19066.A[4]      1 3.3ms
+                                                         prince_core.u_plcore.ml[10][15]      4 3.3ms
+                                                          prince_core.u_plcore.ak[3][34]      4 3.3ms
+                                                          prince_core.u_plcore.ak[0][15]      4 3.3ms
+                                                             prince_core.u_plcore.in[56]      4 3.3ms
+                                                           prince_core.u_plcore.sb[9][7]      3 3.3ms
+                                                                 U_reg_aes.buildtime[20]      1 3.3ms
+                                                           prince_core.u_plcore.ml[6][5]      4 3.3ms
+                     $techmap20574$abc$18446$auto$blifparse.cc:557:parse_blif$18463.A[0]      5 3.3ms
+                                                             U_reg_aes.reg_crypt_key[22]      3 3.3ms
+                                                           prince_core.u_plcore.ak[3][8]      4 3.2ms
+                                                                 U_usb_reg_fe.usb_din[5]      1 3.2ms
+                                                                         clk_settings[0]      3 3.2ms
+                                                          prince_core.u_plcore.ak[0][57]      4 3.2ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18702.A[2]      2 3.2ms
+                                                          prince_core.u_plcore.sb[2][44]      3 3.2ms
+                                                         U_reg_aes.reg_crypt_cipherin[5]      2 3.2ms
+                                                          prince_core.u_plcore.sb[9][60]      3 3.2ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19355.A[5]      1 3.2ms
+                                                             U_reg_aes.reg_crypt_key[76]      4 3.2ms
+                                                           prince_core.u_plcore.ak[7][6]      1 3.2ms
+                                                          prince_core.u_plcore.sb[4][57]      3 3.2ms
+                                                          prince_core.u_plcore.ml[7][29]      4 3.2ms
+                                                                      crypt_cipherin[43]      1 3.2ms
+                                                        U_reg_aes.reg_crypt_cipherin[89]      2 3.2ms
+                                                       U_reg_aes.reg_crypt_cipherout[53]      1 3.2ms
+                                              $auto$alumacc.cc:512:replace_alu$2010.Y[6]      1 3.2ms
+                                                                 U_reg_aes.buildtime[29]      1 3.2ms
+                                                          prince_core.u_plcore.ml[6][58]      4 3.1ms
+                                                          prince_core.u_plcore.sb[9][21]      3 3.1ms
+                     $techmap20817$abc$18446$auto$blifparse.cc:557:parse_blif$18719.A[0]     16 3.1ms
+                                                          U_reg_aes.reg_crypt_textin[64]      2 3.1ms
+                                                             U_reg_aes.reg_crypt_key[93]      3 3.1ms
+                                                         U_reg_aes.reg_crypt_cipherin[6]      2 3.1ms
+                                                          prince_core.u_plcore.sb[2][56]      3 3.1ms
+                                              $auto$alumacc.cc:512:replace_alu$2007.Y[5]      1 3.1ms
+                     $techmap20598$abc$18446$auto$blifparse.cc:557:parse_blif$18487.A[1]      3 3.1ms
+                                                             U_reg_aes.reg_crypt_key[57]      4 3.1ms
+                     $techmap20650$abc$18446$auto$blifparse.cc:557:parse_blif$18538.A[1]     12 3.1ms
+                     $techmap20618$abc$18446$auto$blifparse.cc:557:parse_blif$18502.A[1]     12 3.1ms
+                                                                           crypt_key[89]      1 3.1ms
+                                                        U_reg_aes.reg_crypt_cipherin[97]      3 3.1ms
+                                                          prince_core.u_plcore.ml[9][10]      4 3.1ms
+                     $techmap20695$abc$18446$auto$blifparse.cc:557:parse_blif$18588.A[2]     12 3.1ms
+                     $techmap20581$abc$18446$auto$blifparse.cc:557:parse_blif$18447.A[1]     12 3.1ms
+                                             $auto$alumacc.cc:512:replace_alu$2010.Y[19]      1 3.1ms
+                                                                      crypt_cipherin[14]      1 3.1ms
+                                              $auto$alumacc.cc:512:replace_alu$2010.Y[9]      1 3.1ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19200.A[5]      1 3.1ms
+                                                                       crypt_textout[15]      1 3.0ms
+                                                       U_reg_aes.reg_crypt_cipherin[121]      2 3.0ms
+                                                             U_reg_aes.reg_crypt_key[95]      3 3.0ms
+                                                          prince_core.u_plcore.ml[8][33]      4 3.0ms
+                     $techmap20600$abc$18446$auto$blifparse.cc:557:parse_blif$18482.A[1]     12 3.0ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19392.A[6]      2 3.0ms
+                                                          prince_core.u_plcore.sb[7][37]      3 3.0ms
+                                                           prince_core.u_plcore.sb[1][3]      3 3.0ms
+                                                             prince_core.u_plcore.k0p[0]      1 3.0ms
+                                                                          crypt_key[102]      1 3.0ms
+                                                             prince_core.u_plcore.in[32]      4 3.0ms
+                                              $auto$alumacc.cc:512:replace_alu$2013.Y[9]      2 3.0ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18532.A[3]      9 3.0ms
+                                                          prince_core.u_plcore.sb[7][48]      3 3.0ms
+                                                            U_reg_aes.reg_crypt_key[109]      3 3.0ms
+                                                          U_reg_aes.reg_crypt_textin[42]      3 3.0ms
+                     $techmap20592$abc$18446$auto$blifparse.cc:557:parse_blif$18476.A[1]      3 3.0ms
+                                                          prince_core.u_plcore.ak[7][43]      1 2.9ms
+                                                        U_reg_aes.reg_crypt_cipherin[27]      2 2.9ms
+                                                           prince_core.u_plcore.sb[3][1]      3 2.9ms
+                                                            U_reg_aes.reg_crypt_key[101]      3 2.9ms
+                                                           prince_core.u_plcore.ak[2][5]      4 2.9ms
+                                                                      crypt_cipherin[13]      1 2.9ms
+                                                          prince_core.u_plcore.sb[9][30]      3 2.9ms
+                                                          prince_core.u_plcore.ak[2][18]      4 2.9ms
+                                                       U_reg_aes.reg_crypt_cipherin[106]      2 2.9ms
+                                                          U_reg_aes.reg_crypt_textin[33]      4 2.9ms
+                                                         U_reg_aes.reg_crypt_textin[125]      2 2.9ms
+                                                                       crypt_textout[23]      1 2.9ms
+                                                          prince_core.u_plcore.sb[4][55]      3 2.9ms
+                                                          prince_core.u_plcore.sb[3][61]      3 2.9ms
+                                                             prince_core.u_plcore.in[22]      4 2.9ms
+                                                                      crypt_cipherin[32]      1 2.8ms
+                     $techmap20741$abc$18446$auto$blifparse.cc:557:parse_blif$18643.A[0]      9 2.8ms
+                                                          prince_core.u_plcore.sb[0][26]      3 2.8ms
+                                                                       crypt_textout[58]      1 2.8ms
+                                                                           crypt_key[37]      1 2.8ms
+                                                          U_reg_aes.reg_crypt_textin[88]      2 2.8ms
+                                                          prince_core.u_plcore.ml[7][12]      4 2.8ms
+                                                           prince_core.u_plcore.sb[9][9]      3 2.8ms
+                                                             prince_core.u_plcore.in[50]      4 2.8ms
+                                             $auto$alumacc.cc:512:replace_alu$2010.Y[11]      1 2.8ms
+                                                             U_reg_aes.reg_crypt_key[81]      3 2.8ms
+                                                          prince_core.u_plcore.sb[0][11]      3 2.8ms
+                                                                       crypt_textout[62]      1 2.8ms
+                                                          U_reg_aes.reg_crypt_textin[21]      3 2.8ms
+                                                           prince_core.u_plcore.sb[7][6]      3 2.8ms
+                                                                U_usb_reg_fe.usb_addr[2]      1 2.8ms
+                                                             U_reg_aes.reg_crypt_key[69]      4 2.8ms
+                                                          prince_core.u_plcore.ml[9][28]      4 2.8ms
+                                                                          crypt_key[124]      1 2.8ms
+                                                              prince_core.u_plcore.in[2]      4 2.8ms
+                                                                 U_reg_aes.buildtime[11]      1 2.8ms
+                     $techmap20662$abc$18446$auto$blifparse.cc:557:parse_blif$18551.A[0]     12 2.8ms
+                     $techmap20669$abc$18446$auto$blifparse.cc:557:parse_blif$18560.A[0]     12 2.8ms
+                                                             prince_core.u_plcore.in[47]      4 2.8ms
+                                                          prince_core.u_plcore.sb[6][58]      3 2.8ms
+                                                             prince_core.u_plcore.in[63]      4 2.8ms
+                                                               U_usb_reg_fe.usb_addr[14]      1 2.8ms
+                                                            U_reg_aes.reg_crypt_key[122]      3 2.8ms
+                                                             prince_core.u_plcore.in[59]      4 2.8ms
+                                                                      crypt_cipherin[18]      1 2.8ms
+                                                       U_reg_aes.reg_crypt_cipherin[111]      2 2.8ms
+                                                             prince_core.u_plcore.in[29]      4 2.8ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19341.A[3]      1 2.8ms
+                     $techmap20642$abc$18446$auto$blifparse.cc:557:parse_blif$18530.A[1]     12 2.8ms
+                     $techmap20667$abc$18446$auto$blifparse.cc:557:parse_blif$18557.A[1]     12 2.8ms
+                     $techmap20578$abc$18446$auto$blifparse.cc:557:parse_blif$18460.A[1]      4 2.7ms
+                                                          prince_core.u_plcore.sb[0][27]      3 2.7ms
+                                                                          crypt_key[127]      1 2.7ms
+                                                                       crypt_cipherin[0]      1 2.7ms
+                                                          prince_core.u_plcore.sb[8][32]      3 2.7ms
+                                                        U_reg_aes.reg_crypt_cipherin[87]      2 2.7ms
+                                                            U_reg_aes.reg_crypt_key[121]      3 2.7ms
+                                                          prince_core.u_plcore.sb[6][37]      3 2.7ms
+                                                          prince_core.u_plcore.sb[9][11]      3 2.7ms
+                     $techmap20814$abc$18446$auto$blifparse.cc:557:parse_blif$18721.A[4]      4 2.7ms
+                                                             U_reg_aes.reg_crypt_key[85]      3 2.7ms
+                                                        U_reg_aes.reg_crypt_cipherin[23]      2 2.7ms
+                                                          prince_core.u_plcore.ml[5][19]      4 2.7ms
+                                              $auto$alumacc.cc:512:replace_alu$2010.Y[2]      1 2.7ms
+                                                          prince_core.u_plcore.ak[1][13]      4 2.7ms
+                     $techmap21199$abc$18446$auto$blifparse.cc:557:parse_blif$19173.A[4]      1 2.7ms
+                                                           prince_core.u_plcore.sb[1][5]      3 2.7ms
+                                                             prince_core.u_plcore.in[58]      4 2.7ms
+                                                          prince_core.u_plcore.sb[9][54]      3 2.7ms
+                                                           prince_core.u_plcore.ak[6][2]      1 2.7ms
+                                                          prince_core.u_plcore.ml[8][32]      4 2.7ms
+                                                                       crypt_cipherin[3]      1 2.7ms
+                                                   U_reg_aes.reg_crypt_cipherout_usb[10]      1 2.7ms
+                                                          prince_core.u_plcore.sb[2][30]      3 2.7ms
+                                                          prince_core.u_plcore.ak[2][50]      4 2.7ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18586.A[0]      3 2.7ms
+                                                          prince_core.u_plcore.ml[8][26]      4 2.7ms
+                                                          prince_core.u_plcore.sb[3][60]      3 2.7ms
+                                                          prince_core.u_plcore.ml[8][22]      4 2.7ms
+                                                          prince_core.u_plcore.ak[3][12]      4 2.7ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19152.A[4]      1 2.7ms
+                                                         prince_core.u_plcore.sb[10][35]      3 2.7ms
+                                                         prince_core.u_plcore.sb[10][59]      3 2.7ms
+                                             $auto$alumacc.cc:512:replace_alu$2013.Y[29]      2 2.7ms
+                                                          prince_core.u_plcore.ml[2][42]      1 2.7ms
+                                                          prince_core.u_plcore.sb[7][42]      3 2.7ms
+                                                                      crypt_cipherin[31]      1 2.7ms
+                                                                 U_reg_aes.buildtime[13]      1 2.7ms
+                                                          prince_core.u_plcore.ak[2][16]      4 2.7ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19111.A[5]      1 2.7ms
+                                                                      crypt_cipherin[57]      1 2.7ms
+                                                          U_reg_aes.reg_crypt_textin[39]      3 2.7ms
+                                                          prince_core.u_plcore.ak[1][11]      4 2.6ms
+                                                                 U_reg_aes.buildtime[25]      1 2.6ms
+                                                          prince_core.u_plcore.ml[0][50]      1 2.6ms
+                                                                  prince_core.Key_r[102]      2 2.6ms
+                                                          prince_core.u_plcore.ml[10][1]      4 2.6ms
+                                                             prince_core.u_plcore.in[35]      4 2.6ms
+                                                   U_reg_aes.reg_crypt_cipherout_usb[18]      1 2.6ms
+                                                          prince_core.u_plcore.sb[8][25]      3 2.6ms
+                                                       U_reg_aes.reg_crypt_cipherin[100]      3 2.6ms
+                                                          U_reg_aes.reg_crypt_textin[31]      3 2.6ms
+                                                             prince_core.u_plcore.in[45]      4 2.6ms
+                                                         U_reg_aes.reg_crypt_textin[121]      2 2.6ms
+                     $techmap20657$abc$18446$auto$blifparse.cc:557:parse_blif$18547.A[1]     12 2.6ms
+                                                          prince_core.u_plcore.sb[7][18]      3 2.6ms
+                                                                           crypt_key[83]      1 2.6ms
+                                                          prince_core.u_plcore.ml[7][20]      4 2.6ms
+                                                            U_reg_aes.reg_crypt_key[111]      3 2.6ms
+                                                                           crypt_key[77]      1 2.6ms
+                                                             U_reg_aes.reg_crypt_key[47]      3 2.6ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19401.A[1]      1 2.6ms
+                                                          prince_core.u_plcore.sb[6][57]      3 2.5ms
+                     $techmap20627$abc$18446$auto$blifparse.cc:557:parse_blif$18511.A[1]     12 2.5ms
+                     $techmap20577$abc$18446$auto$blifparse.cc:557:parse_blif$18465.A[1]      2 2.5ms
+                                                             U_reg_aes.reg_crypt_key[34]      3 2.5ms
+                                                           prince_core.u_plcore.ml[9][7]      4 2.5ms
+                                                          prince_core.u_plcore.sb[7][26]      3 2.5ms
+                                                          prince_core.u_plcore.sb[1][41]      3 2.5ms
+                                                          prince_core.u_plcore.ak[1][56]      4 2.5ms
+                                                          prince_core.u_plcore.ml[9][11]      4 2.5ms
+                                                                         clk_settings[1]      2 2.5ms
+                                                         prince_core.u_plcore.sb[10][49]      3 2.5ms
+                                                            U_reg_aes.reg_crypt_key[118]      3 2.5ms
+                     $techmap20639$abc$18446$auto$blifparse.cc:557:parse_blif$18527.A[0]     12 2.5ms
+                                                         prince_core.u_plcore.ml[10][21]      4 2.5ms
+                                                          prince_core.u_plcore.ml[5][24]      4 2.5ms
+                                                          prince_core.u_plcore.sb[7][63]      3 2.5ms
+                                                          prince_core.u_plcore.ak[4][35]      4 2.5ms
+                                                          prince_core.u_plcore.ak[3][56]      4 2.5ms
+                                                               U_usb_reg_fe.usb_addr[18]      1 2.5ms
+                                                       U_reg_aes.reg_crypt_cipherout[34]      1 2.5ms
+                                                                           write_data[1]      3 2.5ms
+                                                          prince_core.u_plcore.sb[9][39]      3 2.5ms
+                                                         U_reg_aes.reg_crypt_textin[102]      2 2.5ms
+                                                                          crypt_key[114]      1 2.5ms
+                                                                          crypt_key[100]      1 2.5ms
+                     $techmap20655$abc$18446$auto$blifparse.cc:557:parse_blif$18544.A[0]     12 2.5ms
+                                                         prince_core.u_plcore.sb[10][32]      3 2.5ms
+                                                          U_reg_aes.reg_crypt_textin[37]      3 2.5ms
+                                                          prince_core.u_plcore.ml[7][59]      4 2.5ms
+                                                        U_reg_aes.reg_crypt_cipherin[90]      2 2.5ms
+                                                          prince_core.u_plcore.sb[6][24]      3 2.5ms
+                                                             U_reg_aes.reg_crypt_key[39]      3 2.5ms
+                                                          prince_core.u_plcore.sb[7][47]      3 2.5ms
+                                                          prince_core.u_plcore.ak[8][44]      1 2.5ms
+                                                          prince_core.u_plcore.sb[7][19]      3 2.5ms
+                                                          prince_core.u_plcore.sb[4][48]      3 2.5ms
+                                                                      crypt_cipherin[59]      1 2.5ms
+                                                           prince_core.u_plcore.sb[9][4]      3 2.4ms
+                     $techmap21285$abc$18446$auto$blifparse.cc:557:parse_blif$19324.A[2]      1 2.4ms
+                                                       U_reg_aes.reg_crypt_cipherout[59]      1 2.4ms
+                                                          prince_core.u_plcore.sb[9][23]      3 2.4ms
+                                                                 U_reg_aes.buildtime[14]      1 2.4ms
+                                                          U_reg_aes.reg_crypt_textin[13]      3 2.4ms
+                                                       U_reg_aes.reg_crypt_cipherin[125]      2 2.4ms
+                                                             prince_core.u_plcore.in[53]      4 2.4ms
+                                                                           crypt_key[34]      1 2.4ms
+                                                             U_reg_aes.reg_crypt_key[54]      4 2.4ms
+                                                                      crypt_cipherin[37]      1 2.4ms
+                                                             U_reg_aes.reg_crypt_key[45]      3 2.4ms
+                                                             U_reg_aes.reg_crypt_key[53]      3 2.4ms
+                                                          prince_core.u_plcore.ak[0][31]      4 2.4ms
+                                                          prince_core.u_plcore.sb[3][11]      3 2.4ms
+                                                          prince_core.u_plcore.sb[6][20]      3 2.4ms
+                                                       U_reg_aes.reg_crypt_cipherout[46]      1 2.4ms
+                     $techmap20632$abc$18446$auto$blifparse.cc:557:parse_blif$18518.A[1]     12 2.4ms
+                                                          prince_core.u_plcore.sb[5][61]      3 2.4ms
+                                                         prince_core.u_plcore.sb[10][54]      3 2.4ms
+                                                             U_reg_aes.reg_crypt_key[96]      3 2.4ms
+                     $techmap20684$abc$18446$auto$blifparse.cc:557:parse_blif$18575.A[1]      3 2.4ms
+                     $techmap21147$abc$18446$auto$blifparse.cc:557:parse_blif$19065.A[2]      1 2.4ms
+                                                          U_reg_aes.reg_crypt_textin[85]      2 2.4ms
+                                                          prince_core.u_plcore.ml[5][54]      4 2.4ms
+                                                                      crypt_cipherin[63]      1 2.4ms
+                                                            U_reg_aes.reg_crypt_key[107]      3 2.4ms
+                                                          prince_core.u_plcore.ak[8][23]      1 2.4ms
+                                                          prince_core.u_plcore.sb[1][20]      3 2.4ms
+                                                             U_reg_aes.reg_crypt_key[99]      4 2.4ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19267.A[5]      1 2.4ms
+                                                             prince_core.u_plcore.in[16]      4 2.4ms
+                                                          prince_core.u_plcore.ml[7][50]      4 2.4ms
+                                                          prince_core.u_plcore.ml[5][32]      4 2.4ms
+                                                                          crypt_key[108]      1 2.4ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19253.A[6]      2 2.4ms
+                                                           U_reg_aes.reg_crypt_textin[7]      3 2.4ms
+                                                                      crypt_cipherin[11]      1 2.4ms
+                                                        U_reg_aes.reg_crypt_cipherin[31]      2 2.4ms
+                                                        U_reg_aes.reg_crypt_cipherin[71]      2 2.4ms
+                                                           prince_core.u_plcore.ml[4][7]      1 2.4ms
+                                                                       crypt_textout[27]      1 2.4ms
+                                                         prince_core.u_plcore.ml[10][41]      4 2.3ms
+                                             $auto$alumacc.cc:512:replace_alu$2013.Y[16]      2 2.3ms
+                                                                 U_reg_aes.buildtime[16]      1 2.3ms
+                                                                           crypt_key[17]      1 2.3ms
+                     $techmap20646$abc$18446$auto$blifparse.cc:557:parse_blif$18534.A[1]     12 2.3ms
+                     $techmap20913$abc$18446$auto$blifparse.cc:557:parse_blif$18824.A[3]      1 2.3ms
+                                                          prince_core.u_plcore.ml[8][35]      4 2.3ms
+                                                          prince_core.u_plcore.sb[0][51]      3 2.3ms
+                                             $abc$18446$auto$rtlil.cc:3492:NotGate$18437      1 2.3ms
+                                                          prince_core.u_plcore.sb[7][16]      3 2.3ms
+                                                          prince_core.u_plcore.ml[1][28]      1 2.3ms
+                                                             U_reg_aes.reg_crypt_key[17]      3 2.3ms
+                                                       U_reg_aes.reg_crypt_cipherin[102]      2 2.3ms
+                                                           prince_core.u_plcore.sb[2][6]      3 2.3ms
+                                                                  U_reg_aes.buildtime[8]      1 2.3ms
+                                                        U_reg_aes.reg_crypt_cipherin[49]      2 2.3ms
+                     $techmap20669$abc$18446$auto$blifparse.cc:557:parse_blif$18560.A[1]     12 2.3ms
+                                                          prince_core.u_plcore.ml[4][44]      1 2.3ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19078.A[1]      2 2.3ms
+                                                          prince_core.u_plcore.sb[9][20]      3 2.3ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19216.A[3]      1 2.3ms
+                                                          prince_core.u_plcore.sb[1][33]      3 2.3ms
+                                                           prince_core.u_plcore.sb[3][5]      3 2.3ms
+                                                          prince_core.u_plcore.ak[2][52]      4 2.3ms
+                                                       U_reg_aes.reg_crypt_cipherin[118]      2 2.3ms
+                                                          prince_core.u_plcore.sb[7][44]      3 2.3ms
+                                                          prince_core.u_plcore.sb[9][26]      3 2.3ms
+                                                             prince_core.u_plcore.in[62]      4 2.3ms
+                     $techmap21231$abc$18446$auto$blifparse.cc:557:parse_blif$19245.A[1]      1 2.3ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19111.A[2]      2 2.3ms
+                                                          prince_core.u_plcore.ml[3][36]      1 2.3ms
+                                                          prince_core.u_plcore.sb[7][17]      3 2.3ms
+                                                          prince_core.u_plcore.ml[0][26]      1 2.3ms
+                                                          prince_core.u_plcore.sb[2][29]      3 2.3ms
+                     $techmap20646$abc$18446$auto$blifparse.cc:557:parse_blif$18534.A[0]     12 2.3ms
+                                                          prince_core.u_plcore.ml[3][56]      1 2.3ms
+                                                         U_reg_aes.reg_crypt_textin[124]      2 2.3ms
+                                                           prince_core.u_plcore.sb[2][4]      3 2.3ms
+                                                           prince_core.u_plcore.sb[2][7]      3 2.3ms
+                     $techmap20602$abc$18446$auto$blifparse.cc:557:parse_blif$18491.A[0]      2 2.3ms
+                                                          prince_core.u_plcore.ml[6][59]      4 2.3ms
+                                                                          crypt_key[122]      1 2.3ms
+                                                          prince_core.u_plcore.sb[9][34]      3 2.2ms
+                                                          prince_core.u_plcore.ml[7][40]      4 2.2ms
+                                                          prince_core.u_plcore.ml[2][45]      1 2.2ms
+                                             $abc$18446$auto$rtlil.cc:3492:NotGate$18439      1 2.2ms
+                                                       U_reg_aes.reg_crypt_cipherout[42]      1 2.2ms
+                                                          prince_core.u_plcore.sb[4][20]      3 2.2ms
+                                                          prince_core.u_plcore.ak[4][54]      4 2.2ms
+                                                          U_reg_aes.reg_crypt_textin[41]      3 2.2ms
+                                                           prince_core.u_plcore.sb[6][5]      3 2.2ms
+                                                           prince_core.u_plcore.ml[8][3]      4 2.2ms
+                                      $abc$18446$auto$simplemap.cc:189:logic_reduce$6096      1 2.2ms
+                                                          prince_core.u_plcore.ml[7][49]      4 2.2ms
+                                                       U_reg_aes.reg_crypt_cipherout[50]      1 2.2ms
+                                                          prince_core.u_plcore.sb[4][59]      3 2.2ms
+                                                             U_reg_aes.reg_crypt_key[13]      3 2.2ms
+                                                          prince_core.u_plcore.ml[5][55]      4 2.2ms
+                                             $auto$alumacc.cc:512:replace_alu$2013.Y[24]      2 2.2ms
+                                                          prince_core.u_plcore.ml[4][54]      1 2.2ms
+                                                                           crypt_key[63]      1 2.2ms
+                                                                      crypt_cipherin[48]      1 2.2ms
+                                                           prince_core.u_plcore.ak[0][7]      4 2.2ms
+                                                          prince_core.u_plcore.ak[5][59]      1 2.2ms
+                                                                         clk_settings[2]      2 2.2ms
+                                              $auto$alumacc.cc:512:replace_alu$2010.Y[7]      1 2.2ms
+                                                          prince_core.u_plcore.ml[5][46]      4 2.2ms
+                                                          U_reg_aes.reg_crypt_textin[25]      3 2.2ms
+                                                          prince_core.u_plcore.sb[1][24]      3 2.2ms
+                                             $abc$18446$auto$rtlil.cc:3492:NotGate$18431      1 2.2ms
+                     $techmap21281$abc$18446$auto$blifparse.cc:557:parse_blif$19361.A[1]      1 2.2ms
+                                                          prince_core.u_plcore.ml[9][58]      4 2.2ms
+                                                             U_reg_aes.reg_crypt_key[42]      3 2.2ms
+                                                          prince_core.u_plcore.ak[6][31]      1 2.2ms
+                                                           prince_core.u_plcore.sb[6][8]      3 2.2ms
+                                                          prince_core.u_plcore.ml[7][11]      4 2.2ms
+                                                          prince_core.u_plcore.ak[1][51]      4 2.2ms
+                                                        U_reg_aes.reg_crypt_cipherin[11]      3 2.2ms
+                                                         prince_core.u_plcore.ml[10][33]      4 2.2ms
+                                                          prince_core.u_plcore.ml[5][52]      4 2.2ms
+                                                          U_reg_aes.reg_crypt_textin[49]      3 2.2ms
+                                                          U_reg_aes.reg_crypt_textin[89]      2 2.2ms
+                                                           prince_core.u_plcore.ml[9][2]      4 2.2ms
+                                                          prince_core.u_plcore.ml[6][23]      4 2.2ms
+                                                             prince_core.u_plcore.in[25]      4 2.2ms
+                                                          prince_core.u_plcore.ak[8][48]      1 2.2ms
+                                                          prince_core.u_plcore.ml[9][41]      4 2.2ms
+                     $techmap20627$abc$18446$auto$blifparse.cc:557:parse_blif$18511.A[0]     12 2.2ms
+                                                          U_reg_aes.reg_crypt_textin[97]      3 2.2ms
+                                                          prince_core.u_plcore.ak[3][16]      4 2.2ms
+                                                          prince_core.u_plcore.ak[4][43]      4 2.2ms
+                                                        U_reg_aes.reg_crypt_cipherin[51]      2 2.1ms
+                     $techmap21244$abc$18446$auto$blifparse.cc:557:parse_blif$19288.A[5]      1 2.1ms
+                     $techmap20639$abc$18446$auto$blifparse.cc:557:parse_blif$18527.A[1]     12 2.1ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19192.A[0]      2 2.1ms
+                                                          prince_core.u_plcore.sb[5][59]      3 2.1ms
+                                                          prince_core.u_plcore.ak[2][17]      4 2.1ms
+                                                         prince_core.u_plcore.sb[10][60]      3 2.1ms
+                                                                   prince_core.Key_r[78]      2 2.1ms
+                                                         prince_core.u_plcore.sb[10][40]      3 2.1ms
+                                                          prince_core.u_plcore.sb[9][35]      3 2.1ms
+                                                          prince_core.u_plcore.sb[8][36]      3 2.1ms
+                                                          prince_core.u_plcore.sb[3][62]      3 2.1ms
+                                                                       crypt_cipherin[2]      1 2.1ms
+                                                          prince_core.u_plcore.ml[8][17]      4 2.1ms
+                                                          prince_core.u_plcore.ak[2][63]      4 2.1ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19200.A[4]      1 2.1ms
+                                                          U_reg_aes.reg_crypt_textin[17]      3 2.1ms
+                     $techmap20681$abc$18446$auto$blifparse.cc:557:parse_blif$18573.A[3]      3 2.1ms
+                                                                      crypt_cipherin[30]      1 2.1ms
+                                                               U_usb_reg_fe.usb_addr[16]      1 2.1ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18506.A[1]      4 2.1ms
+                                                          prince_core.u_plcore.ak[7][38]      1 2.1ms
+                     $techmap21283$abc$18446$auto$blifparse.cc:557:parse_blif$19367.A[4]      1 2.1ms
+                                                                 U_usb_reg_fe.usb_din[0]      1 2.1ms
+                                                          prince_core.u_plcore.ml[3][54]      1 2.1ms
+                                                       U_reg_aes.reg_crypt_cipherout[27]      1 2.1ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19341.A[4]      1 2.1ms
+                                                                 usb_timer_heartbeat[11]      1 2.1ms
+                     $techmap21214$abc$18446$auto$blifparse.cc:557:parse_blif$19209.A[4]      1 2.1ms
+                                                           prince_core.u_plcore.ml[9][5]      4 2.1ms
+                                                           prince_core.u_plcore.ml[2][4]      1 2.1ms
+                                                                           crypt_key[25]      1 2.1ms
+                                                            U_reg_aes.reg_crypt_key[105]      4 2.1ms
+                                                          U_reg_aes.reg_crypt_textin[10]      3 2.1ms
+                                                          prince_core.u_plcore.ak[8][22]      1 2.1ms
+                                                          prince_core.u_plcore.ml[8][61]      4 2.1ms
+                                             $auto$alumacc.cc:512:replace_alu$2007.Y[16]      1 2.1ms
+                                              $auto$alumacc.cc:512:replace_alu$2010.Y[0]      1 2.1ms
+                                                       U_reg_aes.reg_crypt_cipherin[114]      2 2.1ms
+                                                          U_reg_aes.reg_crypt_textin[77]      2 2.1ms
+                                                          U_reg_aes.reg_crypt_textin[91]      2 2.1ms
+                                                          prince_core.u_plcore.sb[1][12]      3 2.1ms
+                                                          prince_core.u_plcore.sb[8][43]      3 2.1ms
+                                                                       crypt_textout[40]      1 2.1ms
+                                             $auto$alumacc.cc:512:replace_alu$2010.Y[22]      1 2.1ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19326.A[6]      2 2.1ms
+                                                           prince_core.u_plcore.ak[3][4]      4 2.1ms
+                                                          prince_core.u_plcore.ak[8][37]      1 2.1ms
+                                                                    U_usb_reg_fe.usb_wrn      1 2.1ms
+                                                          prince_core.u_plcore.sb[6][36]      3 2.1ms
+                                                          prince_core.u_plcore.sb[7][25]      3 2.1ms
+                                                    U_reg_aes.reg_crypt_cipherout_usb[3]      1 2.1ms
+                                                          prince_core.u_plcore.ml[6][22]      4 2.1ms
+                                                           prince_core.u_plcore.sb[8][5]      3 2.1ms
+                                                          prince_core.u_plcore.sb[6][34]      3 2.1ms
+                                                          prince_core.u_plcore.sb[6][13]      3 2.1ms
+                                                             U_reg_aes.reg_crypt_key[23]      4 2.1ms
+                                                         prince_core.u_plcore.sb[10][34]      3 2.1ms
+                                                          prince_core.u_plcore.ak[0][49]      4 2.1ms
+                                                                      crypt_cipherin[10]      1 2.1ms
+                                                          U_reg_aes.reg_crypt_textin[45]      3 2.1ms
+                                                          prince_core.u_plcore.sb[7][36]      3 2.1ms
+                                                             U_reg_aes.reg_crypt_key[97]      5 2.1ms
+                                                          prince_core.u_plcore.sb[1][28]      3 2.0ms
+                                                            U_reg_aes.reg_crypt_key[110]      3 2.0ms
+                                                                   prince_core.Key_r[79]      2 2.0ms
+                                                       U_reg_aes.reg_crypt_cipherout[54]      1 2.0ms
+                                                          prince_core.u_plcore.sb[9][44]      3 2.0ms
+                                                          prince_core.u_plcore.sb[1][23]      3 2.0ms
+                                                          prince_core.u_plcore.sb[2][12]      3 2.0ms
+                                                          prince_core.u_plcore.sb[5][46]      3 2.0ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18532.A[2]      8 2.0ms
+                                                             U_reg_aes.reg_crypt_key[75]      4 2.0ms
+                                                       U_reg_aes.reg_crypt_cipherout[32]      1 2.0ms
+                                                          U_reg_aes.reg_crypt_textin[38]      3 2.0ms
+                                                           prince_core.u_plcore.sb[5][5]      3 2.0ms
+                                                         prince_core.u_plcore.ml[10][11]      4 2.0ms
+                                                                 U_reg_aes.buildtime[31]      1 2.0ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19078.A[2]      2 2.0ms
+                                             $auto$alumacc.cc:512:replace_alu$2013.Y[20]      2 2.0ms
+                                                             U_reg_aes.reg_crypt_key[30]      4 2.0ms
+                                                          prince_core.u_plcore.ak[9][26]      1 2.0ms
+                                                        U_reg_aes.reg_crypt_cipherin[14]      2 2.0ms
+                                                          U_reg_aes.reg_crypt_textin[87]      2 2.0ms
+                                                        U_reg_aes.reg_crypt_cipherin[91]      2 2.0ms
+                                                                           write_data[3]      3 2.0ms
+                                                        U_reg_aes.reg_crypt_cipherin[70]      2 2.0ms
+                                                          prince_core.u_plcore.ak[3][13]      4 2.0ms
+                                                                       crypt_textout[42]      1 2.0ms
+                                                                       crypt_textout[37]      1 2.0ms
+                                                         U_reg_aes.reg_crypt_textin[101]      2 2.0ms
+                                                          prince_core.u_plcore.ml[6][44]      4 2.0ms
+                                             $auto$alumacc.cc:512:replace_alu$2010.Y[16]      1 2.0ms
+                     $techmap20629$abc$18446$auto$blifparse.cc:557:parse_blif$18519.A[1]      8 2.0ms
+                                                          prince_core.u_plcore.sb[4][49]      3 2.0ms
+                                                          U_reg_aes.reg_crypt_textin[73]      2 2.0ms
+                                                          prince_core.u_plcore.sb[0][36]      3 2.0ms
+                                                          prince_core.u_plcore.sb[3][17]      3 2.0ms
+                                                           prince_core.u_plcore.sb[8][9]      3 2.0ms
+                                             $auto$alumacc.cc:512:replace_alu$2007.Y[13]      1 2.0ms
+                                                          prince_core.u_plcore.sb[2][38]      3 2.0ms
+                                                           prince_core.u_plcore.sb[6][4]      3 2.0ms
+                     $techmap21222$abc$18446$auto$blifparse.cc:557:parse_blif$19229.A[0]      1 2.0ms
+                                                           prince_core.u_plcore.sb[7][4]      3 2.0ms
+                                                          prince_core.u_plcore.ml[5][30]      4 2.0ms
+                                                                 U_reg_aes.buildtime[28]      1 2.0ms
+                                                                  U_reg_aes.busy_pipe[0]      1 2.0ms
+                                                          U_reg_aes.reg_crypt_textin[14]      3 2.0ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19377.A[5]      1 2.0ms
+                                                          prince_core.u_plcore.ml[7][24]      4 2.0ms
+                                                          prince_core.u_plcore.sb[6][28]      3 2.0ms
+                                                                 U_reg_aes.buildtime[22]      1 2.0ms
+                                                          prince_core.u_plcore.ak[4][30]      4 2.0ms
+                                                           prince_core.u_plcore.sb[2][8]      3 2.0ms
+                                                          prince_core.u_plcore.ml[7][19]      4 2.0ms
+                     $techmap21244$abc$18446$auto$blifparse.cc:557:parse_blif$19288.A[4]      1 2.0ms
+                                                           prince_core.u_plcore.sb[8][2]      3 2.0ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19336.A[6]      1 2.0ms
+                                                          prince_core.u_plcore.ml[0][44]      1 1.9ms
+                                                          prince_core.u_plcore.ak[0][27]      4 1.9ms
+                                                          prince_core.u_plcore.ml[7][48]      4 1.9ms
+                                                          prince_core.u_plcore.ml[2][12]      1 1.9ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19086.A[5]      1 1.9ms
+                                                                  U_reg_aes.buildtime[2]      1 1.9ms
+                                                   U_reg_aes.reg_crypt_cipherout_usb[27]      1 1.9ms
+                                                        U_reg_aes.reg_crypt_cipherin[55]      2 1.9ms
+                                                          prince_core.u_plcore.ak[3][46]      4 1.9ms
+                                                          prince_core.u_plcore.ak[1][53]      4 1.9ms
+                                                                           crypt_key[88]      1 1.9ms
+                                                          prince_core.u_plcore.ak[1][26]      4 1.9ms
+                                             $auto$alumacc.cc:512:replace_alu$2013.Y[13]      2 1.9ms
+                                                          prince_core.u_plcore.sb[3][55]      3 1.9ms
+                                                          prince_core.u_plcore.ak[1][24]      4 1.9ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19255.A[6]      2 1.9ms
+                     $techmap21221$abc$18446$auto$blifparse.cc:557:parse_blif$19224.A[0]      1 1.9ms
+                                                          prince_core.u_plcore.sb[7][41]      3 1.9ms
+                     $techmap21222$abc$18446$auto$blifparse.cc:557:parse_blif$19229.A[3]      1 1.9ms
+                                                          U_reg_aes.reg_crypt_textin[24]      3 1.9ms
+                                                          prince_core.u_plcore.sb[9][31]      3 1.9ms
+                                                          prince_core.u_plcore.ak[1][49]      4 1.9ms
+                                                                 U_reg_aes.buildtime[15]      1 1.9ms
+                                                           prince_core.u_plcore.ml[6][7]      4 1.9ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19341.A[2]      1 1.9ms
+                                                          prince_core.u_plcore.sb[6][48]      3 1.9ms
+                                                          prince_core.u_plcore.sb[8][31]      3 1.9ms
+                                                                 U_reg_aes.buildtime[19]      1 1.9ms
+                                                           prince_core.u_plcore.ml[5][2]      4 1.9ms
+                                                          prince_core.u_plcore.ak[1][18]      4 1.9ms
+                                                                           crypt_key[84]      1 1.9ms
+                                                           prince_core.u_plcore.sb[0][2]      3 1.9ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18580.A[0]      5 1.9ms
+                                                          prince_core.u_plcore.sb[9][40]      3 1.9ms
+                                                        U_reg_aes.reg_crypt_cipherin[37]      2 1.9ms
+                                                          prince_core.u_plcore.sb[7][45]      3 1.9ms
+                                                          prince_core.u_plcore.sb[1][26]      3 1.9ms
+                                             $auto$alumacc.cc:512:replace_alu$2007.Y[11]      1 1.9ms
+                                                            U_reg_aes.reg_crypt_key[113]      3 1.9ms
+                                                        U_reg_aes.reg_crypt_cipherin[76]      2 1.9ms
+                                                          prince_core.u_plcore.ak[4][33]      4 1.9ms
+                                                        U_reg_aes.reg_crypt_cipherin[69]      2 1.9ms
+                                                          prince_core.u_plcore.ak[2][44]      4 1.9ms
+                                                          prince_core.u_plcore.sb[3][40]      3 1.9ms
+                                                          prince_core.u_plcore.sb[2][11]      3 1.9ms
+                                                              prince_core.u_plcore.in[9]      4 1.9ms
+                                                                           crypt_key[67]      1 1.9ms
+                                                          prince_core.u_plcore.ak[3][53]      4 1.9ms
+                                                       U_reg_aes.reg_crypt_cipherout[38]      1 1.9ms
+                                                                        U_reg_aes.done_r      1 1.9ms
+                                                          prince_core.u_plcore.sb[2][35]      3 1.9ms
+                                                         U_reg_aes.reg_crypt_textin[110]      2 1.9ms
+                                                                 U_reg_aes.buildtime[23]      1 1.9ms
+                                                          prince_core.u_plcore.ml[0][27]      1 1.9ms
+                                                                           crypt_key[57]      1 1.9ms
+                                                                      crypt_cipherin[26]      1 1.9ms
+                                                             U_reg_aes.reg_crypt_key[89]      3 1.9ms
+                     $techmap21251$abc$18446$auto$blifparse.cc:557:parse_blif$19282.A[1]      1 1.9ms
+                                                          prince_core.u_plcore.sb[5][43]      3 1.9ms
+                                                          prince_core.u_plcore.ml[9][35]      4 1.9ms
+                                                             U_reg_aes.reg_crypt_key[66]      3 1.9ms
+                                                          prince_core.u_plcore.ml[8][21]      4 1.9ms
+                                                                       crypt_textout[22]      1 1.9ms
+                                                         prince_core.u_plcore.ml[10][56]      4 1.9ms
+                                                          prince_core.u_plcore.ml[0][33]      1 1.9ms
+                                                          prince_core.u_plcore.sb[6][40]      3 1.9ms
+                     $techmap20817$abc$18446$auto$blifparse.cc:557:parse_blif$18719.A[2]      3 1.9ms
+                                                          U_reg_aes.reg_crypt_textin[32]      3 1.9ms
+                                                          prince_core.u_plcore.ml[8][57]      4 1.9ms
+                                                          prince_core.u_plcore.ak[3][32]      4 1.9ms
+                                                                        crypt_textout[9]      1 1.9ms
+                                                          prince_core.u_plcore.sb[7][58]      3 1.9ms
+                                                          prince_core.u_plcore.ml[5][12]      4 1.9ms
+                                             $auto$alumacc.cc:512:replace_alu$2010.Y[10]      1 1.9ms
+                                                          prince_core.u_plcore.ml[1][62]      1 1.8ms
+                                                          prince_core.u_plcore.ml[8][16]      4 1.8ms
+                                                          prince_core.u_plcore.ak[1][50]      4 1.8ms
+                     $techmap21306$abc$18446$auto$blifparse.cc:557:parse_blif$19386.A[1]      1 1.8ms
+                                                          U_reg_aes.reg_crypt_textin[94]      2 1.8ms
+                                                                       crypt_cipherin[6]      1 1.8ms
+                                                         prince_core.u_plcore.ak[10][38]      1 1.8ms
+                                             $abc$18446$auto$rtlil.cc:3492:NotGate$18399      1 1.8ms
+                     $techmap21262$abc$18446$auto$blifparse.cc:557:parse_blif$19320.A[4]      1 1.8ms
+                                                          prince_core.u_plcore.ml[7][60]      4 1.8ms
+                                                          prince_core.u_plcore.sb[1][37]      3 1.8ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19159.A[5]      1 1.8ms
+                                                                   prince_core.Key_r[75]      2 1.8ms
+                                                         prince_core.u_plcore.sb[10][37]      3 1.8ms
+                                                          prince_core.u_plcore.ak[4][55]      4 1.8ms
+                                                          prince_core.u_plcore.ak[0][54]      4 1.8ms
+                                                                           crypt_key[53]      1 1.8ms
+                                                          prince_core.u_plcore.sb[1][49]      3 1.8ms
+                                                          prince_core.u_plcore.ak[0][53]      4 1.8ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19111.A[6]      2 1.8ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19156.A[7]      1 1.8ms
+                                                         U_reg_aes.reg_crypt_cipherin[3]      2 1.8ms
+                                                                      crypt_cipherin[27]      1 1.8ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$18623.A[0]      5 1.8ms
+                                                               U_usb_reg_fe.usb_addr[13]      1 1.8ms
+                                                         U_reg_aes.reg_crypt_textin[117]      2 1.8ms
+                                                          prince_core.u_plcore.sb[4][33]      3 1.8ms
+                                                                  U_reg_aes.buildtime[9]      1 1.8ms
+                     $techmap20662$abc$18446$auto$blifparse.cc:557:parse_blif$18551.A[1]     12 1.8ms
+                                                          prince_core.u_plcore.ak[2][39]      4 1.8ms
+                                  $abc$18446$auto$blifparse.cc:557:parse_blif$19131.A[5]      1 1.8ms
+                                                          prince_core.u_plcore.ml[3][16]      1 1.8ms
+                                                           prince_core.u_plcore.sb[0][4]      3 1.8ms
+                                                          prince_core.u_plcore.sb[0][24]      3 1.8ms
+                                                                      crypt_cipherin[25]      1 1.8ms
+                     $techmap21238$abc$18446$auto$blifparse.cc:557:parse_blif$19275.A[3]      1 1.8ms
+                                                           prince_core.u_plcore.sb[2][3]      3 1.8ms
+                                                       U_reg_aes.reg_crypt_cipherout[45]      1 1.8ms
+                                                       U_reg_aes.reg_crypt_cipherout[20]      1 1.8ms
+                                                          prince_core.u_plcore.ak[4][48]      4 1.8ms
+                                                          prince_core.u_plcore.ak[6][62]      1 1.8ms
+                                                    U_reg_aes.reg_crypt_cipherout_usb[6]      1 1.8ms
+                                                          prince_core.u_plcore.ak[1][60]      4 1.8ms
+                                                         prince_core.u_plcore.ml[10][35]      4 1.8ms
+Info: Router2 time 10.96s
+Info: Running router1 to check that route is legal...
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 0 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:          0 |        0          0 |    0     0 |         0|       0.17       0.17|
+Info: Routing complete.
+Info: Router1 time 0.17s
+Info: Checksum: 0xebfae389
+
+Info: Critical path report for clock 'usb_clk_buf' (posedge -> posedge):
+Info: curr total
+Info:  0.1  0.1  Source $auto$ff.cc:337:slice$5637.Q
+Info:  1.5  1.6    Net reg_bytecnt[0] budget 4.004000 ns (104,82) -> (104,88)
+Info:                Sink $abc$18446$auto$blifparse.cc:557:parse_blif$19441.A1
+Info:  0.1  1.7  Source $abc$18446$auto$blifparse.cc:557:parse_blif$19441.O6
+Info:  0.0  1.7    Net $auto$alumacc.cc:512:replace_alu$2013.BB[3] budget 3.615000 ns (104,88) -> (104,88)
+Info:                Sink $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[0].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.S3
+Info:  0.4  2.1  Source $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[0].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  2.2    Net $auto$alumacc.cc:512:replace_alu$2013.CO[3] budget 4.004000 ns (104,88) -> (104,87)
+Info:                Sink $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[1].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.1  2.3  Source $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[1].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  2.4    Net $auto$alumacc.cc:512:replace_alu$2013.CO[7] budget 4.004000 ns (104,87) -> (104,86)
+Info:                Sink $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.1  2.5  Source $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  2.6    Net $auto$alumacc.cc:512:replace_alu$2013.CO[11] budget 4.004000 ns (104,86) -> (104,85)
+Info:                Sink $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[3].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.1  2.8  Source $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[3].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  2.9    Net $auto$alumacc.cc:512:replace_alu$2013.CO[15] budget 4.003000 ns (104,85) -> (104,84)
+Info:                Sink $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[4].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.1  3.0  Source $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[4].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  3.1    Net $auto$alumacc.cc:512:replace_alu$2013.CO[19] budget 4.003000 ns (104,84) -> (104,83)
+Info:                Sink $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[5].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.1  3.2  Source $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[5].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  3.3    Net $auto$alumacc.cc:512:replace_alu$2013.CO[23] budget 4.003000 ns (104,83) -> (104,82)
+Info:                Sink $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[6].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.1  3.4  Source $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[6].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  3.5    Net $auto$alumacc.cc:512:replace_alu$2013.CO[27] budget 4.003000 ns (104,82) -> (104,81)
+Info:                Sink $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[7].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.1  3.7  Source $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[7].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  3.8    Net $auto$alumacc.cc:512:replace_alu$2013.CO[31] budget 4.003000 ns (104,81) -> (104,80)
+Info:                Sink $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[8].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.2  4.0  Source $auto$alumacc.cc:512:replace_alu$2013.genblk1.slice[8].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.O0
+Info:  0.8  4.8    Net $auto$alumacc.cc:512:replace_alu$2013.Y[32] budget 4.003000 ns (104,80) -> (101,88)
+Info:                Sink $abc$18446$auto$blifparse.cc:557:parse_blif$18457.A2
+Info:  0.1  4.9  Source $abc$18446$auto$blifparse.cc:557:parse_blif$18457.O6
+Info:  0.8  5.7    Net $abc$18446$auto$blifparse.cc:557:parse_blif$18450.A[4] budget 3.614000 ns (101,88) -> (101,88)
+Info:                Sink $abc$18446$auto$blifparse.cc:557:parse_blif$18450.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.A5
+Info:  0.1  5.9  Source $abc$18446$auto$blifparse.cc:557:parse_blif$18450.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.O6
+Info:  0.0  5.9    Net $abc$18446$auto$blifparse.cc:557:parse_blif$18450.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 budget 3.614000 ns (101,88) -> (101,88)
+Info:                Sink $abc$18446$auto$blifparse.cc:557:parse_blif$18450.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.0
+Info:  0.2  6.1  Source $abc$18446$auto$blifparse.cc:557:parse_blif$18450.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.OUT
+Info:  0.0  6.1    Net $abc$18446$auto$blifparse.cc:557:parse_blif$18450.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 budget 3.464000 ns (101,88) -> (101,88)
+Info:                Sink $abc$18446$auto$blifparse.cc:557:parse_blif$18450.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.1
+Info:  0.1  6.2  Source $abc$18446$auto$blifparse.cc:557:parse_blif$18450.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.OUT
+Info:  0.4  6.6    Net $abc$18446$auto$blifparse.cc:557:parse_blif$18517.A[7] budget 4.004000 ns (101,88) -> (100,89)
+Info:                Sink $abc$18446$auto$blifparse.cc:557:parse_blif$18449.A1
+Info:  0.1  6.7  Source $abc$18446$auto$blifparse.cc:557:parse_blif$18449.O5
+Info:  0.5  7.3    Net $abc$18446$auto$blifparse.cc:557:parse_blif$18506.A[0] budget 3.614000 ns (100,89) -> (100,89)
+Info:                Sink $abc$18446$auto$blifparse.cc:557:parse_blif$18572.A6
+Info:  0.1  7.4  Source $abc$18446$auto$blifparse.cc:557:parse_blif$18572.O6
+Info:  1.9  9.3    Net $abc$18446$auto$blifparse.cc:557:parse_blif$18624.A[1] budget 4.004000 ns (100,89) -> (97,72)
+Info:                Sink $abc$18446$auto$blifparse.cc:557:parse_blif$18967.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.A1
+Info:  0.1  9.4  Source $abc$18446$auto$blifparse.cc:557:parse_blif$18967.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.O6
+Info:  0.0  9.4    Net $abc$18446$auto$blifparse.cc:557:parse_blif$18967.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 budget 3.464000 ns (97,72) -> (97,72)
+Info:                Sink $abc$18446$auto$blifparse.cc:557:parse_blif$18967.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.1
+Info:  0.2  9.6  Source $abc$18446$auto$blifparse.cc:557:parse_blif$18967.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.OUT
+Info:  0.0  9.6    Net $abc$18446$auto$blifparse.cc:557:parse_blif$18967.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 budget 3.614000 ns (97,72) -> (97,72)
+Info:                Sink $abc$18446$auto$blifparse.cc:557:parse_blif$18967.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.0
+Info:  0.1  9.7  Source $abc$18446$auto$blifparse.cc:557:parse_blif$18967.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.OUT
+Info:  0.7 10.4    Net $abc$18446$flatten\U_reg_aes.$or$/media/dillibabu/PortableSSD/code/MX_SE_SCA/prince_cw305_seed2_2026-09-21/flow/../rtl/cw305_reg_aes.v:175$1667_Y[70] budget 4.004000 ns (97,72) -> (100,72)
+Info:                Sink $auto$ff.cc:337:slice$5363.D
+Info:  0.1 10.5  Setup $auto$ff.cc:337:slice$5363.D
+Info: 3.0 ns logic, 7.5 ns routing
+
+Info: Critical path report for clock 'crypt_clk' (posedge -> posedge):
+Info: curr total
+Info:  0.1  0.1  Source $auto$ff.cc:337:slice$4924.Q
+Info:  2.5  2.6    Net prince_core.Key_r[36] budget 2.162000 ns (91,91) -> (90,64)
+Info:                Sink prince_core.u_plcore.IW36.A1
+Info:  0.2  2.7  Source prince_core.u_plcore.IW36.O5
+Info:  0.5  3.2    Net prince_core.u_plcore.in[36] budget 1.501000 ns (90,64) -> (90,64)
+Info:                Sink prince_core.u_plcore.LS0_37.A1
+Info:  0.1  3.4  Source prince_core.u_plcore.LS0_37.O6
+Info:  0.8  4.1    Net prince_core.u_plcore.sb[0][37] budget 2.162000 ns (90,64) -> (91,55)
+Info:                Sink prince_core.u_plcore.LM0_57.A2
+Info:  0.1  4.3  Source prince_core.u_plcore.LM0_57.O6
+Info:  0.6  4.9    Net prince_core.u_plcore.ml[0][57] budget 1.501000 ns (91,55) -> (91,55)
+Info:                Sink prince_core.u_plcore.LA0_57.A1
+Info:  0.1  5.0  Source prince_core.u_plcore.LA0_57.O6
+Info:  0.7  5.8    Net prince_core.u_plcore.ak[0][57] budget 2.162000 ns (91,55) -> (84,56)
+Info:                Sink prince_core.u_plcore.LS1_58.A2
+Info:  0.1  5.9  Source prince_core.u_plcore.LS1_58.O6
+Info:  0.6  6.5    Net prince_core.u_plcore.sb[1][58] budget 2.116000 ns (84,56) -> (81,58)
+Info:                Sink prince_core.u_plcore.LM1_22.A3
+Info:  0.1  6.6  Source prince_core.u_plcore.LM1_22.O5
+Info:  0.4  7.1    Net prince_core.u_plcore.ml[1][22] budget 1.501000 ns (81,58) -> (81,58)
+Info:                Sink prince_core.u_plcore.LA1_22.A1
+Info:  0.1  7.2  Source prince_core.u_plcore.LA1_22.O6
+Info:  1.1  8.3    Net prince_core.u_plcore.ak[1][22] budget 2.162000 ns (81,58) -> (81,51)
+Info:                Sink prince_core.u_plcore.LS2_23.A3
+Info:  0.2  8.5  Source prince_core.u_plcore.LS2_23.O5
+Info:  0.7  9.2    Net prince_core.u_plcore.sb[2][23] budget 2.161000 ns (81,51) -> (81,47)
+Info:                Sink prince_core.u_plcore.LM2_55.A2
+Info:  0.1  9.3  Source prince_core.u_plcore.LM2_55.O5
+Info:  1.0 10.3    Net prince_core.u_plcore.ml[2][55] budget 2.162000 ns (81,47) -> (71,57)
+Info:                Sink prince_core.u_plcore.LA2_55.A4
+Info:  0.2 10.4  Source prince_core.u_plcore.LA2_55.O5
+Info:  0.4 10.9    Net prince_core.u_plcore.ak[2][55] budget 1.501000 ns (71,57) -> (71,57)
+Info:                Sink prince_core.u_plcore.LS3_55.A4
+Info:  0.1 11.0  Source prince_core.u_plcore.LS3_55.O6
+Info:  0.6 11.6    Net prince_core.u_plcore.sb[3][55] budget 2.071000 ns (71,57) -> (71,60)
+Info:                Sink prince_core.u_plcore.LM3_63.A2
+Info:  0.1 11.7  Source prince_core.u_plcore.LM3_63.O6
+Info:  0.9 12.6    Net prince_core.u_plcore.ml[3][63] budget 2.162000 ns (71,60) -> (74,69)
+Info:                Sink prince_core.u_plcore.LA3_63.A4
+Info:  0.1 12.8  Source prince_core.u_plcore.LA3_63.O5
+Info:  0.6 13.4    Net prince_core.u_plcore.ak[3][63] budget 1.501000 ns (74,69) -> (74,69)
+Info:                Sink prince_core.u_plcore.LS4_61.A4
+Info:  0.1 13.6  Source prince_core.u_plcore.LS4_61.O6
+Info:  0.6 14.1    Net prince_core.u_plcore.sb[4][61] budget 2.026000 ns (74,69) -> (71,70)
+Info:                Sink prince_core.u_plcore.LM4_61.A3
+Info:  0.2 14.3  Source prince_core.u_plcore.LM4_61.O5
+Info:  0.8 15.1    Net prince_core.u_plcore.ml[4][61] budget 2.162000 ns (71,70) -> (71,75)
+Info:                Sink prince_core.u_plcore.LA4_61.A4
+Info:  0.2 15.2  Source prince_core.u_plcore.LA4_61.O5
+Info:  0.6 15.9    Net prince_core.u_plcore.ak[4][61] budget 1.501000 ns (71,75) -> (71,75)
+Info:                Sink prince_core.u_plcore.MS_61.A2
+Info:  0.1 16.0  Source prince_core.u_plcore.MS_61.O6
+Info:  0.6 16.6    Net prince_core.u_plcore.sb[5][61] budget 1.846000 ns (71,75) -> (70,75)
+Info:                Sink prince_core.u_plcore.MM_49.A3
+Info:  0.2 16.8  Source prince_core.u_plcore.MM_49.O5
+Info:  0.8 17.6    Net prince_core.u_plcore.ml[5][49] budget 2.162000 ns (70,75) -> (70,81)
+Info:                Sink prince_core.u_plcore.MI_48.A2
+Info:  0.1 17.7  Source prince_core.u_plcore.MI_48.O6
+Info:  0.3 18.0    Net prince_core.u_plcore.ak[5][48] budget 1.501000 ns (70,81) -> (70,81)
+Info:                Sink prince_core.u_plcore.RA0_48.A1
+Info:  0.1 18.1  Source prince_core.u_plcore.RA0_48.O6
+Info:  1.0 19.1    Net prince_core.u_plcore.sb[6][48] budget 2.162000 ns (70,81) -> (70,91)
+Info:                Sink prince_core.u_plcore.RM0_0.A3
+Info:  0.1 19.2  Source prince_core.u_plcore.RM0_0.O5
+Info:  0.7 19.9    Net prince_core.u_plcore.ml[6][0] budget 1.501000 ns (70,91) -> (70,91)
+Info:                Sink prince_core.u_plcore.RS0_2.A1
+Info:  0.1 20.0  Source prince_core.u_plcore.RS0_2.O6
+Info:  0.9 20.9    Net prince_core.u_plcore.ak[6][2] budget 2.116000 ns (70,91) -> (71,94)
+Info:                Sink prince_core.u_plcore.RA1_2.A3
+Info:  0.1 21.0  Source prince_core.u_plcore.RA1_2.O6
+Info:  0.7 21.7    Net prince_core.u_plcore.sb[7][2] budget 1.936000 ns (71,94) -> (70,95)
+Info:                Sink prince_core.u_plcore.RM1_22.A1
+Info:  0.2 21.9  Source prince_core.u_plcore.RM1_22.O5
+Info:  0.8 22.7    Net prince_core.u_plcore.ml[7][22] budget 2.161000 ns (70,95) -> (74,93)
+Info:                Sink prince_core.u_plcore.RS1_23.A3
+Info:  0.2 22.8  Source prince_core.u_plcore.RS1_23.O5
+Info:  0.6 23.5    Net prince_core.u_plcore.ak[7][23] budget 2.161000 ns (74,93) -> (74,101)
+Info:                Sink prince_core.u_plcore.RA2_23.A2
+Info:  0.1 23.6  Source prince_core.u_plcore.RA2_23.O5
+Info:  0.6 24.2    Net prince_core.u_plcore.sb[8][23] budget 2.116000 ns (74,101) -> (81,101)
+Info:                Sink prince_core.u_plcore.RM2_51.A1
+Info:  0.1 24.3  Source prince_core.u_plcore.RM2_51.O5
+Info:  0.6 24.9    Net prince_core.u_plcore.ml[8][51] budget 2.160000 ns (81,101) -> (81,97)
+Info:                Sink prince_core.u_plcore.RS2_48.A4
+Info:  0.1 25.1  Source prince_core.u_plcore.RS2_48.O6
+Info:  0.7 25.8    Net prince_core.u_plcore.ak[8][48] budget 1.980000 ns (81,97) -> (81,95)
+Info:                Sink prince_core.u_plcore.RA3_48.A4
+Info:  0.2 25.9  Source prince_core.u_plcore.RA3_48.O5
+Info:  0.6 26.5    Net prince_core.u_plcore.sb[9][48] budget 2.002000 ns (81,95) -> (81,93)
+Info:                Sink prince_core.u_plcore.RM3_8.A4
+Info:  0.1 26.6  Source prince_core.u_plcore.RM3_8.O6
+Info:  1.2 27.8    Net prince_core.u_plcore.ml[9][8] budget 2.162000 ns (81,93) -> (84,85)
+Info:                Sink prince_core.u_plcore.RS3_9.A3
+Info:  0.2 28.0  Source prince_core.u_plcore.RS3_9.O5
+Info:  0.4 28.4    Net prince_core.u_plcore.ak[9][9] budget 1.522000 ns (84,85) -> (84,85)
+Info:                Sink prince_core.u_plcore.RA4_9.A2
+Info:  0.1 28.6  Source prince_core.u_plcore.RA4_9.O5
+Info:  0.4 29.0    Net prince_core.u_plcore.sb[10][9] budget 1.522000 ns (84,85) -> (84,85)
+Info:                Sink prince_core.u_plcore.RM4_49.A4
+Info:  0.1 29.1  Source prince_core.u_plcore.RM4_49.O6
+Info:  1.0 30.2    Net prince_core.u_plcore.ml[10][49] budget 2.162000 ns (84,85) -> (84,80)
+Info:                Sink prince_core.u_plcore.RS4_48.A3
+Info:  0.1 30.3  Source prince_core.u_plcore.RS4_48.O5
+Info:  0.6 31.0    Net prince_core.u_plcore.ak[10][48] budget 2.162000 ns (84,80) -> (84,74)
+Info:                Sink prince_core.u_plcore.FW48.A3
+Info:  0.2 31.1  Source prince_core.u_plcore.FW48.O5
+Info:  0.0 31.1    Net prince_core.cipher[48] budget 1.379000 ns (84,74) -> (84,74)
+Info:                Sink $auto$ff.cc:337:slice$5131.D
+Info:  0.1 31.2  Setup $auto$ff.cc:337:slice$5131.D
+Info: 5.0 ns logic, 26.2 ns routing
+
+Info: Critical path report for cross-domain path 'posedge crypt_clk' -> 'posedge usb_clk_buf':
+Info: curr total
+Info:  0.1  0.1  Source $auto$ff.cc:337:slice$7744.Q
+Info:  2.3  2.4    Net crypt_busy budget 83.133003 ns (100,53) -> (101,99)
+Info:                Sink $auto$ff.cc:337:slice$5878.D
+Info:  0.1  2.5  Setup $auto$ff.cc:337:slice$5878.D
+Info: 0.2 ns logic, 2.3 ns routing
+
+Info: Critical path report for cross-domain path 'posedge usb_clk_buf' -> 'posedge crypt_clk':
+Info: curr total
+Info:  0.1  0.1  Source $auto$ff.cc:337:slice$5334.Q
+Info:  1.8  1.9    Net U_reg_aes.reg_crypt_key[41] budget 83.133003 ns (100,61) -> (91,47)
+Info:                Sink $auto$ff.cc:337:slice$5787.D
+Info:  0.1  2.0  Setup $auto$ff.cc:337:slice$5787.D
+Info: 0.2 ns logic, 1.8 ns routing
+
+Info: Max frequency for clock 'usb_clk_buf': 95.49 MHz (PASS at 12.00 MHz)
+Info: Max frequency for clock   'crypt_clk': 32.01 MHz (PASS at 12.00 MHz)
+
+Info: Max delay posedge crypt_clk   -> posedge usb_clk_buf: 2.46 ns
+Info: Max delay posedge usb_clk_buf -> posedge crypt_clk  : 2.02 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 9 endpoint(s)
+Info:          + represents [1,9) endpoint(s)
+Info: [ 52096,  53629) |*******+
+Info: [ 53629,  55162) | 
+Info: [ 55162,  56695) | 
+Info: [ 56695,  58228) | 
+Info: [ 58228,  59761) | 
+Info: [ 59761,  61294) | 
+Info: [ 61294,  62827) | 
+Info: [ 62827,  64360) | 
+Info: [ 64360,  65893) | 
+Info: [ 65893,  67426) | 
+Info: [ 67426,  68959) | 
+Info: [ 68959,  70492) | 
+Info: [ 70492,  72025) | 
+Info: [ 72025,  73558) |******+
+Info: [ 73558,  75091) |************************************+
+Info: [ 75091,  76624) |*************+
+Info: [ 76624,  78157) |******************+
+Info: [ 78157,  79690) |**********************+
+Info: [ 79690,  81223) |****************+
+Info: [ 81223,  82756) |************************************************************ 
+Info: Running post-routing legalisation...
+

@@ -1,0 +1,7 @@
+N=2000 cycles=12 threshold=0.101 final-round row=11 zoom rows 8-11 samples 40-60
+L1: strongest r -0.557 at model cycle 9, measured sample 42
+   samples above threshold in row 11: [49, 50, 51, 52, 53, 54, 55, 56]
+L2: strongest r -0.294 at model cycle 9, measured sample 42
+   samples above threshold in row 11: [49, 50, 51, 53, 54, 55, 56]
+L3: strongest r -0.407 at model cycle 10, measured sample 46
+   samples above threshold in row 11: [49, 50, 51, 53, 54, 55, 56]

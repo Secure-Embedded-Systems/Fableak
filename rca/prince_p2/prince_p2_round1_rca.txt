@@ -1,0 +1,18 @@
+nets mapped to groups: 2240
+wrote prince_ops_l3_n1000.npz
+nets mapped to groups: 2240
+wrote prince_ops_l2_n1000.npz
+PRINCE-P2, simulation, N = 1000, hypothesis = predicted transitions of the 4 round-1 S-box outputs of a nibble
+
+Recovered nibbles (rank 0) per set of observed nets
+observed nets                            cell delays            interconnect delays   
+S-box round 1, 4 nets of the nibble      16                      4  [2, 5, 6, 8]
+whitening in, 4 nets of the nibble        8                      2  [2, 5]
+S-box round 1, all 64 nets               16                      2  [2, 8]
+M-layer round 1, all 64 nets              1                      4  [0, 2, 6, 8]
+key addition round 1, all 64 nets         1                      2  [3, 11]
+round 1, all 256 nets                    15                      4  [0, 2, 6, 8]
+S-box round 2, all 64 nets                0                      3  [3, 7, 11]
+all 2240 core nets                        0                      0  []
+
+Per nibble, S-box round 1 nets, interconnect delays

@@ -1,0 +1,39 @@
+{
+ "poi_nets": 128,
+ "L2 PoI whole": {
+  "max_t": 3.181863081819996,
+  "null_p95": 3.510473356143121,
+  "bytes": 0,
+  "mean_rank": 162.3125
+ },
+ "L2 PoI function-only": {
+  "max_t": 3.195224897100231,
+  "null_p95": 3.5857329887765808,
+  "bytes": 0,
+  "mean_rank": 125.4375
+ },
+ "L2 PoI glitch-only": {
+  "max_t": 2.7447207447627986,
+  "null_p95": 3.5218101156798363,
+  "bytes": 0,
+  "mean_rank": 152.1875
+ },
+ "L3 PoI whole": {
+  "max_t": 4.392327343386115,
+  "null_p95": 3.476125162363526,
+  "bytes": 0,
+  "mean_rank": 131.3125
+ },
+ "L3 PoI function-only": {
+  "max_t": 3.1952248971002257,
+  "null_p95": 3.585647815454744,
+  "bytes": 0,
+  "mean_rank": 125.4375
+ },
+ "L3 PoI glitch-only": {
+  "max_t": 3.555401924444075,
+  "null_p95": 3.6043372615293854,
+  "bytes": 0,
+  "mean_rank": 126.25
+ }
+}

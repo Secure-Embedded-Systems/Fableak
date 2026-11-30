@@ -1,0 +1,704 @@
+IOSTANDARD+DRIVE+SLEW settings provided for IOB_X1Y33 do not match their counterparts decoded from the fasm
+Requested:
+ IOSTANDARD=None, DRIVE=None
+Candidates are:
+ IOSTANDARD        | DRIVE  | SLEW |
+-------------------|--------|------|
+ LVCMOS33          | 8      | SLOW |
+ LVCMOS33          | 12     | SLOW |
+ LVTTL             | 8      | SLOW |
+ LVTTL             | 12     | SLOW |
+
+IOSTANDARD+DRIVE+SLEW settings provided for IOB_X1Y31 do not match their counterparts decoded from the fasm
+Requested:
+ IOSTANDARD=None, DRIVE=None
+Candidates are:
+ IOSTANDARD        | DRIVE  | SLEW |
+-------------------|--------|------|
+ LVCMOS33          | 8      | SLOW |
+ LVCMOS33          | 12     | SLOW |
+ LVTTL             | 8      | SLOW |
+ LVTTL             | 12     | SLOW |
+
+IOSTANDARD+DRIVE+SLEW settings provided for IOB_X1Y32 do not match their counterparts decoded from the fasm
+Requested:
+ IOSTANDARD=None, DRIVE=None
+Candidates are:
+ IOSTANDARD        | DRIVE  | SLEW |
+-------------------|--------|------|
+ LVCMOS33          | 8      | SLOW |
+ LVCMOS33          | 12     | SLOW |
+ LVTTL             | 8      | SLOW |
+ LVTTL             | 12     | SLOW |
+
+IOSTANDARD+DRIVE+SLEW settings provided for IOB_X0Y36 do not match their counterparts decoded from the fasm
+Requested:
+ IOSTANDARD=None, DRIVE=None
+Candidates are:
+ IOSTANDARD        | DRIVE  | SLEW |
+-------------------|--------|------|
+ LVCMOS33          | 8      | SLOW |
+ LVCMOS33          | 12     | SLOW |
+ LVTTL             | 8      | SLOW |
+ LVTTL             | 12     | SLOW |
+
+IOSTANDARD+DRIVE+SLEW settings provided for IOB_X0Y30 do not match their counterparts decoded from the fasm
+Requested:
+ IOSTANDARD=None, DRIVE=None
+Candidates are:
+ IOSTANDARD        | DRIVE  | SLEW |
+-------------------|--------|------|
+ LVCMOS33          | 8      | SLOW |
+ LVCMOS33          | 12     | SLOW |
+ LVTTL             | 8      | SLOW |
+ LVTTL             | 12     | SLOW |
+
+IOSTANDARD+DRIVE+SLEW settings provided for IOB_X1Y71 do not match their counterparts decoded from the fasm
+Requested:
+ IOSTANDARD=None, DRIVE=None
+Candidates are:
+ IOSTANDARD        | DRIVE  | SLEW |
+-------------------|--------|------|
+ LVCMOS33          | 8      | SLOW |
+ LVCMOS33          | 12     | SLOW |
+ LVTTL             | 8      | SLOW |
+ LVTTL             | 12     | SLOW |
+
+IOSTANDARD+DRIVE+SLEW settings provided for IOB_X1Y51 do not match their counterparts decoded from the fasm
+Requested:
+ IOSTANDARD=None, DRIVE=None
+Candidates are:
+ IOSTANDARD        | DRIVE  | SLEW |
+-------------------|--------|------|
+ LVCMOS33          | 8      | SLOW |
+ LVCMOS33          | 12     | SLOW |
+ LVTTL             | 8      | SLOW |
+ LVTTL             | 12     | SLOW |
+
+IOSTANDARD+DRIVE+SLEW settings provided for IOB_X1Y56 do not match their counterparts decoded from the fasm
+Requested:
+ IOSTANDARD=None, DRIVE=None
+Candidates are:
+ IOSTANDARD        | DRIVE  | SLEW |
+-------------------|--------|------|
+ LVCMOS33          | 8      | SLOW |
+ LVCMOS33          | 12     | SLOW |
+ LVTTL             | 8      | SLOW |
+ LVTTL             | 12     | SLOW |
+
+IOSTANDARD+DRIVE+SLEW settings provided for IOB_X1Y97 do not match their counterparts decoded from the fasm
+Requested:
+ IOSTANDARD=None, DRIVE=None
+Candidates are:
+ IOSTANDARD        | DRIVE  | SLEW |
+-------------------|--------|------|
+ LVCMOS33          | 8      | SLOW |
+ LVCMOS33          | 12     | SLOW |
+ LVTTL             | 8      | SLOW |
+ LVTTL             | 12     | SLOW |
+
+IOSTANDARD+DRIVE+SLEW settings provided for IOB_X1Y95 do not match their counterparts decoded from the fasm
+Requested:
+ IOSTANDARD=None, DRIVE=None
+Candidates are:
+ IOSTANDARD        | DRIVE  | SLEW |
+-------------------|--------|------|
+ LVCMOS33          | 8      | SLOW |
+ LVCMOS33          | 12     | SLOW |
+ LVTTL             | 8      | SLOW |
+ LVTTL             | 12     | SLOW |
+
+IOSTANDARD+DRIVE+SLEW settings provided for IOB_X1Y96 do not match their counterparts decoded from the fasm
+Requested:
+ IOSTANDARD=None, DRIVE=None
+Candidates are:
+ IOSTANDARD        | DRIVE  | SLEW |
+-------------------|--------|------|
+ LVCMOS33          | 8      | SLOW |
+ LVCMOS33          | 12     | SLOW |
+ LVTTL             | 8      | SLOW |
+ LVTTL             | 12     | SLOW |
+
+IOSTANDARD+DRIVE+SLEW settings provided for IOB_X1Y77 do not match their counterparts decoded from the fasm
+Requested:
+ IOSTANDARD=None, DRIVE=None
+Candidates are:
+ IOSTANDARD        | DRIVE  | SLEW |
+-------------------|--------|------|
+ LVCMOS33          | 8      | SLOW |
+ LVCMOS33          | 12     | SLOW |
+ LVTTL             | 8      | SLOW |
+ LVTTL             | 12     | SLOW |
+
+IOSTANDARD+DRIVE+SLEW settings provided for IOB_X1Y78 do not match their counterparts decoded from the fasm
+Requested:
+ IOSTANDARD=None, DRIVE=None
+Candidates are:
+ IOSTANDARD        | DRIVE  | SLEW |
+-------------------|--------|------|
+ LVCMOS33          | 8      | SLOW |
+ LVCMOS33          | 12     | SLOW |
+ LVTTL             | 8      | SLOW |
+ LVTTL             | 12     | SLOW |
+
+IOSTANDARD setting provided for IOB_X0Y53 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X0Y45 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X0Y46 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X0Y42 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X0Y99 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y35 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y99 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y91 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X0Y97 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y93 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y94 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y85 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y72 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y68 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y79 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y80 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y82 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y52 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y53 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y58 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y84 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y89 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y90 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y87 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y88 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y75 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y55 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y59 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y60 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y65 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y66 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y69 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+
+IOSTANDARD setting provided for IOB_X1Y70 do not match its counterpart decoded from the fasm
+Requested:
+ None
+Candidates are:
+ LVCMOS12       
+ LVCMOS33       
+ 33             
+ 25             
+ SSTL135        
+ LVCMOS15       
+ LVTTL          
+ LVDS           
+ TMDS           
+ SSTL15         
+ LVCMOS25       
+ LVCMOS18       
+

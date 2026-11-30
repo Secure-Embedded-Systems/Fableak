@@ -1,0 +1,17 @@
+OSS_CVC_7.00b-x86_64-rhel6x of 07/07/14 (Linux-elf).
+Copyright (c) 1991-2014 Tachyon Design Automation Corp.
+  All Rights reserved.  Licensed software subject to prohibitions and
+  restrictions.  See OSS CVC artistic license included with release.
+Today is Mon Sep 21 06:23:49 2026.
+Elaborating source file "tb_cpa_l3.v"
+Elaborating source file "dut_wrap.v"
+Elaborating source file "cw305_sdfrun_phys.v"
+Elaborating source file "cvc_models.v"
+Highest level modules:
+tb_usb
+  Compiling module 1 of 11.  Compiling module 2 of 11.  Compiling module 3 of 11.  Compiling module 4 of 11.  Compiling module 5 of 11.  Compiling module 6 of 11.  Compiling module 7 of 11.  Compiling module 8 of 11.  Compiling module 9 of 11.  Compiling module 10 of 11.  Compiling module 11 of 11.
+  CVC compilation 6.5 seconds elapsed.
+
+  EXECUTABLE SAVED TO 'cvcsim_l3'.
+
+End of OSS_CVC_7.00b-x86_64-rhel6x at Mon Sep 21 06:23:56 2026 (elapsed 6.8 seconds).

@@ -1,0 +1,94 @@
+% Fig. 1 (v3, switch-box inset with multiplexer and buffer): nested zoom of the three fabric layers: L3 routed fabric -> (zoom a CLB) -> L2 slice
+% -> (zoom the register) -> L1 register. Shaded = component that layer's model scores.
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage{newtxtext}
+\usetikzlibrary{calc,shapes.geometric,shapes.symbols,arrows.meta,patterns}
+\begin{document}
+\begin{tikzpicture}[
+  font=\small\bfseries\sffamily, >={Stealth[length=1.3mm]},
+  ff/.style={draw, minimum size=4.6mm, thick},
+  ffm/.style={ff},
+  lut/.style={draw, minimum width=6mm, minimum height=5mm, thick},
+  clb/.style={draw, minimum size=5.5mm, thick},
+  sbox/.style={draw, minimum size=4mm, very thick, fill=black},
+  panel/.style={draw, rounded corners=1.5pt, thick},
+  hl/.style={draw, line width=1.2pt},
+  lbl/.style={font=\fontsize{15}{16}\selectfont\bfseries},
+  tag/.style={font=\fontsize{12.5}{13}\selectfont\bfseries, text=black},
+  chan/.style={line width=0.3pt, black},
+  zoom/.style={densely dashed, line width=0.4pt, black},
+  fl/.style={->, thick},
+  route/.style={line width=1.5pt, rounded corners=1pt, black},
+]
+% ============ L3 routed fabric (left) ============
+\begin{scope}
+  \node[clb] (c00) at (0,0){};
+  \node[clb] (c10) at (1.4,0){};
+  \node[clb] (c01) at (0,1.4){};
+  \node[clb, hl] (hl) at (1.4,1.4){};                     % zoom target CLB
+  \node[sbox] (sb) at (0.7,0.7){};                        % switch box (black)
+  \draw[white,line width=0.5pt] (sb.north west)--(sb.south east);
+  \draw[white,line width=0.5pt] (sb.north east)--(sb.south west);
+  \foreach \yy in {0.6,0.7,0.8}{                          % horizontal routing channel
+    \draw[chan] (-0.5,\yy)--(0.5,\yy);\draw[chan] (0.9,\yy)--(1.9,\yy);}
+  \foreach \xx in {0.6,0.7,0.8}{                          % vertical routing channel
+    \draw[chan] (\xx,-0.5)--(\xx,0.5);\draw[chan] (\xx,0.9)--(\xx,1.9);}
+  % a net routed: CLB -> switch box -> highlighted CLB
+  \draw[route,->] (c00.east)--(0.7,0)--(0.7,0.5);
+  \draw[route,->] (0.9,0.7)--(1.4,0.7)--(hl.south);
+  \node[tag] at (0.7,-0.80){switch box};%
+  \node[tag] at (0.7,2.12){channel};
+  \node[lbl] at (0.7,-1.30){L3};
+  \node[tag] at (0.7,-1.84){interconnect};
+\end{scope}
+% ============ inside a switch box (far left) ============
+\coordinate (sc) at (-2.9,0.7);
+\node[panel, minimum width=27mm, minimum height=18mm] (sbbox) at (sc){};
+% multiplexer: trapezoid narrowing to the output, three inputs
+\draw[thick]
+  ($(sc)+(-0.62,0.52)$)--($(sc)+(-0.62,-0.32)$)--($(sc)+(-0.22,-0.12)$)--($(sc)+(-0.22,0.32)$)--cycle;
+\foreach \dy in {0.36,0.10,-0.16}{\draw[fl] ($(sc)+(-1.05,\dy)$)--($(sc)+(-0.62,\dy)$);}
+% buffer: triangle
+\draw[thick] ($(sc)+(0.22,0.38)$)--($(sc)+(0.22,-0.18)$)--($(sc)+(0.72,0.10)$)--cycle;
+\draw[thick] ($(sc)+(-0.22,0.10)$)--($(sc)+(0.22,0.10)$);
+\draw[fl] ($(sc)+(0.72,0.10)$)--($(sc)+(1.08,0.10)$);
+\node[tag] at ($(sc)+(-0.72,-0.62)$){mux};
+\node[tag] at ($(sc)+(0.55,-0.62)$){buffer};
+\node[tag] at ($(sc)+(0,-1.28)$){inside a switch box};
+\draw[zoom] (sb.north west)--(sbbox.north east);
+\draw[zoom] (sb.south west)--(sbbox.south east);
+% ============ L2 CLB slice (middle) ============
+\coordinate (l2c) at (4.5,0.7);
+\node[panel, minimum width=27mm, minimum height=18mm] (l2box) at (l2c){};
+\node[lut] (lut) at ($(l2c)+(-0.82,0.10)$){LUT};
+\node[ff, hl] (rf) at ($(l2c)+(0.16,0.10)$){FF};          % zoom target (unshaded register)
+\draw[thick] ($(rf.south)+(-0.07,0)$)--++(0.07,0.11)--($(rf.south)+(0.07,0)$);
+% 2:1 mux (trapezoid narrowing to the output); label below it
+\draw[thick]
+  ($(l2c)+(0.70,0.40)$)--($(l2c)+(0.70,-0.40)$)--($(l2c)+(1.10,-0.20)$)--($(l2c)+(1.10,0.20)$)--cycle;
+\node[tag] at ($(l2c)+(0.85,-0.64)$){mux};
+% LUT output branches: (1) to the FF, (2) around the FF to the mux
+\coordinate (br) at ($(l2c)+(-0.40,0.10)$);
+\draw[thick] (lut.east)--(br);
+\fill (br) circle (0.7pt);
+\draw[fl] (br)--(rf.west);
+\draw[fl] (br)--($(br)+(0,-0.45)$)--($(l2c)+(0.52,-0.35)$)--($(l2c)+(0.52,-0.22)$)--($(l2c)+(0.70,-0.22)$);
+\draw[fl] (rf.east)--($(l2c)+(0.70,0.10)$);
+\draw[fl] ($(l2c)+(1.10,0)$)--($(l2c)+(1.45,0)$);
+\node[lbl] at ($(l2c)+(0,-1.22)$){L2};
+\node[tag] at ($(l2c)+(0,-1.76)$){CLB slice};
+% ============ L1 register (right) ============
+\coordinate (l1c) at (8.3,0.82);
+\node[panel, minimum width=19mm, minimum height=13mm] (l1box) at (l1c){};
+\node[ffm] (a) at (l1c){FF};
+\draw[thick] ($(a.south)+(-0.07,0)$)--++(0.07,0.11)--($(a.south)+(0.07,0)$);
+\draw[fl] ($(l1c)+(-0.65,0)$)--(a.west) node[tag,pos=0.2,above,inner sep=1.5pt]{D};
+\draw[fl] (a.east)--($(l1c)+(0.65,0)$) node[tag,pos=0.6,above,inner sep=1.5pt]{Q};
+\node[lbl] at ($(l1c)+(0,-1.10)$){L1};
+\node[tag] at ($(l1c)+(0,-1.64)$){register};
+% ============ zoom connectors ============
+\draw[zoom] (hl.north east)--(l2box.north west);
+\draw[zoom] (hl.south east)--(l2box.south west);
+\draw[zoom,->] (rf.north) to[out=75,in=160] (l1box.north west);
+\end{tikzpicture}
+\end{document}

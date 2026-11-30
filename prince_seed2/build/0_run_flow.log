@@ -1,0 +1,75 @@
+########## [0/5] regenerate PRINCE core ##########
+wrote PLcore.v
+  2346 lines, 2241 LUTs (LUT2=1 LUT3=1408 LUT4=832)
+
+NETLIST KAT: ALL PASS
+########## [1/5] yosys synth ##########
+
+        +----------Local Count, excluding submodules.
+        | 
+     1374 wires
+     9528 wire bits
+      187 public wires
+     6791 public wire bits
+       19 ports
+       46 port bits
+     4895 cells
+        6   $scopeinfo
+        1   BUFG
+        1   BUFGMUX_CTRL
+       22   CARRY4
+     1076   FDRE
+        1   FDSE
+       33   IBUF
+       25   INV
+        8   IOBUF
+      105   LUT1
+       59   LUT2
+     1463   LUT3
+      942   LUT4
+      307   LUT5
+      500   LUT6
+      279   MUXF7
+       60   MUXF8
+        5   OBUF
+        1   ODDR
+        1   USR_ACCESSE2
+
+Warnings: 225 unique messages, 225 total
+End of script. Logfile hash: 20011d0389, time: 5.44s, user: 4.52s, system: 0.27s, MEM: 161.74 MB peak
+Yosys 0.65+7 (git sha1 2046a23a2, clang++ 18.1.8 -fPIC -O3)
+Time spent: 40% 27x read_verilog (2 sec), 13% 1x abc (0 sec), ...
+########## [2/5] nextpnr-xilinx place & route ##########
+Info: Slack histogram:
+Info:  legend: * represents 9 endpoint(s)
+Info:          + represents [1,9) endpoint(s)
+Info: [ 52096,  53629) |*******+
+Info: [ 53629,  55162) | 
+Info: [ 55162,  56695) | 
+Info: [ 56695,  58228) | 
+Info: [ 58228,  59761) | 
+Info: [ 59761,  61294) | 
+Info: [ 61294,  62827) | 
+Info: [ 62827,  64360) | 
+Info: [ 64360,  65893) | 
+Info: [ 65893,  67426) | 
+Info: [ 67426,  68959) | 
+Info: [ 68959,  70492) | 
+Info: [ 70492,  72025) | 
+Info: [ 72025,  73558) |******+
+Info: [ 73558,  75091) |************************************+
+Info: [ 75091,  76624) |*************+
+Info: [ 76624,  78157) |******************+
+Info: [ 78157,  79690) |**********************+
+Info: [ 79690,  81223) |****************+
+Info: [ 81223,  82756) |************************************************************ 
+Info: Running post-routing legalisation...
+
+########## [3/5] fasm2frames ##########
+########## [4/5] xc7frames2bit ##########
+########## [5/5] artifacts ##########
+-rwxr-xr-x 1 dillibabu dillibabu  2192210 Sep 21 05:22 /media/dillibabu/PortableSSD/code/MX_SE_SCA/prince_cw305_seed2_2026-09-21/flow/../build/prince_cw305.bit
+-rwxr-xr-x 1 dillibabu dillibabu  2592404 Sep 21 05:22 /media/dillibabu/PortableSSD/code/MX_SE_SCA/prince_cw305_seed2_2026-09-21/flow/../build/prince_cw305.fasm
+-rwxr-xr-x 1 dillibabu dillibabu  5580828 Sep 21 05:22 /media/dillibabu/PortableSSD/code/MX_SE_SCA/prince_cw305_seed2_2026-09-21/flow/../build/prince_cw305.frames
+-rwxr-xr-x 1 dillibabu dillibabu 14463960 Sep 21 05:21 /media/dillibabu/PortableSSD/code/MX_SE_SCA/prince_cw305_seed2_2026-09-21/flow/../build/prince_cw305.json
+-rwxr-xr-x 1 dillibabu dillibabu  5508482 Sep 21 05:22 /media/dillibabu/PortableSSD/code/MX_SE_SCA/prince_cw305_seed2_2026-09-21/flow/../build/prince_cw305.sdf

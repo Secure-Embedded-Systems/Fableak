@@ -1,0 +1,8 @@
+# Description: synthesize the CW305 AES top with board clock glue for nextpnr-xilinx
+# Authors: Dillibabu Shanmugam, Patrick Schaumont
+# Affiliation: WPI
+read_verilog -DGOOGLE_VAULT_AES -Irtl rtl/aes_sbox.v rtl/aes_ks.v rtl/aes_core.v
+read_verilog -DGOOGLE_VAULT_AES -Irtl rtl/cdc_pulse.v rtl/cw305_usb_reg_fe.v rtl/cw305_reg_aes.v rtl/cw305_top.v rtl/clocks_board.v
+synth_xilinx -family xc7 -flatten -nobram -nosrl -nowidelut -noclkbuf -top cw305_top
+write_json work/cw305_top.json
+stat

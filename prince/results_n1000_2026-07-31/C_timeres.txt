@@ -1,0 +1,90 @@
+==============================================================================
+C. TIME-RESOLVED CPA INSIDE ONE CLOCK CYCLE -- PRINCE, N=1000
+   window [0, 84000) ps after the operand-load edge at 3066000 ps
+   cone bins 50 ps, layer-power bins 100 ps; chance is 1/16 nibbles
+==============================================================================
+
+C1. Round-1 cone (64 nets), 50 ps bins
+
+  cell annotation -- 3 occupied bins, span 200..300 ps
+     t(ps)   activity r(correct)  nibbles
+       200      11751      0.458      6/16
+       250      14653      0.550      9/16
+       300       5526      0.289      1/16
+    best single bin: 250 ps with 9/16 nibbles;  all bins summed: 16/16
+
+  routing annotation -- 38 occupied bins, span 150..2550 ps
+     t(ps)   activity r(correct)  nibbles
+       150       5031      0.198      1/16
+       550       3296      0.188      1/16
+       650       3252      0.088      0/16
+       750       3675      0.045      0/16
+       850       3713      0.096      1/16
+       950       3114      0.095      1/16
+      1000       3089      0.130      1/16
+      2150       4104      0.059      0/16
+    best single bin: 150 ps with 1/16 nibbles;  all bins summed: 4/16
+
+  cells + routing -- 44 occupied bins, span 350..2850 ps
+     t(ps)   activity r(correct)  nibbles
+       400       3279      0.197      1/16
+       950       3219      0.141      0/16
+      1000       2519      0.036      0/16
+      1100       3426      0.125      0/16
+      1250       2997      0.131      0/16
+      1350       2982      0.060      1/16
+      1750       2590      0.052      0/16
+      2400       3592      0.049      0/16
+    best single bin: 350 ps with 1/16 nibbles;  all bins summed: 3/16
+
+
+C2. Whole-design per-layer power trace, 100 ps bins, 840 bins per cycle
+    every net contributes to every sample; the attacker sees only the sum
+
+  cell annotation
+    layer          occ.bins     peak t   peak |r|   best bin max nibbles
+    L1 registers          5        0 ps     0.0936        0 ps       1/16
+    L2 cells             58      200 ps     0.2030      200 ps      14/16
+    L3 routing           58      200 ps     0.2030      200 ps      14/16
+
+  routing annotation
+    layer          occ.bins     peak t   peak |r|   best bin max nibbles
+    L1 registers          5        0 ps     0.0936        0 ps       1/16
+    L2 cells            314      200 ps     0.1171      600 ps       4/16
+    L3 routing          314      200 ps     0.1171      600 ps       4/16
+
+  cells + routing
+    layer          occ.bins     peak t   peak |r|   best bin max nibbles
+    L1 registers          5        0 ps     0.0936        0 ps       1/16
+    L2 cells            364      400 ps     0.1008     3000 ps       5/16
+    L3 routing          364      400 ps     0.1008     3000 ps       5/16
+
+
+C3. Does leakage decay through the cycle? (routing annotation, L3 power)
+    occupied bins: 314, spanning 0..64600 ps
+    r(bin |r|, bin time)     = -0.538
+    r(bin |r|, bin activity) = +0.053
+    mean |r| before  7000 ps : 0.0478  (70 bins)
+    mean |r| after  18000 ps : 0.0263  (133 bins)
+    best single bin recovers 4/16 nibbles
+
+    on the round-1 cone instead (routing annotation), the letter's scope:
+      r(bin |r|, bin time)     = -0.472
+      r(bin |r|, bin activity) = +0.720
+      mean |r| before  700 ps : 0.1031  (7 bins)
+      mean |r| after  1800 ps : 0.0305  (8 bins)
+      best single bin recovers 1/16 nibbles
+
+
+C4. Do the L2 and L3 load factors separate the layers?
+    Within one annotation the two weight the same combinational nets:
+    L2 by the cell factor (1.0 lookup table, 2.9251 carry chain) and
+    L3 by one routing constant. The design is 2241 lookup tables and
+    22 carry chains, so the cell factor is near-constant too.
+    cell annotation      r(P_L2, P_L3) = +1.000000    r(S_L2, S_L3) = +1.000000
+    routing annotation   r(P_L2, P_L3) = +1.000000    r(S_L2, S_L3) = +1.000000
+    cells + routing      r(P_L2, P_L3) = +1.000000    r(S_L2, S_L3) = +1.000000
+    A correlation of one means the load factor cannot separate them on
+    this vehicle; only the delay annotation can.
+
+    wrote an_timeres.npz

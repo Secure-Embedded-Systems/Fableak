@@ -1,0 +1,4 @@
+read_verilog -lib -specify +/xilinx/cells_sim.v
+read_verilog PLcore.v
+hierarchy -check -top PLcore
+stat

@@ -1,0 +1,63 @@
+% Description: Fig. 3, FabLeak flow (v11: wider gap after the implement column)
+% Authors: Dillibabu Shanmugam, Patrick Schaumont
+% Affiliation: WPI
+\documentclass[tikz,border=0.8pt]{standalone}
+\usepackage{newtxtext,newtxmath}
+\usetikzlibrary{arrows.meta}
+\definecolor{cL1}{HTML}{0072B2}
+\definecolor{cL2}{HTML}{009E73}
+\definecolor{cL3}{HTML}{D55E00}
+% column widths (mm), sized to their text
+\newcommand{\WA}{22.0}  % implement
+\newcommand{\WB}{19.0}  % simulate
+\newcommand{\WC}{20.4}  % power
+\newcommand{\WD}{15.6}  % assess
+\newcommand{\CG}{3.6}   % column gap
+\newcommand{\AG}{6.4}   % gap after the implement column
+\newcommand{\LH}{17.6}  % lane height
+\newcommand{\LG}{2.6}   % gap between lanes
+\newcommand{\IG}{3.3}   % gap between implementation boxes
+\newcommand{\s}[1]{{\fontsize{7.6}{8.0}\selectfont\mdseries #1}}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm,
+  bx/.style={draw=black,line width=0.9pt,fill=white,align=center,
+             inner sep=0.3mm,font=\fontsize{9.0}{9.6}\selectfont\bfseries},
+  ar/.style={-{Latex[length=1.4mm,width=1.2mm]},line width=0.9pt},
+  ln/.style={line width=0.9pt}]
+\pgfmathsetmacro{\cA}{\WA/2}
+\pgfmathsetmacro{\cB}{\WA+\AG+\WB/2}
+\pgfmathsetmacro{\cC}{\WA+\AG+\CG+\WB+\WC/2}
+\pgfmathsetmacro{\cD}{\WA+\AG+2*\CG+\WB+\WC+\WD/2}
+\pgfmathsetmacro{\TH}{2*\LH+\LG}
+\pgfmathsetmacro{\IH}{(\TH-3*\IG)/4}
+\pgfmathsetmacro{\rB}{-\LH/2}
+\pgfmathsetmacro{\rC}{-(1.5*\LH+\LG)}
+% ---- 1. implement (top to bottom) ----
+\foreach \i/\nm/\txt in {0/v/{Verilog\\\s{cipher}},1/y/{synthesis\\\s{Yosys}},2/p/{place \& route\\\s{nextpnr-xilinx}},3/f/{netlist + SDF\\\s{fasm2bels}}}{
+  \node[bx,minimum width=\WA mm,text width=\WA mm-1mm,minimum height=\IH mm] (\nm) at (\cA,{-\IH/2-\i*(\IH+\IG)}) {\txt};
+}
+\draw[ar] (v) -- (y); \draw[ar] (y) -- (p); \draw[ar] (p) -- (f);
+% ---- 2. simulate: one run per delay set ----
+\node[bx,draw=cL2,minimum width=\WB mm,text width=\WB mm-1mm,minimum height=\LH mm] (s2) at (\cB,\rB) {\textcolor{cL2}{cell\\delays}\\[0.5mm]\s{CVC}};
+\node[bx,draw=cL3,minimum width=\WB mm,text width=\WB mm-1mm,minimum height=\LH mm] (s3) at (\cB,\rC) {\textcolor{cL3}{interconnect\\delays}\\[0.5mm]\s{CVC}};
+% ---- 3. power per layer ----
+\node[bx,draw=cL2,minimum width=\WC mm,text width=\WC mm-1mm,minimum height=\LH mm] (t2) at (\cC,\rB) {\textcolor{cL1}{L1 register}\\[1.2mm]\textcolor{cL2}{L2 logic cell}};
+\node[bx,draw=cL3,minimum width=\WC mm,text width=\WC mm-1mm,minimum height=\LH mm] (t3) at (\cC,\rC) {\textcolor{cL3}{L3}\\[0.3mm]\textcolor{cL3}{interconnect}};
+\draw[ar,cL2] (s2) -- (t2);
+\draw[ar,cL3] (s3) -- (t3);
+% ---- 4. assess ----
+\node[bx,minimum width=\WD mm,text width=\WD mm-1mm,minimum height=\TH mm] (a) at (\cD,{-\TH/2}) {TVLA\\[3mm]CPA\\[3mm]residual\\CPA};
+\draw[ar,cL2] (t2.east) -- (t2.east -| a.west);
+\draw[ar,cL3] (t3.east) -- (t3.east -| a.west);
+% ---- the same netlist feeds both runs: straight arrow to the L3 run, branch up to the L2 run ----
+\pgfmathsetmacro{\bx}{\WA+\AG/2}
+\coordinate (j) at (f.east -| {(\bx,0)});
+\draw[ar] (f.east) -- (f.east -| s3.west);
+\draw[ar] (j) -- (\bx,\rB) -- (s2.west);
+\fill (j) circle (0.65);
+% ---- numbered stage headers ----
+\foreach \x/\t in {\cA/{1. Implement},\cB/{2. Simulate},\cC/{3. Power},\cD/{4. Assess}}{
+  \node[font=\fontsize{9.0}{9.4}\selectfont\bfseries\itshape,anchor=base] at (\x,2.4) {\t};
+}
+\end{tikzpicture}
+\end{document}

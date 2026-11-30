@@ -1,0 +1,10 @@
+PRINCE round-1 cone fan-in, seed 1 (prince_cw305_2026-07-30/build/prince_cw305_phys.v, cone list build/netmap_sbox1_keys.txt)
+computed 2026-09-21 (panel v55, TCHES/FPGA objection: zero-delay CARRY4 / MUXF7 / MUXF8 cells could suppress cone glitches)
+  cone nets 64/64 found; drivers: LUT6_2 64
+  fan-in level 1 (inputs of the cone LUTs): LUT6_2 256
+  fan-in level 2 (inputs of those LUTs):    FDRE 776
+  CARRY4 / MUXF7 / MUXF8 in the cone or its two-level fan-in: 0
+AES wire-constant check (aes_naive_sca_L1L2L3_2026-07-27, N=2159, window 11, eta=1, L3 = wires*C_wire + pips*8473 on comb nets):
+  C_wire=7955 (class w033, as run): L3 raw 15/16 mean rank 0.1 ; L3|L1 1/16 mean rank 58.9 ; r(L1,L3)=0.481
+  C_wire=7536 (chipdb median):      L3 raw 15/16 mean rank 0.1 ; L3|L1 1/16 mean rank 58.9 ; r(L1,L3)=0.481
+chipdb class table (chipdb_xc7a35t_classes_2026-07-22.txt): R=0 for 71 of 127 wire classes and 188 of 268 PIP classes; C>0 for 126 wire and 49 PIP classes.

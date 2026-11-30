@@ -1,0 +1,38 @@
+{
+  "aes_synth_cw305.ys": {
+    "source": "/media/dillibabu/PortableSSD/code/croc_cvxif_mlkem_25Apr_08june26_15jun26/nextpnr_smoke_test_2026-06-04/openflow_35t/synth_cw305.ys",
+    "sha256": "b5164a1aa958e346ee857affc8f45a070ee9ad0f51b368434ce83ddab0098260"
+  },
+  "aes_run_seed2.sh": {
+    "source": "/media/dillibabu/PortableSSD/code/MX_SE_SCA/aes_seed2_2026-09-21/run_aes_seed2.sh",
+    "sha256": "95ec55d549ea1261bf6165893c0348fb853ba9654028585134f1ef1fc0434215"
+  },
+  "aes_tb_cpa_l2.v": {
+    "source": "/media/dillibabu/PortableSSD/code/MX_SE_SCA/cw305_aes_opensource_2026-07-22/aes/tb_cpa_l2.v",
+    "sha256": "13af1d74d0548380b016e35d419cc0f4dcf1073b9e35372f40e25dcecae51cea"
+  },
+  "aes_dut_wrap.v": {
+    "source": "/media/dillibabu/PortableSSD/code/MX_SE_SCA/cw305_aes_opensource_2026-07-22/aes/dut_wrap.v",
+    "sha256": "f4458659a8d3702e5c71160cdddd268b5d337bdae6ca8f2c75eb986d63d18cf7"
+  },
+  "prince_run_seed2.sh": {
+    "source": "/media/dillibabu/PortableSSD/code/MX_SE_SCA/prince_cw305_seed2_2026-09-21/run_seed2.sh",
+    "sha256": "68126c1c5a21674e73f65d078fb64d52a41893b98f06cb86323400cf0dc6bb8d"
+  },
+  "prince_tb_trace.v": {
+    "source": "/media/dillibabu/PortableSSD/code/MX_SE_SCA/prince_cw305_2026-07-30/sca/tb_prince_trace.v",
+    "sha256": "4c64fc2b1e4d50dd40f7bea8479b4a8199a530e3560bd590af2eaaa0f2ce325c"
+  },
+  "prince_dut_wrap.v": {
+    "source": "/media/dillibabu/PortableSSD/code/MX_SE_SCA/prince_cw305_2026-07-30/build/dut_wrap.v",
+    "sha256": "2385cb06f36dd86ca00ff3520145f30ae5c0063c81083eb4d266230db8d0c539"
+  },
+  "tb_delaymode.v": {
+    "source": "/media/dillibabu/PortableSSD/code/MX_SE_SCA/prince_cw305_2026-07-30/sim/tb_delaymode.v",
+    "sha256": "f9d2fbc525f00c32d89aa7b00fe8828b91bcdef8c748abb94518521645a1fc81"
+  },
+  "delaymode.log": {
+    "source": "/media/dillibabu/PortableSSD/code/MX_SE_SCA/prince_cw305_2026-07-30/sim/delaymode.log",
+    "sha256": "c81ea9f10991f5a08b3426748d8be26631e93215e24d61ba1f8ab73d67cf3d8d"
+  }
+}

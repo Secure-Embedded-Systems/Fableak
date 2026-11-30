@@ -1,0 +1,33 @@
+1. window 11, route-delay run, N=2159: 940 nets above |t|=4.5 ({'LUT': 901, 'FF': 39})
+2. trace 0, route run: first toggle after the edge, median ps: {'FF': 0, 'LUT': 1912, 'CARRY4': 150}
+2. trace 0, cell run: first toggle after the edge, median ps: {'FF': 0, 'LUT': 365, 'CARRY4': 123}
+3. transition bit -> state register: 128 of 128 exact (corr = 1)
+4. L3 per bin, max |t| and its transition bit:
+   0.0 ns: |t|  23.3  byte 6 bit 1 -> sbb_i[9]
+   0.1 ns: |t|   8.4  byte 14 bit 4 -> sbb_i[76]
+   0.4 ns: |t|  44.7  byte 0 bit 4 -> sbb_i[124]
+   0.5 ns: |t|  19.0  byte 8 bit 0 -> sbb_i[56]
+   0.6 ns: |t|  26.9  byte 8 bit 1 -> sbb_i[57]
+   0.7 ns: |t|  10.9  byte 11 bit 4 -> sbb_i[68]
+   0.8 ns: |t|  15.9  byte 0 bit 7 -> sbb_i[127]
+   0.9 ns: |t|  10.0  byte 3 bit 4 -> sbb_i[4]
+5. bin 0.4 ns <- sbb_i[124] at SLICE_X34Y74_AQ: 11 routes, delays [0, 409, 414, 541, 629, 629, 629, 629, 629, 675, 675] ps
+   409 ps -> X35Y73_CLUT.I0 -> O5: net SLICE_X35Y73_CO5, 27 wires, 26 PIPs, route load 435083, IOPATH - ps; window |t| 51.2, byte 0 rank 0; trace-0 toggles None
+   414 ps -> X34Y72_DLUT.I0 -> O5: net SLICE_X34Y72_DO5, 41 wires, 40 PIPs, route load 665075, IOPATH - ps; window |t| 31.3, byte 0 rank 0; trace-0 toggles [2160]
+   414 ps -> X34Y72_DLUT.I0 -> O6: net SLICE_X34Y72_DO6, 7 wires, 6 PIPs, route load 106523, IOPATH - ps; window |t| 14.8, byte 0 rank 0; trace-0 toggles [2160]
+   closure: wires 75, PIPs 72, route load 1206681; mean L3 at 0.4 ns: flip 2316927, no flip 1172286, difference 1144641 (451 flips of 1000)
+5. bin 0.5 ns <- sbb_i[56] at SLICE_X26Y100_BQ: 10 routes, delays [0, 150, 416, 416, 564, 675, 675, 675, 764, 764] ps
+   564 ps -> X23Y102_BLUT.I4 -> O6: net SLICE_X23Y102_BO6, 37 wires, 36 PIPs, route load 599363, IOPATH - ps; window |t| 13.9, byte 8 rank 8; trace-0 toggles [737, 2062, 2909]
+   closure: wires 37, PIPs 36, route load 599363; mean L3 at 0.5 ns: flip 5896353, no flip 5150553, difference 745800 (541 flips of 1000)
+5. bin 0.6 ns <- sbb_i[57] at SLICE_X26Y101_BQ: 11 routes, delays [0, 150, 150, 423, 629, 675, 675, 693, 693, 693, 810] ps
+   629 ps -> X23Y101_BLUT.I1 -> O5: net SLICE_X23Y101_BO5, 30 wires, 29 PIPs, route load 484367, IOPATH - ps; window |t| 48.1, byte 8 rank 0; trace-0 toggles [629, 2414]
+   629 ps -> X23Y101_BLUT.I1 -> O6: net SLICE_X23Y101_BO6, 17 wires, 16 PIPs, route load 270803, IOPATH - ps; window |t| 5.3, byte 8 rank 49; trace-0 toggles [2414]
+   675 ps -> X24Y102_ALUT.I2 -> O5: net SLICE_X24Y102_AO5, 7 wires, 6 PIPs, route load 106523, IOPATH - ps; window |t| 11.5, byte 8 rank 147; trace-0 toggles None
+   675 ps -> X24Y102_ALUT.I2 -> O6: net SLICE_X24Y102_AO6, 32 wires, 31 PIPs, route load 517223, IOPATH - ps; window |t| 21.1, byte 8 rank 150; trace-0 toggles [2414]
+   675 ps -> X25Y102_BLUT.I0 -> O6: net SLICE_X25Y102_BO6, 7 wires, 6 PIPs, route load 106523, IOPATH 123 ps; window |t| 14.2, byte 8 rank 0; trace-0 toggles [675]
+   693 ps -> X24Y102_CLUT.I2 -> O6: net SLICE_X24Y102_CO6, 14 wires, 13 PIPs, route load 221519, IOPATH - ps; window |t| 20.7, byte 8 rank 0; trace-0 toggles [693, 2414]
+   693 ps -> X24Y102_DLUT.I1 -> O6: net SLICE_X24Y102_DO6, 18 wires, 17 PIPs, route load 287231, IOPATH - ps; window |t| 24.5, byte 8 rank 0; trace-0 toggles [693, 764, 1625]
+   693 ps -> X25Y102_CLUT.I3 -> O5: net SLICE_X25Y102_CO5, 24 wires, 23 PIPs, route load 385799, IOPATH - ps; window |t| 51.6, byte 8 rank 0; trace-0 toggles [693]
+   693 ps -> X25Y102_CLUT.I3 -> O6: net SLICE_X25Y102_CO6, 10 wires, 9 PIPs, route load 155807, IOPATH - ps; window |t| 13.7, byte 8 rank 0; trace-0 toggles [693]
+   closure: wires 159, PIPs 150, route load 2535795; mean L3 at 0.6 ns: flip 11137529, no flip 9479034, difference 1658495 (546 flips of 1000)
+6. detected routed nets traced: 901; fed by state registers alone: 181 (driver IOPATH 116 to 156 ps); deeper nets toggle in trace 0 up to 6.0 ns

@@ -1,0 +1,3 @@
+IOPATH cell-blocks seen: 5539  mapped: 3740
+skipped by celltype: {'BUFGCTRL': 1, 'SLICE_FFX': 1672, 'CARRY4': 23}
+wrote /media/dillibabu/PortableSSD/code/MX_SE_SCA/aes_seed2_2026-09-21/flow/cw305_sdfrun_l2_iopath.sdf

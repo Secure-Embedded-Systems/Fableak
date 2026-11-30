@@ -1,0 +1,1446 @@
+Info: Packing constants..
+Info: Inserting IO buffers..
+Info:     IO port 'j16_sel' driven by IBUF '$iopadmap$cw305_top.j16_sel'
+Info:     IO port 'k15_sel' driven by IBUF '$iopadmap$cw305_top.k15_sel'
+Info:     IO port 'k16_sel' driven by IBUF '$iopadmap$cw305_top.k16_sel'
+Info:     IO port 'l14_sel' driven by IBUF '$iopadmap$cw305_top.l14_sel'
+Info:     IO port 'led1' driven by OBUF '$iopadmap$cw305_top.led1'
+Info:     IO port 'led2' driven by OBUF '$iopadmap$cw305_top.led2'
+Info:     IO port 'led3' driven by OBUF '$iopadmap$cw305_top.led3'
+Info:     IO port 'pll_clk1' driven by IBUF '$iopadmap$cw305_top.pll_clk1'
+Info:     IO port 'pushbutton' driven by IBUF '$iopadmap$cw305_top.pushbutton'
+Info:     IO port 'tio_clkin' driven by IBUF '$iopadmap$cw305_top.tio_clkin'
+Info:     IO port 'tio_clkout' driven by OBUF '$iopadmap$cw305_top.tio_clkout'
+Info:     IO port 'tio_trigger' driven by OBUF '$iopadmap$cw305_top.tio_trigger'
+Info:     IO port 'usb_cen' driven by IBUF '$iopadmap$cw305_top.usb_cen'
+Info:     IO port 'usb_clk' driven by IBUF '$iopadmap$cw305_top.usb_clk'
+Info:     IO port 'usb_rdn' driven by IBUF '$iopadmap$cw305_top.usb_rdn'
+Info:     IO port 'usb_trigger' driven by IBUF '$iopadmap$cw305_top.usb_trigger'
+Info:     IO port 'usb_wrn' driven by IBUF '$iopadmap$cw305_top.usb_wrn'
+Info:     IO port 'usb_addr[0]' driven by IBUF '$iopadmap$cw305_top.usb_addr'
+Info:     IO port 'usb_addr[1]' driven by IBUF '$iopadmap$cw305_top.usb_addr_1'
+Info:     IO port 'usb_addr[10]' driven by IBUF '$iopadmap$cw305_top.usb_addr_10'
+Info:     IO port 'usb_addr[11]' driven by IBUF '$iopadmap$cw305_top.usb_addr_11'
+Info:     IO port 'usb_addr[12]' driven by IBUF '$iopadmap$cw305_top.usb_addr_12'
+Info:     IO port 'usb_addr[13]' driven by IBUF '$iopadmap$cw305_top.usb_addr_13'
+Info:     IO port 'usb_addr[14]' driven by IBUF '$iopadmap$cw305_top.usb_addr_14'
+Info:     IO port 'usb_addr[15]' driven by IBUF '$iopadmap$cw305_top.usb_addr_15'
+Info:     IO port 'usb_addr[16]' driven by IBUF '$iopadmap$cw305_top.usb_addr_16'
+Info:     IO port 'usb_addr[17]' driven by IBUF '$iopadmap$cw305_top.usb_addr_17'
+Info:     IO port 'usb_addr[18]' driven by IBUF '$iopadmap$cw305_top.usb_addr_18'
+Info:     IO port 'usb_addr[19]' driven by IBUF '$iopadmap$cw305_top.usb_addr_19'
+Info:     IO port 'usb_addr[2]' driven by IBUF '$iopadmap$cw305_top.usb_addr_2'
+Info:     IO port 'usb_addr[20]' driven by IBUF '$iopadmap$cw305_top.usb_addr_20'
+Info:     IO port 'usb_addr[3]' driven by IBUF '$iopadmap$cw305_top.usb_addr_3'
+Info:     IO port 'usb_addr[4]' driven by IBUF '$iopadmap$cw305_top.usb_addr_4'
+Info:     IO port 'usb_addr[5]' driven by IBUF '$iopadmap$cw305_top.usb_addr_5'
+Info:     IO port 'usb_addr[6]' driven by IBUF '$iopadmap$cw305_top.usb_addr_6'
+Info:     IO port 'usb_addr[7]' driven by IBUF '$iopadmap$cw305_top.usb_addr_7'
+Info:     IO port 'usb_addr[8]' driven by IBUF '$iopadmap$cw305_top.usb_addr_8'
+Info:     IO port 'usb_addr[9]' driven by IBUF '$iopadmap$cw305_top.usb_addr_9'
+Info:     IO port 'usb_data[0]' driven by IOBUF '$iopadmap$cw305_top.usb_data[0]'
+Info:     IO port 'usb_data[1]' driven by IOBUF '$iopadmap$cw305_top.usb_data[1]'
+Info:     IO port 'usb_data[2]' driven by IOBUF '$iopadmap$cw305_top.usb_data[2]'
+Info:     IO port 'usb_data[3]' driven by IOBUF '$iopadmap$cw305_top.usb_data[3]'
+Info:     IO port 'usb_data[4]' driven by IOBUF '$iopadmap$cw305_top.usb_data[4]'
+Info:     IO port 'usb_data[5]' driven by IOBUF '$iopadmap$cw305_top.usb_data[5]'
+Info:     IO port 'usb_data[6]' driven by IOBUF '$iopadmap$cw305_top.usb_data[6]'
+Info:     IO port 'usb_data[7]' driven by IOBUF '$iopadmap$cw305_top.usb_data[7]'
+Info:     Constraining 'j16_sel' to site 'IOB_X0Y53'
+Info:     Tile 'LIOB33_X0Y53'
+Info:     Constraining 'k15_sel' to site 'IOB_X0Y46'
+Info:     Tile 'LIOB33_X0Y45'
+Info:     Constraining 'k16_sel' to site 'IOB_X0Y45'
+Info:     Tile 'LIOB33_X0Y45'
+Info:     Constraining 'l14_sel' to site 'IOB_X0Y42'
+Info:     Tile 'LIOB33_X0Y41'
+Info:     Constraining 'led1' to site 'IOB_X1Y33'
+Info:     Tile 'RIOB33_X43Y33'
+Info:     Constraining 'led2' to site 'IOB_X1Y31'
+Info:     Tile 'RIOB33_X43Y31'
+Info:     Constraining 'led3' to site 'IOB_X1Y32'
+Info:     Tile 'RIOB33_X43Y31'
+Info:     Constraining 'pushbutton' to site 'IOB_X1Y35'
+Info:     Tile 'RIOB33_X43Y35'
+Info:     Constraining 'tio_clkout' to site 'IOB_X0Y36'
+Info:     Tile 'LIOB33_X0Y35'
+Info:     Constraining 'tio_trigger' to site 'IOB_X0Y30'
+Info:     Tile 'LIOB33_X0Y29'
+Info:     Constraining 'usb_cen' to site 'IOB_X1Y91'
+Info:     Tile 'RIOB33_X43Y91'
+Info:     Constraining 'usb_rdn' to site 'IOB_X1Y93'
+Info:     Tile 'RIOB33_X43Y93'
+Info:     Constraining 'usb_trigger' to site 'IOB_X1Y94'
+Info:     Tile 'RIOB33_X43Y93'
+Info:     Constraining 'usb_wrn' to site 'IOB_X1Y85'
+Info:     Tile 'RIOB33_X43Y85'
+Info:     Constraining 'usb_addr[0]' to site 'IOB_X1Y72'
+Info:     Tile 'RIOB33_X43Y71'
+Info:     Constraining 'usb_addr[1]' to site 'IOB_X1Y68'
+Info:     Tile 'RIOB33_X43Y67'
+Info:     Constraining 'usb_addr[10]' to site 'IOB_X1Y79'
+Info:     Tile 'RIOB33_X43Y79'
+Info:     Constraining 'usb_addr[11]' to site 'IOB_X1Y82'
+Info:     Tile 'RIOB33_X43Y81'
+Info:     Constraining 'usb_addr[12]' to site 'IOB_X1Y52'
+Info:     Tile 'RIOB33_X43Y51'
+Info:     Constraining 'usb_addr[13]' to site 'IOB_X1Y53'
+Info:     Tile 'RIOB33_X43Y53'
+Info:     Constraining 'usb_addr[14]' to site 'IOB_X1Y58'
+Info:     Tile 'RIOB33_X43Y57'
+Info:     Constraining 'usb_addr[15]' to site 'IOB_X1Y84'
+Info:     Tile 'RIOB33_X43Y83'
+Info:     Constraining 'usb_addr[16]' to site 'IOB_X1Y90'
+Info:     Tile 'RIOB33_X43Y89'
+Info:     Constraining 'usb_addr[17]' to site 'IOB_X1Y89'
+Info:     Tile 'RIOB33_X43Y89'
+Info:     Constraining 'usb_addr[18]' to site 'IOB_X1Y88'
+Info:     Tile 'RIOB33_X43Y87'
+Info:     Constraining 'usb_addr[19]' to site 'IOB_X1Y75'
+Info:     Tile 'RIOB33_X43Y75'
+Info:     Constraining 'usb_addr[2]' to site 'IOB_X1Y55'
+Info:     Tile 'RIOB33_X43Y55'
+Info:     Constraining 'usb_addr[20]' to site 'IOB_X1Y87'
+Info:     Tile 'RIOB33_X43Y87'
+Info:     Constraining 'usb_addr[3]' to site 'IOB_X1Y59'
+Info:     Tile 'RIOB33_X43Y59'
+Info:     Constraining 'usb_addr[4]' to site 'IOB_X1Y60'
+Info:     Tile 'RIOB33_X43Y59'
+Info:     Constraining 'usb_addr[5]' to site 'IOB_X1Y65'
+Info:     Tile 'RIOB33_X43Y65'
+Info:     Constraining 'usb_addr[6]' to site 'IOB_X1Y66'
+Info:     Tile 'RIOB33_X43Y65'
+Info:     Constraining 'usb_addr[7]' to site 'IOB_X1Y70'
+Info:     Tile 'RIOB33_X43Y69'
+Info:     Constraining 'usb_addr[8]' to site 'IOB_X1Y69'
+Info:     Tile 'RIOB33_X43Y69'
+Info:     Constraining 'usb_addr[9]' to site 'IOB_X1Y80'
+Info:     Tile 'RIOB33_X43Y79'
+Info:     Constraining 'usb_data[0]' to site 'IOB_X1Y97'
+Info:     Tile 'RIOB33_X43Y97'
+Info:     Constraining 'usb_data[1]' to site 'IOB_X1Y96'
+Info:     Tile 'RIOB33_X43Y95'
+Info:     Constraining 'usb_data[2]' to site 'IOB_X1Y77'
+Info:     Tile 'RIOB33_X43Y77'
+Info:     Constraining 'usb_data[3]' to site 'IOB_X1Y78'
+Info:     Tile 'RIOB33_X43Y77'
+Info:     Constraining 'usb_data[4]' to site 'IOB_X1Y71'
+Info:     Tile 'RIOB33_X43Y71'
+Info:     Constraining 'usb_data[5]' to site 'IOB_X1Y95'
+Info:     Tile 'RIOB33_X43Y95'
+Info:     Constraining 'usb_data[6]' to site 'IOB_X1Y56'
+Info:     Tile 'RIOB33_X43Y55'
+Info:     Constraining 'usb_data[7]' to site 'IOB_X1Y51'
+Info:     Tile 'RIOB33_X43Y51'
+Info: Generating input buffer for '$iopadmap$cw305_top.j16_sel'
+Info: Generating input buffer for '$iopadmap$cw305_top.k15_sel'
+Info: Generating input buffer for '$iopadmap$cw305_top.k16_sel'
+Info: Generating input buffer for '$iopadmap$cw305_top.l14_sel'
+Info: Generating output buffer for '$iopadmap$cw305_top.led1'
+Info: Generating output buffer for '$iopadmap$cw305_top.led2'
+Info: Generating output buffer for '$iopadmap$cw305_top.led3'
+Info: Generating input buffer for '$iopadmap$cw305_top.pll_clk1'
+Info: Generating input buffer for '$iopadmap$cw305_top.pushbutton'
+Info: Generating input buffer for '$iopadmap$cw305_top.tio_clkin'
+Info: Generating output buffer for '$iopadmap$cw305_top.tio_clkout'
+Info: Generating output buffer for '$iopadmap$cw305_top.tio_trigger'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_cen'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_clk'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_rdn'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_trigger'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_wrn'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_1'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_10'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_11'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_12'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_13'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_14'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_15'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_16'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_17'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_18'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_19'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_2'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_20'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_3'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_4'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_5'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_6'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_7'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_8'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_addr_9'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[0]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[0]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[1]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[1]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[2]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[2]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[3]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[3]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[4]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[4]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[5]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[5]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[6]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[6]'
+Info: Generating input buffer for '$iopadmap$cw305_top.usb_data[7]'
+Info: Generating output buffer for '$iopadmap$cw305_top.usb_data[7]'
+Info:     Created 46 PAD cells from:
+Info:             46x PAD
+Info: Preparing clocking...
+Info: Packing constants..
+Info: Packing cfg...
+Info: Packing PLLs...
+Info: Packing Gigabit Transceivers..
+Info: Packing global buffers...
+Info: Packing MUX[789]s..
+Info: Packing carries..
+Info:    Grouped 92 MUXCYs and 92 XORCYs into 4 chains.
+Info:    Blasted 0 non-chain MUXCYs and 0 non-chain XORCYs to soft logic
+Info: Packing LUTs..
+Info:     Created 3740 SLICE_LUTX cells from:
+Info:            201x LUT1
+Info:            618x LUT2
+Info:            351x LUT3
+Info:            293x LUT4
+Info:            964x LUT5
+Info:           1313x LUT6
+Info: Packing DRAM..
+Info:    Transformed 0 tied-low DRAM address inputs to be tied-high
+Info: Packing BRAM..
+Info: Packing DSPs..
+Info: Packing flipflops..
+Info:     Created 1672 SLICE_FFX cells from:
+Info:           1669x FDRE
+Info:              3x FDSE
+Info: Constrained 1048 LUTFF pairs.
+
+Info: Annotating ports with timing budgets for target frequency 12.00 MHz
+Info: Checksum: 0x5a40ccd3
+
+Info: Device utilisation:
+Info: 	          SLICE_LUTX:  3740/65200     5%
+Info: 	           SLICE_FFX:  1672/65200     2%
+Info: 	              CARRY4:    23/ 8150     0%
+Info: 	          PSEUDO_GND:     1/18055     0%
+Info: 	          PSEUDO_VCC:     1/18055     0%
+Info: 	               HARD0:     0/ 1980     0%
+Info: 	            RAMB18E1:     0/  150     0%
+Info: 	            FIFO18E1:     0/   75     0%
+Info: 	        RAMBFIFO36E1:     0/   75     0%
+Info: 	            RAMB36E1:     0/   75     0%
+Info: 	             DSP48E1:     0/  120     0%
+Info: 	                 PAD:    46/  512     8%
+Info: 	       IOB33M_OUTBUF:     0/  120     0%
+Info: 	       IOB33S_OUTBUF:     0/  120     0%
+Info: 	        IOB33_OUTBUF:    13/  250     5%
+Info: 	     IOB33M_INBUF_EN:     0/  120     0%
+Info: 	     IOB33S_INBUF_EN:     0/  120     0%
+Info: 	      IOB33_INBUF_EN:    41/  250    16%
+Info: 	IOB33M_TERM_OVERRIDE:     0/  120     0%
+Info: 	IOB33S_TERM_OVERRIDE:     0/  120     0%
+Info: 	 IOB33_TERM_OVERRIDE:     0/  250     0%
+Info: 	       PULL_OR_KEEP1:     0/  490     0%
+Info: 	            IDELAYE2:     0/  250     0%
+Info: 	        OLOGICE3_TFF:     0/  250     0%
+Info: 	      OLOGICE3_OUTFF:     0/  250     0%
+Info: 	       OLOGICE3_MISR:     0/  250     0%
+Info: 	           OSERDESE2:     0/  250     0%
+Info: 	        ILOGICE3_IFF:     0/  250     0%
+Info: 	ILOGICE3_ZHOLD_DELAY:     0/  250     0%
+Info: 	           ISERDESE2:     0/  250     0%
+Info: 	                BUFR:     0/   20     0%
+Info: 	               BUFIO:     0/   20     0%
+Info: 	          IDELAYCTRL:     0/    5     0%
+Info: 	            BUFGCTRL:     1/   32     3%
+Info: 	            PCIE_2_1:     0/    1     0%
+Info: 	               BSCAN:     0/    4     0%
+Info: 	                BUFG:     0/   32     0%
+Info: 	              BUFHCE:     0/   72     0%
+Info: 	            DCIRESET:     0/    1     0%
+Info: 	            DNA_PORT:     0/    1     0%
+Info: 	           EFUSE_USR:     0/    1     0%
+Info: 	           FRAME_ECC:     0/    1     0%
+Info: 	       GTPE2_CHANNEL:     0/    4     0%
+Info: 	        GTPE2_COMMON:     0/    1     0%
+Info: 	         IBUFDS_GTE2:     0/    2     0%
+Info: 	                ICAP:     0/    2     0%
+Info: 	            INVERTER:     0/  120     0%
+Info: 	          MMCME2_ADV:     0/    5     0%
+Info: 	        OLOGICE2_TFF:     0/  250     0%
+Info: 	      OLOGICE2_OUTFF:     0/  250     0%
+Info: 	           PLLE2_ADV:     0/    5     0%
+Info: 	           SELMUX2_1:     0/25450     0%
+Info: 	             STARTUP:     0/    1     0%
+Info: 	          USR_ACCESS:     1/    1   100%
+Info: 	              BUFFER:     0/   22     0%
+Info: 	        ILOGICE2_IFF:     0/  250     0%
+Info: 	       OLOGICE2_MISR:     0/  250     0%
+
+Info: Placed 100 cells based on constraints.
+Info: Creating initial analytic placement for 4186 cells, random placement wirelen = 901126.
+Info:     at initial placer iter 0, wirelen = 2669
+Info:     at initial placer iter 1, wirelen = 2647
+Info:     at initial placer iter 2, wirelen = 2493
+Info:     at initial placer iter 3, wirelen = 2493
+Info: Running main analytical placer.
+Info:     at iteration #1, type ALL: wirelen solved = 2575, spread = 112141, legal = 119102; time = 0.10s
+Info:     at iteration #2, type ALL: wirelen solved = 7058, spread = 59164, legal = 68349; time = 0.15s
+Info:     at iteration #3, type ALL: wirelen solved = 15280, spread = 54910, legal = 64566; time = 0.13s
+Info:     at iteration #4, type ALL: wirelen solved = 25422, spread = 54047, legal = 63169; time = 0.11s
+Info:     at iteration #5, type ALL: wirelen solved = 30874, spread = 57190, legal = 66125; time = 0.11s
+Info:     at iteration #6, type ALL: wirelen solved = 35696, spread = 59584, legal = 69409; time = 0.11s
+Info:     at iteration #7, type ALL: wirelen solved = 40652, spread = 59505, legal = 68141; time = 0.10s
+Info:     at iteration #8, type ALL: wirelen solved = 42641, spread = 59821, legal = 69034; time = 0.10s
+Info:     at iteration #9, type ALL: wirelen solved = 44108, spread = 58892, legal = 68636; time = 0.10s
+Info: HeAP Placer Time: 1.38s
+Info:   of which solving equations: 0.77s
+Info:   of which spreading cells: 0.18s
+Info:   of which strict legalisation: 0.20s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 471, wirelen = 63169
+Info:   at iteration #5: temp = 0.000000, timing cost = 426, wirelen = 57982
+Info:   at iteration #10: temp = 0.000000, timing cost = 414, wirelen = 57352
+Info:   at iteration #15: temp = 0.000000, timing cost = 411, wirelen = 57157
+Info:   at iteration #20: temp = 0.000000, timing cost = 410, wirelen = 57081
+Info:   at iteration #25: temp = 0.000000, timing cost = 408, wirelen = 57031
+Info:   at iteration #27: temp = 0.000000, timing cost = 410, wirelen = 57014 
+Info: SA placement time 2.89s
+
+Info: Max frequency for clock 'aes_clk': 60.97 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 4 endpoint(s)
+Info:          + represents [1,4) endpoint(s)
+Info: [ 66932,  67735) |***************+
+Info: [ 67735,  68538) |**************************************+
+Info: [ 68538,  69341) |*************+
+Info: [ 69341,  70144) |********+
+Info: [ 70144,  70947) |**+
+Info: [ 70947,  71750) | 
+Info: [ 71750,  72553) |+
+Info: [ 72553,  73356) |*************+
+Info: [ 73356,  74159) |**********************************+
+Info: [ 74159,  74962) |****************************************+
+Info: [ 74962,  75765) |********************************+
+Info: [ 75765,  76568) |************+
+Info: [ 76568,  77371) |**********************************+
+Info: [ 77371,  78174) |*********************************************+
+Info: [ 78174,  78977) |********************************+
+Info: [ 78977,  79780) |***************************+
+Info: [ 79780,  80583) |************************************************+
+Info: [ 80583,  81386) |**************************+
+Info: [ 81386,  82189) |************************************************************ 
+Info: [ 82189,  82992) |*************************************+
+Info: Checksum: 0xa0d95e53
+Info: Running post-placement legalisation...
+Info: Routing global clocks...
+Info:     routing clock 'aes_clk'
+Info: Running router2...
+Info: Setting up routing resources...
+Info: Running main router loop...
+Info:     iter=1 wires=105431 overused=4595 overuse=4696 archfail=NA
+Info:     iter=2 wires=108840 overused=33 overuse=33 archfail=NA
+Info:     iter=3 wires=108889 overused=0 overuse=0 archfail=0
+Info: 1000 slowest nets by runtime:
+                                                                         $PACKER_GND_NET   1480 591.4ms
+                     $techmap38440$abc$31922$auto$blifparse.cc:535:parse_blif$34476.A[0]    191 300.7ms
+                     $techmap39269$abc$31922$auto$blifparse.cc:535:parse_blif$32593.A[0]     71 291.7ms
+                                                                 aes_core.ks_inst.fsm[2]    220 262.6ms
+                                                                                aes_load    711 245.7ms
+                                                                 aes_core.ks_inst.fsm[4]    132 232.8ms
+                     $techmap38447$abc$31922$auto$blifparse.cc:535:parse_blif$34474.A[0]    189 222.1ms
+                                                                 aes_core.ks_inst.fsm[1]    131 195.9ms
+                     $techmap38703$abc$31922$auto$blifparse.cc:535:parse_blif$34863.A[1]     94 189.0ms
+                     $techmap39346$abc$31922$auto$blifparse.cc:535:parse_blif$32688.A[0]    128 170.4ms
+                                                                 aes_core.ks_inst.fsm[3]    131 167.2ms
+                                              $auto$alumacc.cc:495:replace_alu$9808.Y[5]    166 163.0ms
+                                              $auto$alumacc.cc:495:replace_alu$9808.Y[4]    115 148.0ms
+                     $techmap38471$abc$31922$auto$blifparse.cc:535:parse_blif$34499.A[1]     43 145.5ms
+                     $techmap37354$abc$31922$auto$blifparse.cc:535:parse_blif$33141.A[5]    166 141.2ms
+                     $techmap40747$abc$31922$auto$blifparse.cc:535:parse_blif$31965.A[0]    133 134.0ms
+                     $techmap38538$abc$31922$auto$blifparse.cc:535:parse_blif$34505.A[0]     65 133.3ms
+                                                                         aes_core.fsm[0]     54 132.2ms
+                     $techmap38673$abc$31922$auto$blifparse.cc:535:parse_blif$35285.A[3]     84 130.7ms
+                     $techmap38443$abc$31922$auto$blifparse.cc:535:parse_blif$34475.A[0]    118 130.5ms
+                                 $abc$31922$auto$opt_dff.cc:219:make_patterns_logic$9733     67 125.7ms
+                     $techmap40728$abc$31922$auto$blifparse.cc:535:parse_blif$31926.A[1]     64 122.3ms
+                     $techmap38741$abc$31922$auto$blifparse.cc:535:parse_blif$35353.A[5]     87 118.5ms
+                                                                          reg_bytecnt[1]     42 117.7ms
+                     $techmap40715$abc$31922$auto$blifparse.cc:535:parse_blif$31948.A[0]    192 114.6ms
+                                 $abc$31922$auto$opt_dff.cc:219:make_patterns_logic$9677    128 114.2ms
+                     $techmap38657$abc$31922$auto$blifparse.cc:535:parse_blif$35272.A[2]     81 110.0ms
+                                                                          reg_bytecnt[0]     86 108.1ms
+                                 $abc$31922$auto$opt_dff.cc:219:make_patterns_logic$9756     65 107.3ms
+                                 $abc$31922$auto$opt_dff.cc:219:make_patterns_logic$9753     65 102.6ms
+                     $techmap40745$abc$31922$auto$blifparse.cc:535:parse_blif$31963.A[1]     96 94.7ms
+                                                                                aes_busy     68 93.9ms
+                                                                    U_reg_aes.done_pulse    128 93.7ms
+                     $techmap37354$abc$31922$auto$blifparse.cc:535:parse_blif$33141.A[4]    139 92.8ms
+                     $techmap39973$abc$31922$auto$blifparse.cc:535:parse_blif$35459.A[0]     63 91.5ms
+                     $techmap38453$abc$31922$auto$blifparse.cc:535:parse_blif$34473.A[2]     43 83.1ms
+                     $techmap38447$abc$31922$auto$blifparse.cc:535:parse_blif$34474.A[1]     42 82.7ms
+                                                                 usb_timer_heartbeat[24]      2 77.0ms
+                     $techmap38729$abc$31922$auto$blifparse.cc:535:parse_blif$34965.A[1]     55 71.2ms
+                                              $auto$alumacc.cc:495:replace_alu$9808.Y[3]     42 64.2ms
+                                             $abc$31922$auto$rtlil.cc:2976:NotGate$31773      8 51.5ms
+                                 $abc$31922$auto$opt_dff.cc:219:make_patterns_logic$9759     65 50.5ms
+                                 $abc$31922$auto$opt_dff.cc:219:make_patterns_logic$9713     37 40.4ms
+                                                                            read_data[6]      1 39.0ms
+                                                                    U_reg_aes.O_user_led      2 35.2ms
+                                 $abc$31922$auto$opt_dff.cc:219:make_patterns_logic$9694     24 25.0ms
+                                                                          reg_bytecnt[2]     31 22.7ms
+                                                                            read_data[7]      1 21.6ms
+                                                                         $PACKER_VCC_NET   1474 19.7ms
+                                                                 crypt_clk_heartbeat[22]      2 16.7ms
+                     $techmap38727$abc$31922$auto$blifparse.cc:535:parse_blif$35327.A[1]     34 14.8ms
+                                                                     U_clocks.I_cw_clkin      1 14.6ms
+                                                                           write_data[0]     25 14.1ms
+                     $techmap38665$abc$31922$auto$blifparse.cc:535:parse_blif$35125.A[1]     16 13.6ms
+                     $techmap38690$abc$31922$auto$blifparse.cc:535:parse_blif$35304.A[4]     33 13.3ms
+                                                                            read_data[1]      1 13.2ms
+                                              $auto$alumacc.cc:495:replace_alu$9808.Y[2]     35 12.9ms
+                     $techmap39147$abc$31922$auto$blifparse.cc:535:parse_blif$32088.A[3]     19 12.6ms
+                     $techmap38752$abc$31922$auto$blifparse.cc:535:parse_blif$35383.A[2]     14 12.0ms
+                                              $auto$alumacc.cc:495:replace_alu$9808.Y[7]     24 12.0ms
+                                                                          reg_bytecnt[3]     15 11.9ms
+                                                                      aes_core.sbb_i[82]     13 11.8ms
+                                                                            read_data[3]      1 11.2ms
+                                                                            read_data[0]      1 10.9ms
+                     $techmap38647$abc$31922$auto$blifparse.cc:535:parse_blif$34888.A[5]     28 10.9ms
+                                                                       aes_core.sbb_i[7]     15 10.6ms
+                                                                     aes_core.sbb_i[114]     13 10.4ms
+                     $techmap38654$abc$31922$auto$blifparse.cc:535:parse_blif$34927.A[0]     32 10.4ms
+                                                                      aes_core.sbb_i[44]     12 10.3ms
+                                                                            read_data[5]      1 9.5ms
+                     $techmap38698$abc$31922$auto$blifparse.cc:535:parse_blif$35303.A[0]     16 9.5ms
+                     $techmap38654$abc$31922$auto$blifparse.cc:535:parse_blif$34927.A[1]     26 9.3ms
+                                                                            read_data[2]      1 9.3ms
+                     $techmap38680$abc$31922$auto$blifparse.cc:535:parse_blif$34933.A[0]     18 9.3ms
+                                                                            read_data[4]      1 9.2ms
+                                                                      aes_core.sbb_i[81]     14 9.2ms
+                                                                      aes_core.sbb_i[48]     11 8.7ms
+                     $techmap38279$abc$31922$auto$blifparse.cc:535:parse_blif$34227.A[1]      9 8.7ms
+                     $techmap37935$abc$31922$auto$blifparse.cc:535:parse_blif$33817.A[1]     19 8.5ms
+                                                                      aes_core.sbb_i[29]      8 8.5ms
+                                                                      aes_core.sbb_i[50]     13 8.5ms
+                     $techmap38721$abc$31922$auto$blifparse.cc:535:parse_blif$35314.A[3]     14 8.5ms
+                     $techmap39755$abc$31922$auto$blifparse.cc:535:parse_blif$32526.A[2]      5 8.5ms
+                     $techmap38659$abc$31922$auto$blifparse.cc:535:parse_blif$35003.A[0]      9 8.3ms
+                     $techmap38476$abc$31922$auto$blifparse.cc:535:parse_blif$34495.A[1]     15 8.3ms
+                     $techmap37256$abc$31922$auto$blifparse.cc:535:parse_blif$33128.A[1]     12 8.2ms
+                     $techmap39147$abc$31922$auto$blifparse.cc:535:parse_blif$32088.A[5]     19 8.1ms
+                                                                      aes_core.sbb_i[99]     10 8.0ms
+                                                                       aes_core.sbb_i[1]     14 8.0ms
+                                                                      aes_core.sbb_i[17]     14 7.8ms
+                                                                      aes_core.sbb_i[25]     14 7.8ms
+                                                                       aes_core.sbb_i[4]     12 7.7ms
+                                                                      aes_core.sbb_i[54]      9 7.7ms
+                                                                      aes_core.sbb_i[31]     15 7.6ms
+                     $techmap38671$abc$31922$auto$blifparse.cc:535:parse_blif$34909.A[2]     18 7.4ms
+                                                            U_reg_aes.reg_crypt_key[118]      3 7.3ms
+                     $techmap37546$abc$31922$auto$blifparse.cc:535:parse_blif$33415.A[2]      9 7.3ms
+                     $techmap38657$abc$31922$auto$blifparse.cc:535:parse_blif$35272.A[0]     24 7.2ms
+                     $techmap39116$abc$31922$auto$blifparse.cc:535:parse_blif$32031.A[0]     19 7.2ms
+                                                                      aes_core.sbb_i[34]     13 7.2ms
+                     $techmap39223$abc$31922$auto$blifparse.cc:535:parse_blif$32233.A[4]     18 7.2ms
+                                                                      aes_core.sbb_i[51]      9 7.1ms
+                                                                      aes_core.sbb_i[56]     11 7.1ms
+                     $techmap37791$abc$31922$auto$blifparse.cc:535:parse_blif$33623.A[5]     10 7.0ms
+                     $techmap37213$abc$31922$auto$blifparse.cc:535:parse_blif$33013.A[5]      9 7.0ms
+                     $techmap37935$abc$31922$auto$blifparse.cc:535:parse_blif$33817.A[2]     17 6.9ms
+                                                                 aes_core.ks_inst.fsm[0]      6 6.8ms
+                                                                     aes_core.sbb_i[106]     13 6.8ms
+                     $techmap38749$abc$31922$auto$blifparse.cc:535:parse_blif$35375.A[0]     24 6.7ms
+                                                                       aes_core.sbb_i[0]     10 6.7ms
+                                                                      aes_core.sbb_i[32]     11 6.7ms
+                                                             aes_core.ks_inst.state[132]      8 6.6ms
+                                                                     aes_core.sbb_i[116]     12 6.6ms
+                     $techmap38650$abc$31922$auto$blifparse.cc:535:parse_blif$34929.A[2]     16 6.6ms
+                     $techmap38650$abc$31922$auto$blifparse.cc:535:parse_blif$34929.A[1]      5 6.5ms
+                                                                      aes_core.sbb_i[87]     15 6.5ms
+                     $techmap39282$abc$31922$auto$blifparse.cc:535:parse_blif$32517.A[0]      9 6.5ms
+                                                                     aes_core.sbb_i[121]     14 6.5ms
+                     $techmap39223$abc$31922$auto$blifparse.cc:535:parse_blif$32233.A[3]     18 6.4ms
+                                                                     aes_core.sbb_i[112]     11 6.4ms
+                                                                     aes_core.sbb_i[103]     16 6.4ms
+                     $techmap39092$abc$31922$auto$blifparse.cc:535:parse_blif$31973.A[0]     18 6.4ms
+                     $techmap37791$abc$31922$auto$blifparse.cc:535:parse_blif$33623.A[4]     10 6.4ms
+                                                                     aes_core.sbb_i[123]      9 6.4ms
+                                                                      aes_core.sbb_i[23]     15 6.4ms
+                     $techmap38247$abc$31922$auto$blifparse.cc:535:parse_blif$34203.A[1]      8 6.3ms
+                     $techmap39223$abc$31922$auto$blifparse.cc:535:parse_blif$32233.A[5]     18 6.3ms
+                     $techmap37384$abc$31922$auto$blifparse.cc:535:parse_blif$33171.A[1]      7 6.3ms
+                     $techmap39223$abc$31922$auto$blifparse.cc:535:parse_blif$32233.A[2]     18 6.3ms
+                     $techmap39092$abc$31922$auto$blifparse.cc:535:parse_blif$31973.A[2]     18 6.3ms
+                                                                     aes_core.sbb_i[122]     13 6.3ms
+                     $techmap39177$abc$31922$auto$blifparse.cc:535:parse_blif$32471.A[1]     11 6.3ms
+                                                                     aes_core.sbb_i[111]     15 6.2ms
+                                                                     aes_core.sbb_i[102]      9 6.2ms
+                                                                     aes_core.sbb_i[104]     11 6.2ms
+                     $techmap37615$abc$31922$auto$blifparse.cc:535:parse_blif$33457.A[2]      8 6.2ms
+                     $techmap38693$abc$31922$auto$blifparse.cc:535:parse_blif$34854.A[1]      3 6.2ms
+                                                                      aes_core.sbb_i[24]     10 6.2ms
+                     $techmap38475$abc$31922$auto$blifparse.cc:535:parse_blif$34496.A[1]     12 6.2ms
+                                                                     aes_core.sbb_i[127]     15 6.1ms
+                     $techmap38338$abc$31922$auto$blifparse.cc:535:parse_blif$34276.A[1]      7 6.1ms
+                                              $auto$alumacc.cc:495:replace_alu$9808.Y[1]     22 6.1ms
+                                                                      aes_core.sbb_i[84]     12 6.1ms
+                     $techmap38247$abc$31922$auto$blifparse.cc:535:parse_blif$34203.A[5]      9 6.1ms
+                     $techmap38694$abc$31922$auto$blifparse.cc:535:parse_blif$34903.A[1]      7 6.1ms
+                                                                      aes_core.sbb_i[63]     15 6.1ms
+                     $techmap38683$abc$31922$auto$blifparse.cc:535:parse_blif$35290.A[0]     24 6.0ms
+                     $techmap38713$abc$31922$auto$blifparse.cc:535:parse_blif$34833.A[3]      8 6.0ms
+                     $techmap38322$abc$31922$auto$blifparse.cc:535:parse_blif$34269.A[4]      6 6.0ms
+                                                              U_reg_aes.reg_crypt_key[8]      3 6.0ms
+                     $techmap39712$abc$31922$auto$blifparse.cc:535:parse_blif$32454.A[0]      6 6.0ms
+                                                                      aes_core.sbb_i[97]     14 5.9ms
+                                                             U_reg_aes.reg_crypt_key[40]      3 5.9ms
+                                                                     aes_core.sbb_i[113]     14 5.9ms
+                     $techmap38614$abc$31922$auto$blifparse.cc:535:parse_blif$32386.A[0]     16 5.9ms
+                                                                      aes_core.sbb_i[73]     14 5.9ms
+                                                                      aes_core.sbb_i[41]     13 5.8ms
+                     $techmap39124$abc$31922$auto$blifparse.cc:535:parse_blif$32100.A[1]      5 5.8ms
+                                                                      aes_core.sbb_i[52]     12 5.8ms
+                     $techmap38030$abc$31922$auto$blifparse.cc:535:parse_blif$33856.A[0]      8 5.8ms
+                     $techmap38595$abc$31922$auto$blifparse.cc:535:parse_blif$32327.A[1]     11 5.8ms
+                                                                          reg_address[0]     12 5.8ms
+                                                                      aes_core.sbb_i[55]     15 5.8ms
+                     $techmap38338$abc$31922$auto$blifparse.cc:535:parse_blif$34276.A[3]      6 5.7ms
+                     $techmap37680$abc$31922$auto$blifparse.cc:535:parse_blif$33356.A[1]     11 5.7ms
+                     $techmap38703$abc$31922$auto$blifparse.cc:535:parse_blif$34863.A[0]     21 5.7ms
+                     $techmap38190$abc$31922$auto$blifparse.cc:535:parse_blif$34131.A[0]      8 5.7ms
+                     $techmap38614$abc$31922$auto$blifparse.cc:535:parse_blif$32386.A[1]     12 5.7ms
+                     $techmap38673$abc$31922$auto$blifparse.cc:535:parse_blif$35285.A[1]     12 5.7ms
+                     $techmap39266$abc$31922$auto$blifparse.cc:535:parse_blif$34979.A[0]     24 5.7ms
+                                                                       aes_core.sbb_i[2]     13 5.6ms
+                                              $auto$alumacc.cc:495:replace_alu$9808.Y[0]     15 5.5ms
+                     $techmap38081$abc$31922$auto$blifparse.cc:535:parse_blif$33991.A[5]     12 5.5ms
+                     $techmap38673$abc$31922$auto$blifparse.cc:535:parse_blif$35285.A[0]     24 5.5ms
+                     $techmap39454$abc$31922$auto$blifparse.cc:535:parse_blif$32570.A[0]      5 5.5ms
+                     $techmap38262$abc$31922$auto$blifparse.cc:535:parse_blif$34249.A[3]      4 5.5ms
+                                                                      aes_core.sbb_i[21]      8 5.5ms
+                                                             aes_core.ks_inst.state[154]     12 5.5ms
+                     $techmap37733$abc$31922$auto$blifparse.cc:535:parse_blif$33540.A[1]      6 5.5ms
+                                                                      aes_core.sbb_i[83]      9 5.5ms
+                     $techmap38655$abc$31922$auto$blifparse.cc:535:parse_blif$34982.A[0]     14 5.4ms
+                                                                      aes_core.sbb_i[18]     13 5.4ms
+                                                                      aes_core.sbb_i[16]     11 5.4ms
+                     $techmap39147$abc$31922$auto$blifparse.cc:535:parse_blif$32088.A[0]     19 5.4ms
+                                                             aes_core.ks_inst.state[159]     12 5.3ms
+                                                            U_reg_aes.reg_crypt_key[113]      3 5.3ms
+                     $techmap37935$abc$31922$auto$blifparse.cc:535:parse_blif$33817.A[4]     19 5.3ms
+                     $techmap39137$abc$31922$auto$blifparse.cc:535:parse_blif$32111.A[1]      5 5.3ms
+                                                             aes_core.ks_inst.w3_new[26]      5 5.3ms
+                     $techmap37256$abc$31922$auto$blifparse.cc:535:parse_blif$33128.A[0]     13 5.3ms
+                     $techmap39371$abc$31922$auto$blifparse.cc:535:parse_blif$32180.A[1]     11 5.3ms
+                                                         U_reg_aes.reg_crypt_textin[119]      3 5.3ms
+                                                             U_reg_aes.reg_crypt_key[13]      3 5.3ms
+                                              $auto$alumacc.cc:495:replace_alu$9808.Y[6]     19 5.3ms
+                     $techmap39147$abc$31922$auto$blifparse.cc:535:parse_blif$32088.A[2]     19 5.2ms
+                     $techmap38048$abc$31922$auto$blifparse.cc:535:parse_blif$33956.A[3]      5 5.2ms
+                                                                      aes_core.sbb_i[49]     14 5.2ms
+                                                                     aes_core.sbb_i[120]     11 5.2ms
+                     $techmap37728$abc$31922$auto$blifparse.cc:535:parse_blif$33541.A[4]      7 5.2ms
+                     $techmap38665$abc$31922$auto$blifparse.cc:535:parse_blif$35125.A[0]     10 5.2ms
+                     $techmap38247$abc$31922$auto$blifparse.cc:535:parse_blif$34203.A[3]      9 5.2ms
+                     $techmap38365$abc$31922$auto$blifparse.cc:535:parse_blif$34301.A[0]     11 5.1ms
+                     $techmap39092$abc$31922$auto$blifparse.cc:535:parse_blif$31973.A[4]     16 5.0ms
+                     $techmap37282$abc$31922$auto$blifparse.cc:535:parse_blif$33072.A[2]      8 5.0ms
+                     $techmap38698$abc$31922$auto$blifparse.cc:535:parse_blif$35303.A[2]     16 5.0ms
+                                                                      aes_core.sbb_i[75]      9 5.0ms
+                     $techmap38204$abc$31922$auto$blifparse.cc:535:parse_blif$34150.A[4]      9 5.0ms
+                                                         U_reg_aes.reg_crypt_textin[117]      3 5.0ms
+                                                             aes_core.ks_inst.state[137]      7 5.0ms
+                                                                      aes_core.sbb_i[80]     11 5.0ms
+                     $techmap38284$abc$31922$auto$blifparse.cc:535:parse_blif$34285.A[3]      4 5.0ms
+                                                          U_reg_aes.reg_crypt_textin[92]      3 5.0ms
+                     $techmap37667$abc$31922$auto$blifparse.cc:535:parse_blif$33427.A[1]      4 5.0ms
+                     $techmap37651$abc$31922$auto$blifparse.cc:535:parse_blif$33493.A[5]      9 4.9ms
+                     $techmap39131$abc$31922$auto$blifparse.cc:535:parse_blif$32090.A[0]     10 4.9ms
+                     $techmap37215$abc$31922$auto$blifparse.cc:535:parse_blif$33130.A[1]      5 4.9ms
+                     $techmap37889$abc$31922$auto$blifparse.cc:535:parse_blif$33739.A[2]      9 4.9ms
+                                                                     aes_core.sbb_i[100]     13 4.9ms
+                     $techmap37781$abc$31922$auto$blifparse.cc:535:parse_blif$33613.A[0]      4 4.9ms
+                     $techmap38891$abc$31922$auto$blifparse.cc:535:parse_blif$34560.A[5]      1 4.9ms
+                                                                     aes_core.sbb_i[101]      9 4.9ms
+                                                                      aes_core.sbb_i[57]     14 4.9ms
+                     $techmap37657$abc$31922$auto$blifparse.cc:535:parse_blif$33471.A[1]      5 4.9ms
+                                                                      aes_core.sbb_i[79]     15 4.8ms
+                                                         U_reg_aes.reg_crypt_textin[124]      3 4.8ms
+                                                                           write_data[7]      7 4.8ms
+                                                             aes_core.ks_inst.state[156]     10 4.8ms
+                     $techmap37317$abc$31922$auto$blifparse.cc:535:parse_blif$33033.A[2]      8 4.7ms
+                                                                      aes_core.sbb_i[93]      8 4.7ms
+                                                         U_reg_aes.reg_crypt_textin[100]      3 4.7ms
+                                                                      aes_core.sbb_i[59]      9 4.7ms
+                     $techmap38614$abc$31922$auto$blifparse.cc:535:parse_blif$32386.A[3]     16 4.7ms
+                                                                      aes_core.sbb_i[26]     13 4.7ms
+                     $techmap37292$abc$31922$auto$blifparse.cc:535:parse_blif$33151.A[1]      5 4.7ms
+                                                                       aes_core.sbb_i[6]      9 4.7ms
+                                                                      aes_core.sbb_i[20]     12 4.7ms
+                     $techmap39886$abc$31922$auto$blifparse.cc:535:parse_blif$32757.A[4]      5 4.7ms
+                     $techmap37313$abc$31922$auto$blifparse.cc:535:parse_blif$33028.A[0]      8 4.7ms
+                     $techmap38600$abc$31922$auto$blifparse.cc:535:parse_blif$32324.A[0]      8 4.6ms
+                                                                      aes_core.sbb_i[96]      8 4.6ms
+                                                          U_reg_aes.reg_crypt_textin[70]      4 4.6ms
+                                                             aes_core.ks_inst.state[149]      7 4.6ms
+                     $techmap38271$abc$31922$auto$blifparse.cc:535:parse_blif$34225.A[1]      8 4.6ms
+                                                                      aes_core.sbb_i[33]     14 4.6ms
+                                                             aes_core.ks_inst.state[148]      8 4.6ms
+                                                                      aes_core.sbb_i[27]      9 4.6ms
+                                                            U_reg_aes.reg_crypt_key[126]      3 4.6ms
+                                                           U_reg_aes.reg_crypt_textin[6]      3 4.6ms
+                                                                      aes_core.sbb_i[58]     13 4.6ms
+                     $techmap37921$abc$31922$auto$blifparse.cc:535:parse_blif$33798.A[1]      7 4.5ms
+                     $techmap37955$abc$31922$auto$blifparse.cc:535:parse_blif$33844.A[5]      9 4.5ms
+                                                                      aes_core.sbb_i[71]     15 4.5ms
+                                                              aes_core.ks_inst.w3_new[7]      5 4.5ms
+                                                          U_reg_aes.reg_crypt_textin[72]      3 4.5ms
+                     $techmap38439$abc$31922$auto$blifparse.cc:535:parse_blif$31945.A[0]     12 4.5ms
+                                                                     aes_core.sbb_i[105]     13 4.5ms
+                                                             aes_core.ks_inst.state[139]      6 4.5ms
+                     $techmap38388$abc$31922$auto$blifparse.cc:535:parse_blif$34349.A[4]      6 4.4ms
+                                                                     aes_core.sbb_i[119]     15 4.4ms
+                     $techmap37935$abc$31922$auto$blifparse.cc:535:parse_blif$33817.A[0]     19 4.4ms
+                                                               U_usb_reg_fe.usb_addr[14]      1 4.4ms
+                                                          U_reg_aes.reg_crypt_textin[24]      3 4.4ms
+                                                                aes_core.ks_inst.Rcon[7]      6 4.4ms
+                     $techmap38439$abc$31922$auto$blifparse.cc:535:parse_blif$31945.A[1]     11 4.4ms
+                                                                     aes_core.sbb_i[124]     12 4.4ms
+                     $techmap38633$abc$31922$auto$blifparse.cc:535:parse_blif$32762.A[3]      6 4.4ms
+                                                             U_reg_aes.reg_crypt_key[16]      3 4.4ms
+                                                         U_reg_aes.reg_crypt_textin[110]      3 4.3ms
+                                                                      aes_core.sbb_i[98]     14 4.3ms
+                                                                      aes_core.sbb_i[42]     13 4.3ms
+                                                         U_reg_aes.reg_crypt_textin[125]      3 4.3ms
+                     $techmap37425$abc$31922$auto$blifparse.cc:535:parse_blif$33228.A[4]      4 4.3ms
+                     $techmap39371$abc$31922$auto$blifparse.cc:535:parse_blif$32180.A[2]      5 4.3ms
+                                                                U_usb_reg_fe.usb_addr[9]      1 4.3ms
+                                                                      aes_core.sbb_i[28]     12 4.3ms
+                                                          U_reg_aes.reg_crypt_textin[60]      3 4.3ms
+                                                           U_reg_aes.reg_crypt_textin[4]      3 4.3ms
+                     $techmap38749$abc$31922$auto$blifparse.cc:535:parse_blif$35375.A[1]     14 4.2ms
+                     $techmap39193$abc$31922$auto$blifparse.cc:535:parse_blif$32434.A[0]      4 4.2ms
+                     $techmap39092$abc$31922$auto$blifparse.cc:535:parse_blif$31973.A[1]     15 4.2ms
+                     $techmap37284$abc$31922$auto$blifparse.cc:535:parse_blif$33091.A[0]      9 4.2ms
+                     $techmap39495$abc$31922$auto$blifparse.cc:535:parse_blif$32976.A[2]      5 4.2ms
+                     $techmap38614$abc$31922$auto$blifparse.cc:535:parse_blif$32386.A[2]     13 4.2ms
+                                                             U_reg_aes.reg_crypt_key[26]      3 4.2ms
+                     $techmap37615$abc$31922$auto$blifparse.cc:535:parse_blif$33457.A[3]      9 4.2ms
+                                                          U_reg_aes.reg_crypt_textin[55]      3 4.2ms
+                     $techmap39210$abc$31922$auto$blifparse.cc:535:parse_blif$32214.A[0]      6 4.2ms
+                                                             U_reg_aes.reg_crypt_key[77]      3 4.2ms
+                     $techmap38030$abc$31922$auto$blifparse.cc:535:parse_blif$33856.A[2]      4 4.2ms
+                     $techmap37680$abc$31922$auto$blifparse.cc:535:parse_blif$33356.A[0]     10 4.2ms
+                     $techmap37325$abc$31922$auto$blifparse.cc:535:parse_blif$33048.A[1]      8 4.2ms
+                                                           U_reg_aes.reg_crypt_textin[3]      3 4.1ms
+                     $techmap38985$abc$31922$auto$blifparse.cc:535:parse_blif$34751.A[0]      1 4.1ms
+                     $techmap37225$abc$31922$auto$blifparse.cc:535:parse_blif$33129.A[1]      6 4.1ms
+                     $techmap38338$abc$31922$auto$blifparse.cc:535:parse_blif$34276.A[4]      7 4.1ms
+                                                                     aes_core.sbb_i[117]      8 4.1ms
+                     $techmap37325$abc$31922$auto$blifparse.cc:535:parse_blif$33048.A[5]      9 4.1ms
+                     $techmap37609$abc$31922$auto$blifparse.cc:535:parse_blif$33447.A[2]      8 4.1ms
+                     $techmap38316$abc$31922$auto$blifparse.cc:535:parse_blif$34206.A[5]      4 4.1ms
+                                                              aes_core.ks_inst.state[77]      4 4.1ms
+                     $techmap39893$abc$31922$auto$blifparse.cc:535:parse_blif$32421.A[0]      8 4.1ms
+                     $techmap37645$abc$31922$auto$blifparse.cc:535:parse_blif$33483.A[0]      4 4.1ms
+                                                         U_reg_aes.reg_crypt_textin[113]      3 4.1ms
+                     $techmap37651$abc$31922$auto$blifparse.cc:535:parse_blif$33493.A[3]      9 4.0ms
+                                                          U_reg_aes.reg_crypt_textin[14]      3 4.0ms
+                     $techmap37651$abc$31922$auto$blifparse.cc:535:parse_blif$33493.A[1]      9 4.0ms
+                     $techmap37245$abc$31922$auto$blifparse.cc:535:parse_blif$33116.A[1]      9 4.0ms
+                     $techmap38721$abc$31922$auto$blifparse.cc:535:parse_blif$35314.A[0]     16 4.0ms
+                     $techmap37889$abc$31922$auto$blifparse.cc:535:parse_blif$33739.A[3]      9 4.0ms
+                                                          U_reg_aes.reg_crypt_textin[46]      3 4.0ms
+                     $techmap37940$abc$31922$auto$blifparse.cc:535:parse_blif$33834.A[2]      8 4.0ms
+                                                         U_reg_aes.reg_crypt_textin[112]      3 4.0ms
+                     $techmap37580$abc$31922$auto$blifparse.cc:535:parse_blif$33359.A[4]      9 4.0ms
+                     $techmap37463$abc$31922$auto$blifparse.cc:535:parse_blif$33196.A[3]      5 4.0ms
+                     $techmap37915$abc$31922$auto$blifparse.cc:535:parse_blif$33781.A[3]      9 4.0ms
+                                                             aes_core.ks_inst.state[144]      6 4.0ms
+                     $techmap39266$abc$31922$auto$blifparse.cc:535:parse_blif$34979.A[1]     12 4.0ms
+                                                          U_reg_aes.reg_crypt_textin[22]      3 3.9ms
+                     $techmap37623$abc$31922$auto$blifparse.cc:535:parse_blif$33461.A[1]      5 3.9ms
+                                                          U_reg_aes.reg_crypt_textin[89]      3 3.9ms
+                     $techmap38081$abc$31922$auto$blifparse.cc:535:parse_blif$33991.A[4]      7 3.9ms
+                                                             aes_core.ks_inst.state[141]      6 3.9ms
+                                                             U_reg_aes.reg_crypt_key[39]      3 3.9ms
+                                                                      aes_core.sbb_i[46]      9 3.9ms
+                                                       U_reg_aes.reg_crypt_cipherout[49]      1 3.9ms
+                     $techmap37202$abc$31922$auto$blifparse.cc:535:parse_blif$32994.A[0]      8 3.9ms
+                                                          U_reg_aes.reg_crypt_textin[59]      3 3.9ms
+                                                         U_reg_aes.reg_crypt_textin[105]      3 3.9ms
+                                                                              aes_ct[86]      1 3.9ms
+                                                             aes_core.ks_inst.state[157]      8 3.9ms
+                     $techmap38204$abc$31922$auto$blifparse.cc:535:parse_blif$34150.A[5]      9 3.9ms
+                     $techmap38071$abc$31922$auto$blifparse.cc:535:parse_blif$33981.A[2]      5 3.9ms
+                                                                      aes_core.sbb_i[36]     12 3.9ms
+                     $techmap38874$abc$31922$auto$blifparse.cc:535:parse_blif$34548.A[4]      4 3.9ms
+                                                                      aes_core.sbb_i[35]      9 3.9ms
+                                                                       aes_core.sbb_i[3]      9 3.9ms
+                                                             U_reg_aes.reg_crypt_key[78]      3 3.9ms
+                                                                      aes_core.sbb_i[61]      8 3.9ms
+                                                             aes_core.ks_inst.state[146]      9 3.9ms
+                     $techmap38179$abc$31922$auto$blifparse.cc:535:parse_blif$34112.A[2]      8 3.9ms
+                                                                      aes_core.sbb_i[60]     12 3.9ms
+                     $techmap37284$abc$31922$auto$blifparse.cc:535:parse_blif$33091.A[3]      9 3.9ms
+                                                              aes_core.ks_inst.state[95]      4 3.8ms
+                     $techmap37284$abc$31922$auto$blifparse.cc:535:parse_blif$33091.A[1]      8 3.8ms
+                                                             aes_core.ks_inst.state[116]      5 3.8ms
+                                                                      aes_core.sbb_i[89]     14 3.8ms
+                     $techmap37232$abc$31922$auto$blifparse.cc:535:parse_blif$33102.A[0]      8 3.8ms
+                     $techmap38393$abc$31922$auto$blifparse.cc:535:parse_blif$34368.A[1]     10 3.8ms
+                                                         U_reg_aes.reg_crypt_textin[104]      3 3.8ms
+                                                                     aes_core.sbb_i[107]      9 3.8ms
+                                                             aes_core.ks_inst.state[243]      3 3.8ms
+                     $techmap37621$abc$31922$auto$blifparse.cc:535:parse_blif$33435.A[5]      4 3.8ms
+                                                                      aes_core.sbb_i[74]     13 3.8ms
+                                                                              aes_ct[71]      1 3.8ms
+                     $techmap37262$abc$31922$auto$blifparse.cc:535:parse_blif$33146.A[5]      2 3.8ms
+                     $techmap39318$abc$31922$auto$blifparse.cc:535:parse_blif$35101.A[1]     12 3.8ms
+                     $techmap38182$abc$31922$auto$blifparse.cc:535:parse_blif$34125.A[3]      9 3.8ms
+                                             $abc$31922$auto$rtlil.cc:2976:NotGate$31891      1 3.8ms
+                     $techmap39128$abc$31922$auto$blifparse.cc:535:parse_blif$32099.A[0]      7 3.8ms
+                     $techmap37915$abc$31922$auto$blifparse.cc:535:parse_blif$33781.A[2]      8 3.8ms
+                     $techmap37284$abc$31922$auto$blifparse.cc:535:parse_blif$33091.A[4]      9 3.8ms
+                     $techmap38298$abc$31922$auto$blifparse.cc:535:parse_blif$34263.A[4]      6 3.8ms
+                     $techmap38030$abc$31922$auto$blifparse.cc:535:parse_blif$33856.A[5]      5 3.8ms
+                     $techmap37955$abc$31922$auto$blifparse.cc:535:parse_blif$33844.A[3]      9 3.8ms
+                                                             U_reg_aes.reg_crypt_key[71]      4 3.7ms
+                                                                                  resetn     20 3.7ms
+                     $techmap37384$abc$31922$auto$blifparse.cc:535:parse_blif$33171.A[2]      7 3.7ms
+                     $techmap37728$abc$31922$auto$blifparse.cc:535:parse_blif$33541.A[5]      7 3.7ms
+                                                          U_reg_aes.reg_crypt_textin[63]      3 3.7ms
+                                                                      aes_core.sbb_i[22]      9 3.7ms
+                     $techmap39755$abc$31922$auto$blifparse.cc:535:parse_blif$32526.A[1]      8 3.7ms
+                                                                      aes_core.sbb_i[30]      9 3.7ms
+                     $techmap37407$abc$31922$auto$blifparse.cc:535:parse_blif$33225.A[2]      4 3.7ms
+                     $techmap38365$abc$31922$auto$blifparse.cc:535:parse_blif$34301.A[1]     10 3.7ms
+                                                          U_reg_aes.reg_crypt_textin[87]      3 3.7ms
+                                                        U_reg_aes.reg_crypt_cipherin[91]      2 3.7ms
+                                                            U_reg_aes.reg_crypt_key[111]      3 3.7ms
+                                                          U_reg_aes.reg_crypt_textin[52]      3 3.7ms
+                     $techmap38247$abc$31922$auto$blifparse.cc:535:parse_blif$34203.A[4]      9 3.7ms
+                                                                       aes_core.sbb_i[9]     14 3.7ms
+                     $techmap39924$abc$31922$auto$blifparse.cc:535:parse_blif$32444.A[0]      6 3.7ms
+                     $techmap37384$abc$31922$auto$blifparse.cc:535:parse_blif$33171.A[4]      6 3.7ms
+                     $techmap39443$abc$31922$auto$blifparse.cc:535:parse_blif$35079.A[0]      7 3.7ms
+                                                             aes_core.ks_inst.state[147]      6 3.7ms
+                     $techmap39372$abc$31922$auto$blifparse.cc:535:parse_blif$32712.A[3]      6 3.7ms
+                     $techmap39207$abc$31922$auto$blifparse.cc:535:parse_blif$32221.A[4]     10 3.7ms
+                     $techmap37580$abc$31922$auto$blifparse.cc:535:parse_blif$33359.A[5]      9 3.7ms
+                                                                      aes_core.sbb_i[62]      9 3.7ms
+                                                          U_reg_aes.reg_crypt_textin[99]      3 3.7ms
+                                                                  U_reg_aes.buildtime[8]      1 3.7ms
+                                             $abc$31922$auto$rtlil.cc:2976:NotGate$31877      1 3.6ms
+                     $techmap37552$abc$31922$auto$blifparse.cc:535:parse_blif$33393.A[4]      5 3.6ms
+                                                             aes_core.ks_inst.state[136]      6 3.6ms
+                                                             U_reg_aes.reg_crypt_key[29]      3 3.6ms
+                                                             aes_core.ks_inst.state[128]      6 3.6ms
+                     $techmap38255$abc$31922$auto$blifparse.cc:535:parse_blif$34255.A[0]      4 3.6ms
+                                                                              aes_ct[48]      2 3.6ms
+                     $techmap37338$abc$31922$auto$blifparse.cc:535:parse_blif$33165.A[4]      6 3.6ms
+                     $techmap37592$abc$31922$auto$blifparse.cc:535:parse_blif$33358.A[4]      5 3.6ms
+                     $techmap39353$abc$31922$auto$blifparse.cc:535:parse_blif$35154.A[1]     12 3.6ms
+                     $techmap37955$abc$31922$auto$blifparse.cc:535:parse_blif$33844.A[0]      9 3.6ms
+                     $techmap39353$abc$31922$auto$blifparse.cc:535:parse_blif$35154.A[0]     12 3.6ms
+                     $techmap39128$abc$31922$auto$blifparse.cc:535:parse_blif$32099.A[3]      6 3.6ms
+                     $techmap39428$abc$31922$auto$blifparse.cc:535:parse_blif$35335.A[0]     12 3.6ms
+                                 $abc$31922$auto$opt_dff.cc:219:make_patterns_logic$9767      5 3.6ms
+                                                             aes_core.ks_inst.state[151]      9 3.6ms
+                     $techmap39127$abc$31922$auto$blifparse.cc:535:parse_blif$32101.A[0]      6 3.5ms
+                     $techmap38208$abc$31922$auto$blifparse.cc:535:parse_blif$34168.A[2]      4 3.5ms
+                     $techmap38258$abc$31922$auto$blifparse.cc:535:parse_blif$34250.A[3]      6 3.5ms
+                                                                      aes_core.sbb_i[40]     10 3.5ms
+                                                                 U_reg_aes.buildtime[22]      1 3.5ms
+                     $techmap37580$abc$31922$auto$blifparse.cc:535:parse_blif$33359.A[0]      8 3.5ms
+                                                                              aes_pt[40]      1 3.5ms
+                                                          U_reg_aes.reg_crypt_textin[27]      3 3.5ms
+                     $techmap37437$abc$31922$auto$blifparse.cc:535:parse_blif$33243.A[3]      6 3.5ms
+                     $techmap39254$abc$31922$auto$blifparse.cc:535:parse_blif$32567.A[1]      5 3.5ms
+                     $techmap39760$abc$31922$auto$blifparse.cc:535:parse_blif$32531.A[1]      6 3.5ms
+                                                                      aes_core.sbb_i[47]     15 3.5ms
+                     $techmap37615$abc$31922$auto$blifparse.cc:535:parse_blif$33457.A[0]      9 3.5ms
+                     $techmap38301$abc$31922$auto$blifparse.cc:535:parse_blif$34261.A[3]      6 3.5ms
+                     $techmap39330$abc$31922$auto$blifparse.cc:535:parse_blif$35108.A[1]     12 3.5ms
+                     $techmap38255$abc$31922$auto$blifparse.cc:535:parse_blif$34255.A[2]      2 3.5ms
+                                                                       aes_core.sbb_i[8]     11 3.5ms
+                                                           U_reg_aes.reg_crypt_textin[9]      3 3.5ms
+                     $techmap39324$abc$31922$auto$blifparse.cc:535:parse_blif$32385.A[1]      5 3.5ms
+                                                             U_reg_aes.reg_crypt_key[42]      3 3.5ms
+                                                             aes_core.ks_inst.w3_new[19]      5 3.5ms
+                                                             U_reg_aes.reg_crypt_key[97]      3 3.5ms
+                     $techmap39269$abc$31922$auto$blifparse.cc:535:parse_blif$32593.A[1]      5 3.4ms
+                                              $auto$alumacc.cc:495:replace_alu$9808.Y[8]      5 3.4ms
+                     $techmap38678$abc$31922$auto$blifparse.cc:535:parse_blif$34894.A[0]      4 3.4ms
+                     $techmap38182$abc$31922$auto$blifparse.cc:535:parse_blif$34125.A[0]      9 3.4ms
+                     $techmap39385$abc$31922$auto$blifparse.cc:535:parse_blif$35215.A[1]     12 3.4ms
+                                                        U_reg_aes.reg_crypt_cipherin[57]      2 3.4ms
+                     $techmap38261$abc$31922$auto$blifparse.cc:535:parse_blif$34259.A[2]      6 3.4ms
+                     $techmap37935$abc$31922$auto$blifparse.cc:535:parse_blif$33817.A[3]     19 3.4ms
+                                                         U_reg_aes.reg_crypt_textin[115]      3 3.4ms
+                     $techmap39076$abc$31922$auto$blifparse.cc:535:parse_blif$31993.A[1]      5 3.4ms
+                     $techmap39234$abc$31922$auto$blifparse.cc:535:parse_blif$32288.A[1]     10 3.4ms
+                     $techmap38247$abc$31922$auto$blifparse.cc:535:parse_blif$34203.A[2]      9 3.4ms
+                     $techmap37225$abc$31922$auto$blifparse.cc:535:parse_blif$33129.A[4]      3 3.4ms
+                     $techmap37227$abc$31922$auto$blifparse.cc:535:parse_blif$33136.A[1]      5 3.4ms
+                                                             U_reg_aes.reg_crypt_key[65]      3 3.4ms
+                     $techmap39963$abc$31922$auto$blifparse.cc:535:parse_blif$32473.A[0]      6 3.4ms
+                     $techmap38595$abc$31922$auto$blifparse.cc:535:parse_blif$32327.A[4]      5 3.4ms
+                     $techmap38335$abc$31922$auto$blifparse.cc:535:parse_blif$34278.A[1]      5 3.4ms
+                     $techmap39342$abc$31922$auto$blifparse.cc:535:parse_blif$32689.A[3]      4 3.4ms
+                                                                      aes_core.sbb_i[85]      8 3.4ms
+                                                      U_reg_aes.reg_crypt_cipherout[123]      1 3.3ms
+                                                          U_reg_aes.reg_crypt_textin[90]      3 3.3ms
+                     $techmap38745$abc$31922$auto$blifparse.cc:535:parse_blif$35362.A[1]     11 3.3ms
+                                                             U_reg_aes.reg_crypt_key[67]      3 3.3ms
+                     $techmap37187$abc$31922$auto$blifparse.cc:535:parse_blif$32230.A[0]      8 3.3ms
+                     $techmap37915$abc$31922$auto$blifparse.cc:535:parse_blif$33781.A[1]      9 3.3ms
+                     $techmap38647$abc$31922$auto$blifparse.cc:535:parse_blif$34888.A[1]      4 3.3ms
+                     $techmap37328$abc$31922$auto$blifparse.cc:535:parse_blif$33163.A[3]      6 3.3ms
+                                                             U_reg_aes.reg_crypt_key[62]      3 3.3ms
+                                                                      aes_core.sbb_i[76]     12 3.3ms
+                     $techmap37781$abc$31922$auto$blifparse.cc:535:parse_blif$33613.A[1]      5 3.3ms
+                                                             aes_core.ks_inst.state[174]      4 3.3ms
+                                                             U_reg_aes.reg_crypt_key[44]      3 3.3ms
+                                                                      aes_core.sbb_i[68]     12 3.3ms
+                     $techmap39209$abc$31922$auto$blifparse.cc:535:parse_blif$32215.A[0]      5 3.3ms
+                     $techmap37197$abc$31922$auto$blifparse.cc:535:parse_blif$32999.A[2]      8 3.3ms
+                                                            U_reg_aes.reg_crypt_key[103]      3 3.3ms
+                     $techmap38168$abc$31922$auto$blifparse.cc:535:parse_blif$34096.A[1]      8 3.3ms
+                     $techmap38662$abc$31922$auto$blifparse.cc:535:parse_blif$35002.A[0]      7 3.3ms
+                                                       U_reg_aes.reg_crypt_cipherout[19]      1 3.3ms
+                                                                      aes_core.sbb_i[14]      9 3.3ms
+                     $techmap38408$abc$31922$auto$blifparse.cc:535:parse_blif$34362.A[3]     10 3.3ms
+                     $techmap39072$abc$31922$auto$blifparse.cc:535:parse_blif$31994.A[2]      8 3.3ms
+                     $techmap38262$abc$31922$auto$blifparse.cc:535:parse_blif$34249.A[5]      4 3.2ms
+                                                                          reg_address[1]     12 3.2ms
+                     $techmap39711$abc$31922$auto$blifparse.cc:535:parse_blif$32195.A[2]      4 3.2ms
+                     $techmap37915$abc$31922$auto$blifparse.cc:535:parse_blif$33781.A[4]      9 3.2ms
+                     $techmap38627$abc$31922$auto$blifparse.cc:535:parse_blif$32380.A[4]      4 3.2ms
+                                                                 U_reg_aes.buildtime[28]      1 3.2ms
+                     $techmap37187$abc$31922$auto$blifparse.cc:535:parse_blif$32230.A[1]      8 3.2ms
+                     $techmap37695$abc$31922$auto$blifparse.cc:535:parse_blif$33535.A[5]      2 3.2ms
+                                                             U_reg_aes.reg_crypt_key[15]      3 3.2ms
+                                                             aes_core.ks_inst.w3_new[18]      5 3.2ms
+                     $techmap37284$abc$31922$auto$blifparse.cc:535:parse_blif$33091.A[2]      9 3.2ms
+                     $techmap38758$abc$31922$auto$blifparse.cc:535:parse_blif$35387.A[4]     10 3.2ms
+                     $techmap37877$abc$31922$auto$blifparse.cc:535:parse_blif$33732.A[1]      8 3.2ms
+                     $techmap37384$abc$31922$auto$blifparse.cc:535:parse_blif$33171.A[3]      7 3.2ms
+                                                              aes_core.ks_inst.w3_new[5]      5 3.2ms
+                                                            U_reg_aes.U_go_pulse.src_req      3 3.2ms
+                     $techmap37225$abc$31922$auto$blifparse.cc:535:parse_blif$33129.A[3]      5 3.2ms
+                                                             aes_core.ks_inst.state[135]      9 3.2ms
+                                                            U_reg_aes.reg_crypt_key[119]      3 3.2ms
+                     $techmap39489$abc$31922$auto$blifparse.cc:535:parse_blif$32578.A[1]      4 3.2ms
+                                                          U_reg_aes.reg_crypt_textin[74]      3 3.2ms
+                                                                      aes_core.sbb_i[86]      9 3.2ms
+                                                                      aes_core.sbb_i[12]     12 3.2ms
+                                                             aes_core.ks_inst.w3_new[30]      5 3.2ms
+                                                          U_reg_aes.reg_crypt_textin[19]      3 3.2ms
+                                                          U_reg_aes.reg_crypt_textin[15]      3 3.2ms
+                     $techmap38204$abc$31922$auto$blifparse.cc:535:parse_blif$34150.A[3]      9 3.2ms
+                     $techmap39124$abc$31922$auto$blifparse.cc:535:parse_blif$32100.A[0]      8 3.2ms
+                     $techmap37955$abc$31922$auto$blifparse.cc:535:parse_blif$33844.A[2]      8 3.2ms
+                                                             aes_core.ks_inst.state[155]      6 3.2ms
+                     $techmap38401$abc$31922$auto$blifparse.cc:535:parse_blif$34163.A[3]      4 3.2ms
+                                                          U_reg_aes.reg_crypt_textin[69]      4 3.2ms
+                     $techmap39282$abc$31922$auto$blifparse.cc:535:parse_blif$32517.A[1]      5 3.1ms
+                                                             U_reg_aes.reg_crypt_key[93]      3 3.1ms
+                     $techmap38625$abc$31922$auto$blifparse.cc:535:parse_blif$32340.A[0]      5 3.1ms
+                                                             U_reg_aes.reg_crypt_key[52]      3 3.1ms
+                     $techmap39280$abc$31922$auto$blifparse.cc:535:parse_blif$32273.A[1]      5 3.1ms
+                     $techmap38647$abc$31922$auto$blifparse.cc:535:parse_blif$34888.A[0]      4 3.1ms
+                     $techmap38705$abc$31922$auto$blifparse.cc:535:parse_blif$34874.A[0]      3 3.1ms
+                                                                      aes_core.sbb_i[19]      9 3.1ms
+                     $techmap38282$abc$31922$auto$blifparse.cc:535:parse_blif$34267.A[3]      6 3.1ms
+                                                             aes_core.ks_inst.state[145]      9 3.1ms
+                     $techmap37592$abc$31922$auto$blifparse.cc:535:parse_blif$33358.A[2]      6 3.1ms
+                                                             aes_core.ks_inst.state[152]      6 3.1ms
+                     $techmap38337$abc$31922$auto$blifparse.cc:535:parse_blif$34277.A[5]      2 3.1ms
+                     $techmap37405$abc$31922$auto$blifparse.cc:535:parse_blif$33217.A[2]      5 3.1ms
+                     $techmap39072$abc$31922$auto$blifparse.cc:535:parse_blif$31994.A[1]     11 3.1ms
+                     $techmap37253$abc$31922$auto$blifparse.cc:535:parse_blif$33094.A[0]      4 3.1ms
+                     $techmap38700$abc$31922$auto$blifparse.cc:535:parse_blif$35310.A[1]     12 3.1ms
+                     $techmap37580$abc$31922$auto$blifparse.cc:535:parse_blif$33359.A[2]      9 3.1ms
+                     $techmap37382$abc$31922$auto$blifparse.cc:535:parse_blif$33190.A[3]      4 3.1ms
+                                                                      aes_core.sbb_i[64]     10 3.1ms
+                                                                      aes_core.sbb_i[45]      8 3.1ms
+                                                                      aes_core.sbb_i[10]     13 3.1ms
+                     $techmap39289$abc$31922$auto$blifparse.cc:535:parse_blif$35028.A[1]     12 3.1ms
+                     $techmap37560$abc$31922$auto$blifparse.cc:535:parse_blif$33505.A[1]      6 3.1ms
+                     $techmap39201$abc$31922$auto$blifparse.cc:535:parse_blif$32213.A[1]      5 3.1ms
+                     $techmap37304$abc$31922$auto$blifparse.cc:535:parse_blif$33150.A[2]      3 3.1ms
+                     $techmap37328$abc$31922$auto$blifparse.cc:535:parse_blif$33163.A[0]      5 3.1ms
+                                                          U_reg_aes.reg_crypt_textin[39]      3 3.1ms
+                                                          U_reg_aes.reg_crypt_textin[38]      3 3.1ms
+                                                        U_reg_aes.reg_crypt_cipherin[14]      2 3.1ms
+                     $techmap37728$abc$31922$auto$blifparse.cc:535:parse_blif$33541.A[3]      6 3.1ms
+                                                             aes_core.ks_inst.w3_new[16]      5 3.1ms
+                                                             U_reg_aes.reg_crypt_key[51]      3 3.1ms
+                                                                      aes_core.sbb_i[65]     13 3.1ms
+                                                                              aes_ct[28]      2 3.1ms
+                     $techmap37992$abc$31922$auto$blifparse.cc:535:parse_blif$33895.A[3]      5 3.1ms
+                     $techmap38050$abc$31922$auto$blifparse.cc:535:parse_blif$33952.A[2]      7 3.1ms
+                     $techmap37786$abc$31922$auto$blifparse.cc:535:parse_blif$33612.A[2]      5 3.1ms
+                                                             aes_core.ks_inst.state[219]      3 3.1ms
+                     $techmap37580$abc$31922$auto$blifparse.cc:535:parse_blif$33359.A[3]      9 3.1ms
+                     $techmap38066$abc$31922$auto$blifparse.cc:535:parse_blif$33984.A[1]      3 3.1ms
+                                                          U_reg_aes.reg_crypt_textin[48]      3 3.1ms
+                                                      U_reg_aes.reg_crypt_cipherout[112]      1 3.0ms
+                     $techmap38666$abc$31922$auto$blifparse.cc:535:parse_blif$35278.A[0]      7 3.0ms
+                                                         U_reg_aes.reg_crypt_textin[118]      3 3.0ms
+                                                                      aes_core.sbb_i[38]      9 3.0ms
+                     $techmap38724$abc$31922$auto$blifparse.cc:535:parse_blif$34937.A[1]      6 3.0ms
+                     $techmap38043$abc$31922$auto$blifparse.cc:535:parse_blif$33959.A[1]      5 3.0ms
+                                                                      aes_core.sbb_i[92]     12 3.0ms
+                     $techmap39703$abc$31922$auto$blifparse.cc:535:parse_blif$32446.A[0]      9 3.0ms
+                                                                              aes_ct[33]      2 3.0ms
+                     $techmap37546$abc$31922$auto$blifparse.cc:535:parse_blif$33415.A[5]      9 3.0ms
+                                                       U_reg_aes.reg_crypt_cipherout[35]      1 3.0ms
+                                                                      aes_core.sbb_i[95]     15 3.0ms
+                                                                     aes_core.ks_val[92]      2 3.0ms
+                                                             U_reg_aes.reg_crypt_key[33]      3 3.0ms
+                     $techmap40096$abc$31922$auto$blifparse.cc:535:parse_blif$32590.A[0]      3 3.0ms
+                     $techmap37776$abc$31922$auto$blifparse.cc:535:parse_blif$33598.A[4]      6 3.0ms
+                                                             U_reg_aes.reg_crypt_key[23]      3 3.0ms
+                                                                      aes_core.sbb_i[77]      8 3.0ms
+                     $techmap37325$abc$31922$auto$blifparse.cc:535:parse_blif$33048.A[3]      9 3.0ms
+                                                            U_reg_aes.reg_crypt_key[125]      3 3.0ms
+                     $techmap38115$abc$31922$auto$blifparse.cc:535:parse_blif$34013.A[0]      7 3.0ms
+                                                                              aes_key[9]      2 3.0ms
+                     $techmap39694$abc$31922$auto$blifparse.cc:535:parse_blif$32423.A[1]      7 3.0ms
+                                                             U_reg_aes.reg_crypt_key[99]      3 3.0ms
+                                                                     aes_core.sbb_i[126]      9 3.0ms
+                     $techmap37629$abc$31922$auto$blifparse.cc:535:parse_blif$33465.A[0]      4 3.0ms
+                     $techmap37542$abc$31922$auto$blifparse.cc:535:parse_blif$33400.A[2]      8 3.0ms
+                                                                      aes_core.sbb_i[72]     11 3.0ms
+                     $techmap37669$abc$31922$auto$blifparse.cc:535:parse_blif$33387.A[3]      4 3.0ms
+                     $techmap39179$abc$31922$auto$blifparse.cc:535:parse_blif$32470.A[0]      5 3.0ms
+                     $techmap39694$abc$31922$auto$blifparse.cc:535:parse_blif$32423.A[0]      7 3.0ms
+                     $techmap38074$abc$31922$auto$blifparse.cc:535:parse_blif$33980.A[1]      4 3.0ms
+                                                          U_reg_aes.reg_crypt_textin[73]      3 3.0ms
+                                                          U_reg_aes.reg_crypt_textin[62]      3 3.0ms
+                                                          U_reg_aes.reg_crypt_textin[41]      3 3.0ms
+                                                             aes_core.ks_inst.state[134]      7 3.0ms
+                     $techmap39230$abc$31922$auto$blifparse.cc:535:parse_blif$32290.A[1]      2 3.0ms
+                     $techmap37433$abc$31922$auto$blifparse.cc:535:parse_blif$33248.A[5]      3 3.0ms
+                     $techmap40072$abc$31922$auto$blifparse.cc:535:parse_blif$32506.A[1]      3 3.0ms
+                                                                                reg_read      8 3.0ms
+                     $techmap38139$abc$31922$auto$blifparse.cc:535:parse_blif$34043.A[3]      7 3.0ms
+                     $techmap39220$abc$31922$auto$blifparse.cc:535:parse_blif$32222.A[0]      4 3.0ms
+                                                       U_reg_aes.reg_crypt_cipherout[27]      1 3.0ms
+                     $techmap38247$abc$31922$auto$blifparse.cc:535:parse_blif$34203.A[0]      9 3.0ms
+                     $techmap37615$abc$31922$auto$blifparse.cc:535:parse_blif$33457.A[1]      9 3.0ms
+                     $techmap39405$abc$31922$auto$blifparse.cc:535:parse_blif$32394.A[1]      2 3.0ms
+                                                           U_reg_aes.reg_crypt_textin[1]      3 2.9ms
+                     $techmap38011$abc$31922$auto$blifparse.cc:535:parse_blif$33936.A[0]      5 2.9ms
+                                                                     aes_core.sbb_i[118]      9 2.9ms
+                     $techmap39495$abc$31922$auto$blifparse.cc:535:parse_blif$32976.A[3]      4 2.9ms
+                     $techmap37571$abc$31922$auto$blifparse.cc:535:parse_blif$33360.A[5]      2 2.9ms
+                                                                      aes_core.sbb_i[15]     15 2.9ms
+                                                                             aes_ct[113]      2 2.9ms
+                                                             aes_core.ks_inst.state[138]      6 2.9ms
+                     $techmap38204$abc$31922$auto$blifparse.cc:535:parse_blif$34150.A[2]      9 2.9ms
+                                                                     aes_core.ks_val[20]      2 2.9ms
+                     $techmap37213$abc$31922$auto$blifparse.cc:535:parse_blif$33013.A[0]      8 2.9ms
+                                                            U_reg_aes.reg_crypt_key[124]      3 2.9ms
+                                                             U_reg_aes.reg_crypt_key[49]      3 2.9ms
+                     $techmap37753$abc$31922$auto$blifparse.cc:535:parse_blif$33565.A[2]      3 2.9ms
+                                                            U_reg_aes.reg_crypt_key[104]      3 2.9ms
+                     $techmap37223$abc$31922$auto$blifparse.cc:535:parse_blif$32992.A[5]      4 2.9ms
+                     $techmap37706$abc$31922$auto$blifparse.cc:535:parse_blif$33520.A[5]      4 2.9ms
+                                                                     aes_core.sbb_i[115]      9 2.9ms
+                     $techmap37752$abc$31922$auto$blifparse.cc:535:parse_blif$33566.A[1]      5 2.9ms
+                     $techmap37444$abc$31922$auto$blifparse.cc:535:parse_blif$33255.A[2]     11 2.9ms
+                     $techmap37325$abc$31922$auto$blifparse.cc:535:parse_blif$33048.A[0]      9 2.9ms
+                     $techmap39164$abc$31922$auto$blifparse.cc:535:parse_blif$34815.A[3]      5 2.9ms
+                                                             aes_core.ks_inst.state[103]      5 2.9ms
+                                                                     aes_core.ks_val[12]      2 2.9ms
+                                                             aes_core.ks_inst.state[158]      8 2.9ms
+                                                                              aes_ct[32]      2 2.9ms
+                     $techmap39235$abc$31922$auto$blifparse.cc:535:parse_blif$32520.A[0]      9 2.9ms
+                     $techmap38279$abc$31922$auto$blifparse.cc:535:parse_blif$34227.A[5]      9 2.9ms
+                     $techmap38308$abc$31922$auto$blifparse.cc:535:parse_blif$34158.A[3]      4 2.9ms
+                     $techmap37245$abc$31922$auto$blifparse.cc:535:parse_blif$33116.A[4]      9 2.9ms
+                     $techmap37631$abc$31922$auto$blifparse.cc:535:parse_blif$33434.A[2]      5 2.9ms
+                     $techmap39806$abc$31922$auto$blifparse.cc:535:parse_blif$32622.A[2]      3 2.9ms
+                                                          U_reg_aes.reg_crypt_textin[68]      3 2.9ms
+                     $techmap37592$abc$31922$auto$blifparse.cc:535:parse_blif$33358.A[3]      6 2.9ms
+                     $techmap37672$abc$31922$auto$blifparse.cc:535:parse_blif$33384.A[2]      2 2.9ms
+                                                          U_reg_aes.reg_crypt_textin[64]      3 2.8ms
+                                                          U_reg_aes.reg_crypt_textin[29]      3 2.8ms
+                                                                             aes_ct[121]      2 2.8ms
+                                                          U_reg_aes.reg_crypt_textin[77]      3 2.8ms
+                                                          U_reg_aes.reg_crypt_textin[26]      3 2.8ms
+                     $techmap38326$abc$31922$auto$blifparse.cc:535:parse_blif$34292.A[1]      5 2.8ms
+                     $techmap39077$abc$31922$auto$blifparse.cc:535:parse_blif$31991.A[1]      4 2.8ms
+                                                          U_reg_aes.reg_crypt_textin[66]      4 2.8ms
+                     $techmap37255$abc$31922$auto$blifparse.cc:535:parse_blif$33134.A[1]      6 2.8ms
+                                                             U_reg_aes.reg_crypt_key[18]      3 2.8ms
+                     $techmap37766$abc$31922$auto$blifparse.cc:535:parse_blif$33599.A[1]      2 2.8ms
+                     $techmap39231$abc$31922$auto$blifparse.cc:535:parse_blif$32257.A[0]      7 2.8ms
+                                                          U_reg_aes.reg_crypt_textin[42]      3 2.8ms
+                     $techmap39121$abc$31922$auto$blifparse.cc:535:parse_blif$32091.A[2]      6 2.8ms
+                     $techmap38627$abc$31922$auto$blifparse.cc:535:parse_blif$32380.A[0]      6 2.8ms
+                                                        U_reg_aes.reg_crypt_cipherin[51]      2 2.8ms
+                                                          U_reg_aes.reg_crypt_textin[35]      3 2.8ms
+                     $techmap38255$abc$31922$auto$blifparse.cc:535:parse_blif$34255.A[4]      6 2.8ms
+                     $techmap37894$abc$31922$auto$blifparse.cc:535:parse_blif$33718.A[5]      4 2.8ms
+                     $techmap37595$abc$31922$auto$blifparse.cc:535:parse_blif$33428.A[5]      3 2.8ms
+                     $techmap38683$abc$31922$auto$blifparse.cc:535:parse_blif$35290.A[1]     12 2.8ms
+                                                         U_reg_aes.reg_crypt_textin[102]      3 2.8ms
+                     $techmap37303$abc$31922$auto$blifparse.cc:535:parse_blif$33158.A[4]      6 2.8ms
+                     $techmap37292$abc$31922$auto$blifparse.cc:535:parse_blif$33151.A[2]      5 2.8ms
+                                                             U_reg_aes.reg_crypt_key[17]      3 2.8ms
+                                                         U_reg_aes.reg_crypt_textin[123]      3 2.8ms
+                                                              aes_core.ks_inst.state[87]      4 2.8ms
+                                                       U_reg_aes.reg_crypt_cipherout[12]      1 2.8ms
+                     $techmap39481$abc$31922$auto$blifparse.cc:535:parse_blif$32504.A[0]      6 2.8ms
+                     $techmap37889$abc$31922$auto$blifparse.cc:535:parse_blif$33739.A[4]      9 2.8ms
+                     $techmap37536$abc$31922$auto$blifparse.cc:535:parse_blif$33407.A[0]      3 2.8ms
+                     $techmap37651$abc$31922$auto$blifparse.cc:535:parse_blif$33493.A[4]      9 2.8ms
+                     $techmap38727$abc$31922$auto$blifparse.cc:535:parse_blif$35327.A[0]     12 2.8ms
+                     $techmap38251$abc$31922$auto$blifparse.cc:535:parse_blif$34257.A[1]      5 2.8ms
+                                                        U_reg_aes.reg_crypt_cipherin[41]      2 2.8ms
+                                                             aes_core.ks_inst.state[127]      5 2.8ms
+                                                            U_reg_aes.reg_crypt_key[120]      3 2.8ms
+                                                              aes_core.ks_inst.w3_new[9]      5 2.8ms
+                                                              U_reg_aes.reg_crypt_key[7]      3 2.8ms
+                     $techmap39077$abc$31922$auto$blifparse.cc:535:parse_blif$31991.A[0]      7 2.8ms
+                     $techmap37925$abc$31922$auto$blifparse.cc:535:parse_blif$33807.A[0]      3 2.8ms
+                     $techmap39721$abc$31922$auto$blifparse.cc:535:parse_blif$32458.A[1]      5 2.7ms
+                     $techmap39806$abc$31922$auto$blifparse.cc:535:parse_blif$32622.A[0]      9 2.7ms
+                     $techmap38755$abc$31922$auto$blifparse.cc:535:parse_blif$35063.A[0]      7 2.7ms
+                     $techmap38157$abc$31922$auto$blifparse.cc:535:parse_blif$34069.A[1]      2 2.7ms
+                     $techmap40611$abc$31922$auto$blifparse.cc:535:parse_blif$32498.A[1]      3 2.7ms
+                     $techmap38769$abc$31922$auto$blifparse.cc:535:parse_blif$35424.A[0]      8 2.7ms
+                     $techmap38208$abc$31922$auto$blifparse.cc:535:parse_blif$34168.A[3]      4 2.7ms
+                                                             U_reg_aes.reg_crypt_key[64]      3 2.7ms
+                                                          U_reg_aes.reg_crypt_textin[33]      3 2.7ms
+                     $techmap39559$abc$31922$auto$blifparse.cc:535:parse_blif$35087.A[1]      6 2.7ms
+                     $techmap38202$abc$31922$auto$blifparse.cc:535:parse_blif$34148.A[3]      4 2.7ms
+                     $techmap38337$abc$31922$auto$blifparse.cc:535:parse_blif$34277.A[2]      4 2.7ms
+                                                                      aes_core.sbb_i[90]     13 2.7ms
+                     $techmap38621$abc$31922$auto$blifparse.cc:535:parse_blif$32345.A[0]      5 2.7ms
+                     $techmap39173$abc$31922$auto$blifparse.cc:535:parse_blif$32305.A[2]      3 2.7ms
+                     $techmap39072$abc$31922$auto$blifparse.cc:535:parse_blif$31994.A[0]     11 2.7ms
+                                                             U_reg_aes.reg_crypt_key[70]      4 2.7ms
+                                                            U_reg_aes.U_go_pulse.dst_req      3 2.7ms
+                                                                     aes_core.ks_val[57]      2 2.7ms
+                                                                     aes_core.sbb_i[125]      8 2.7ms
+                                                            U_reg_aes.reg_crypt_key[105]      3 2.7ms
+                     $techmap38035$abc$31922$auto$blifparse.cc:535:parse_blif$33954.A[1]      4 2.7ms
+                     $techmap37328$abc$31922$auto$blifparse.cc:535:parse_blif$33163.A[2]      5 2.7ms
+                                                             aes_core.ks_inst.state[133]      7 2.7ms
+                     $techmap37996$abc$31922$auto$blifparse.cc:535:parse_blif$33889.A[0]      3 2.7ms
+                     $techmap38697$abc$31922$auto$blifparse.cc:535:parse_blif$34901.A[1]      4 2.7ms
+                                                                           write_data[4]      3 2.7ms
+                     $techmap38598$abc$31922$auto$blifparse.cc:535:parse_blif$32326.A[1]      6 2.7ms
+                                                             U_reg_aes.reg_crypt_key[27]      3 2.7ms
+                     $techmap39206$abc$31922$auto$blifparse.cc:535:parse_blif$32211.A[2]      8 2.7ms
+                     $techmap39128$abc$31922$auto$blifparse.cc:535:parse_blif$32099.A[1]     10 2.7ms
+                     $techmap38011$abc$31922$auto$blifparse.cc:535:parse_blif$33936.A[2]      6 2.7ms
+                     $techmap37410$abc$31922$auto$blifparse.cc:535:parse_blif$33219.A[5]      4 2.7ms
+                                                                      aes_core.sbb_i[67]      9 2.7ms
+                                                             aes_core.ks_inst.w3_new[15]      5 2.7ms
+                                                                              aes_ct[52]      2 2.7ms
+                     $techmap37223$abc$31922$auto$blifparse.cc:535:parse_blif$32992.A[3]      4 2.7ms
+                                                             aes_core.ks_inst.state[122]      5 2.7ms
+                                                          U_reg_aes.reg_crypt_textin[88]      3 2.7ms
+                     $techmap39213$abc$31922$auto$blifparse.cc:535:parse_blif$32210.A[1]      4 2.7ms
+                     $techmap37955$abc$31922$auto$blifparse.cc:535:parse_blif$33844.A[4]      9 2.7ms
+                                                              aes_core.ks_inst.state[88]      4 2.7ms
+                     $techmap38776$abc$31922$auto$blifparse.cc:535:parse_blif$35449.A[0]      3 2.7ms
+                                                             U_reg_aes.reg_crypt_key[59]      3 2.7ms
+                     $techmap38282$abc$31922$auto$blifparse.cc:535:parse_blif$34267.A[2]      5 2.7ms
+                     $techmap37601$abc$31922$auto$blifparse.cc:535:parse_blif$33437.A[1]      8 2.7ms
+                                                         U_reg_aes.reg_crypt_textin[107]      3 2.7ms
+                                                             U_reg_aes.reg_crypt_key[56]      3 2.6ms
+                                                                 U_usb_reg_fe.usb_din[7]      1 2.6ms
+                     $techmap37667$abc$31922$auto$blifparse.cc:535:parse_blif$33427.A[0]      4 2.6ms
+                                                              U_reg_aes.reg_crypt_key[9]      3 2.6ms
+                                                        U_reg_aes.reg_crypt_cipherin[72]      2 2.6ms
+                                                             U_reg_aes.reg_crypt_key[95]      3 2.6ms
+                                                          U_reg_aes.reg_crypt_textin[71]      4 2.6ms
+                     $techmap37213$abc$31922$auto$blifparse.cc:535:parse_blif$33013.A[2]      9 2.6ms
+                     $techmap38236$abc$31922$auto$blifparse.cc:535:parse_blif$34173.A[1]      8 2.6ms
+                     $techmap39158$abc$31922$auto$blifparse.cc:535:parse_blif$32171.A[2]      3 2.6ms
+                     $techmap37621$abc$31922$auto$blifparse.cc:535:parse_blif$33435.A[0]      4 2.6ms
+                     $techmap38595$abc$31922$auto$blifparse.cc:535:parse_blif$32327.A[3]     13 2.6ms
+                                                            U_reg_aes.reg_crypt_key[115]      3 2.6ms
+                     $techmap37546$abc$31922$auto$blifparse.cc:535:parse_blif$33415.A[4]      9 2.6ms
+                                                                     aes_core.sbb_i[109]      8 2.6ms
+                                                                 U_usb_reg_fe.usb_din[0]      1 2.6ms
+                                                                U_usb_reg_fe.usb_addr[6]      1 2.6ms
+                     $techmap37678$abc$31922$auto$blifparse.cc:535:parse_blif$33422.A[3]      4 2.6ms
+                     $techmap38227$abc$31922$auto$blifparse.cc:535:parse_blif$34252.A[4]      6 2.6ms
+                     $techmap38014$abc$31922$auto$blifparse.cc:535:parse_blif$33935.A[5]      6 2.6ms
+                     $techmap38066$abc$31922$auto$blifparse.cc:535:parse_blif$33984.A[0]      3 2.6ms
+                     $techmap37338$abc$31922$auto$blifparse.cc:535:parse_blif$33165.A[2]      4 2.6ms
+                                                             aes_core.ks_inst.state[143]      6 2.6ms
+                     $techmap37287$abc$31922$auto$blifparse.cc:535:parse_blif$33157.A[0]      4 2.6ms
+                     $techmap39210$abc$31922$auto$blifparse.cc:535:parse_blif$32214.A[1]      4 2.6ms
+                     $techmap39793$abc$31922$auto$blifparse.cc:535:parse_blif$32603.A[0]      9 2.6ms
+                     $techmap37304$abc$31922$auto$blifparse.cc:535:parse_blif$33150.A[3]      4 2.6ms
+                     $techmap40014$abc$31922$auto$blifparse.cc:535:parse_blif$33666.A[1]      2 2.6ms
+                     $techmap38387$abc$31922$auto$blifparse.cc:535:parse_blif$34354.A[1]      6 2.6ms
+                     $techmap37324$abc$31922$auto$blifparse.cc:535:parse_blif$33040.A[0]      3 2.6ms
+                                                                 U_usb_reg_fe.usb_din[6]      1 2.6ms
+                                                             aes_core.ks_inst.state[115]      5 2.6ms
+                                                          U_reg_aes.reg_crypt_textin[37]      3 2.6ms
+                     $techmap38088$abc$31922$auto$blifparse.cc:535:parse_blif$33786.A[1]      2 2.6ms
+                                                          U_reg_aes.reg_crypt_textin[86]      3 2.6ms
+                                                                              aes_ct[11]      2 2.6ms
+                                                       U_reg_aes.reg_crypt_cipherin[100]      2 2.6ms
+                     $techmap37976$abc$31922$auto$blifparse.cc:535:parse_blif$33897.A[2]      5 2.6ms
+                     $techmap37889$abc$31922$auto$blifparse.cc:535:parse_blif$33739.A[0]      8 2.6ms
+                                                                      aes_core.sbb_i[43]      9 2.6ms
+                     $techmap37425$abc$31922$auto$blifparse.cc:535:parse_blif$33228.A[3]      4 2.6ms
+                     $techmap37292$abc$31922$auto$blifparse.cc:535:parse_blif$33151.A[0]      5 2.6ms
+                                                          U_reg_aes.reg_crypt_textin[32]      3 2.6ms
+                                                             aes_core.ks_inst.state[106]      5 2.6ms
+                     $techmap38904$abc$31922$auto$blifparse.cc:535:parse_blif$34551.A[2]      1 2.6ms
+                     $techmap38295$abc$31922$auto$blifparse.cc:535:parse_blif$34157.A[1]      6 2.6ms
+                     $techmap37354$abc$31922$auto$blifparse.cc:535:parse_blif$33141.A[3]      4 2.6ms
+                     $techmap39232$abc$31922$auto$blifparse.cc:535:parse_blif$32289.A[4]      2 2.6ms
+                     $techmap37738$abc$31922$auto$blifparse.cc:535:parse_blif$33567.A[5]      2 2.6ms
+                     $techmap38316$abc$31922$auto$blifparse.cc:535:parse_blif$34206.A[0]      4 2.6ms
+                                                       U_reg_aes.reg_crypt_cipherout[15]      1 2.6ms
+                     $techmap39237$abc$31922$auto$blifparse.cc:535:parse_blif$34883.A[3]      3 2.5ms
+                     $techmap39104$abc$31922$auto$blifparse.cc:535:parse_blif$32037.A[0]      2 2.5ms
+                     $techmap37542$abc$31922$auto$blifparse.cc:535:parse_blif$33400.A[1]      4 2.5ms
+                                                             aes_core.ks_inst.w2_new[31]      3 2.5ms
+                     $techmap38358$abc$31922$auto$blifparse.cc:535:parse_blif$34302.A[3]      4 2.5ms
+                     $techmap37706$abc$31922$auto$blifparse.cc:535:parse_blif$33520.A[1]      5 2.5ms
+                     $techmap38184$abc$31922$auto$blifparse.cc:535:parse_blif$34123.A[0]      4 2.5ms
+                                 $abc$31922$auto$opt_dff.cc:219:make_patterns_logic$9763      1 2.5ms
+                                                             aes_core.ks_inst.state[249]      3 2.5ms
+                                                             U_reg_aes.reg_crypt_key[28]      3 2.5ms
+                                                          U_reg_aes.reg_crypt_textin[36]      3 2.5ms
+                     $techmap38219$abc$31922$auto$blifparse.cc:535:parse_blif$34240.A[2]      5 2.5ms
+                     $techmap38603$abc$31922$auto$blifparse.cc:535:parse_blif$32331.A[3]      8 2.5ms
+                                                             aes_core.ks_inst.state[180]      4 2.5ms
+                     $techmap37546$abc$31922$auto$blifparse.cc:535:parse_blif$33415.A[3]      9 2.5ms
+                     $techmap38324$abc$31922$auto$blifparse.cc:535:parse_blif$34293.A[0]      2 2.5ms
+                     $techmap38312$abc$31922$auto$blifparse.cc:535:parse_blif$34287.A[3]      4 2.5ms
+                                                                      aes_core.sbb_i[66]     13 2.5ms
+                                                             U_reg_aes.reg_crypt_key[45]      3 2.5ms
+                                                          U_reg_aes.reg_crypt_textin[21]      3 2.5ms
+                     $techmap38262$abc$31922$auto$blifparse.cc:535:parse_blif$34249.A[1]      4 2.5ms
+                     $techmap37253$abc$31922$auto$blifparse.cc:535:parse_blif$33094.A[3]      6 2.5ms
+                                                                      aes_core.sbb_i[91]      9 2.5ms
+                                                             aes_core.ks_inst.state[252]      3 2.5ms
+                     $techmap37915$abc$31922$auto$blifparse.cc:535:parse_blif$33781.A[0]      9 2.5ms
+                                                             aes_core.ks_inst.w3_new[25]      5 2.5ms
+                                                          U_reg_aes.reg_crypt_textin[49]      3 2.5ms
+                                                                             aes_ct[108]      2 2.5ms
+                     $techmap38887$abc$31922$auto$blifparse.cc:535:parse_blif$34525.A[1]      1 2.5ms
+                     $techmap38227$abc$31922$auto$blifparse.cc:535:parse_blif$34252.A[0]      4 2.5ms
+                                                                    U_usb_reg_fe.usb_rdn      3 2.5ms
+                     $techmap38974$abc$31922$auto$blifparse.cc:535:parse_blif$34695.A[0]      1 2.5ms
+                     $techmap37601$abc$31922$auto$blifparse.cc:535:parse_blif$33437.A[0]      3 2.5ms
+                                                             U_reg_aes.reg_crypt_key[32]      3 2.5ms
+                                                             U_reg_aes.reg_crypt_key[21]      3 2.5ms
+                     $techmap38123$abc$31922$auto$blifparse.cc:535:parse_blif$34023.A[1]      5 2.5ms
+                                             $abc$31922$auto$rtlil.cc:2976:NotGate$31913      1 2.5ms
+                     $techmap37279$abc$31922$auto$blifparse.cc:535:parse_blif$33062.A[0]      3 2.5ms
+                     $techmap39203$abc$31922$auto$blifparse.cc:535:parse_blif$32205.A[0]      4 2.5ms
+                     $techmap37464$abc$31922$auto$blifparse.cc:535:parse_blif$33272.A[2]      3 2.5ms
+                                                              U_reg_aes.reg_crypt_key[3]      3 2.5ms
+                     $techmap37566$abc$31922$auto$blifparse.cc:535:parse_blif$33377.A[1]      8 2.5ms
+                     $techmap37776$abc$31922$auto$blifparse.cc:535:parse_blif$33598.A[3]      6 2.5ms
+                                                                          reg_address[3]     10 2.5ms
+                                                            U_reg_aes.reg_crypt_key[114]      3 2.5ms
+                     $techmap38204$abc$31922$auto$blifparse.cc:535:parse_blif$34150.A[1]      9 2.5ms
+                     $techmap39927$abc$31922$auto$blifparse.cc:535:parse_blif$32802.A[3]      4 2.5ms
+                                                         U_reg_aes.reg_crypt_cipherin[7]      2 2.5ms
+                     $techmap38182$abc$31922$auto$blifparse.cc:535:parse_blif$34125.A[4]      8 2.5ms
+                     $techmap37901$abc$31922$auto$blifparse.cc:535:parse_blif$33754.A[0]      3 2.5ms
+                                                          U_reg_aes.reg_crypt_textin[51]      3 2.5ms
+                                                                             aes_key[20]      2 2.5ms
+                                                             aes_core.ks_inst.w2_new[27]      5 2.5ms
+                                                                              aes_ct[55]      1 2.5ms
+                     $techmap37587$abc$31922$auto$blifparse.cc:535:parse_blif$33432.A[2]      3 2.5ms
+                     $techmap39835$abc$31922$auto$blifparse.cc:535:parse_blif$32361.A[3]      2 2.5ms
+                                                             U_reg_aes.reg_crypt_key[69]      4 2.4ms
+                                                                     aes_core.ks_val[86]      2 2.4ms
+                     $techmap37592$abc$31922$auto$blifparse.cc:535:parse_blif$33358.A[1]      5 2.4ms
+                                                                              aes_ct[25]      2 2.4ms
+                     $techmap37621$abc$31922$auto$blifparse.cc:535:parse_blif$33435.A[1]      4 2.4ms
+                     $techmap38030$abc$31922$auto$blifparse.cc:535:parse_blif$33856.A[1]      6 2.4ms
+                                                                     aes_core.sbb_i[110]      9 2.4ms
+                     $techmap38338$abc$31922$auto$blifparse.cc:535:parse_blif$34276.A[2]      7 2.4ms
+                     $techmap40492$abc$31922$auto$blifparse.cc:535:parse_blif$34451.A[1]      2 2.4ms
+                     $techmap37901$abc$31922$auto$blifparse.cc:535:parse_blif$33754.A[1]      8 2.4ms
+                                                                aes_core.ks_inst.Rcon[2]      2 2.4ms
+                                                          U_reg_aes.reg_crypt_textin[44]      3 2.4ms
+                     $techmap39742$abc$31922$auto$blifparse.cc:535:parse_blif$32502.A[1]      6 2.4ms
+                                                                               aes_ct[3]      2 2.4ms
+                                                                      aes_core.sbb_i[88]     10 2.4ms
+                                                       U_reg_aes.reg_crypt_cipherin[117]      2 2.4ms
+                                                             aes_core.ks_inst.state[118]      5 2.4ms
+                     $techmap38608$abc$31922$auto$blifparse.cc:535:parse_blif$32322.A[0]      3 2.4ms
+                                                            U_reg_aes.reg_crypt_key[127]      3 2.4ms
+                                                                      aes_core.sbb_i[70]      9 2.4ms
+                                                                      aes_core.sbb_i[94]      9 2.4ms
+                                                         U_reg_aes.reg_crypt_textin[120]      3 2.4ms
+                                             $abc$31922$auto$rtlil.cc:2976:NotGate$31873      1 2.4ms
+                                                       U_reg_aes.reg_crypt_cipherin[124]      2 2.4ms
+                     $techmap38600$abc$31922$auto$blifparse.cc:535:parse_blif$32324.A[1]      5 2.4ms
+                     $techmap38565$abc$31922$auto$blifparse.cc:535:parse_blif$34636.A[1]      8 2.4ms
+                                                              aes_core.ks_inst.w2_new[6]      3 2.4ms
+                     $techmap37763$abc$31922$auto$blifparse.cc:535:parse_blif$33586.A[3]      4 2.4ms
+                     $techmap39997$abc$31922$auto$blifparse.cc:535:parse_blif$32932.A[1]      4 2.4ms
+                     $techmap38048$abc$31922$auto$blifparse.cc:535:parse_blif$33956.A[0]      5 2.4ms
+                     $techmap38422$abc$31922$auto$blifparse.cc:535:parse_blif$34325.A[0]      4 2.4ms
+                                                             U_reg_aes.reg_crypt_key[30]      3 2.4ms
+                     $techmap37546$abc$31922$auto$blifparse.cc:535:parse_blif$33415.A[1]      8 2.4ms
+                                                             U_reg_aes.reg_crypt_key[98]      3 2.4ms
+                                                               U_usb_reg_fe.usb_addr[10]      1 2.4ms
+                                                             aes_core.ks_inst.w2_new[24]      3 2.4ms
+                     $techmap39326$abc$31922$auto$blifparse.cc:535:parse_blif$32384.A[5]      2 2.4ms
+                     $techmap39318$abc$31922$auto$blifparse.cc:535:parse_blif$35101.A[2]     12 2.4ms
+                     $techmap38262$abc$31922$auto$blifparse.cc:535:parse_blif$34249.A[2]      3 2.4ms
+                     $techmap37615$abc$31922$auto$blifparse.cc:535:parse_blif$33457.A[5]      9 2.4ms
+                     $techmap40193$abc$31922$auto$blifparse.cc:535:parse_blif$32817.A[3]      4 2.4ms
+                     $techmap37686$abc$31922$auto$blifparse.cc:535:parse_blif$33514.A[1]      3 2.4ms
+                     $techmap37350$abc$31922$auto$blifparse.cc:535:parse_blif$33142.A[1]      4 2.4ms
+                     $techmap39289$abc$31922$auto$blifparse.cc:535:parse_blif$35028.A[0]     12 2.4ms
+                                                        U_reg_aes.reg_crypt_cipherin[56]      2 2.4ms
+                     $techmap39418$abc$31922$auto$blifparse.cc:535:parse_blif$35281.A[1]      6 2.4ms
+                                                             U_reg_aes.reg_crypt_key[73]      3 2.4ms
+                     $techmap39703$abc$31922$auto$blifparse.cc:535:parse_blif$32446.A[2]      5 2.4ms
+                     $techmap37909$abc$31922$auto$blifparse.cc:535:parse_blif$33766.A[5]      1 2.4ms
+                     $techmap39822$abc$31922$auto$blifparse.cc:535:parse_blif$32645.A[0]      3 2.4ms
+                     $techmap37889$abc$31922$auto$blifparse.cc:535:parse_blif$33739.A[5]      9 2.4ms
+                                                          U_reg_aes.reg_crypt_textin[81]      3 2.4ms
+                                                             aes_core.ks_inst.state[233]      3 2.4ms
+                     $techmap38271$abc$31922$auto$blifparse.cc:535:parse_blif$34225.A[2]      3 2.4ms
+                     $techmap38011$abc$31922$auto$blifparse.cc:535:parse_blif$33936.A[5]      4 2.4ms
+                     $techmap37752$abc$31922$auto$blifparse.cc:535:parse_blif$33566.A[0]      4 2.4ms
+                     $techmap37552$abc$31922$auto$blifparse.cc:535:parse_blif$33393.A[2]      6 2.4ms
+                     $techmap37695$abc$31922$auto$blifparse.cc:535:parse_blif$33535.A[4]      2 2.4ms
+                     $techmap38714$abc$31922$auto$blifparse.cc:535:parse_blif$34817.A[1]      3 2.4ms
+                     $techmap38202$abc$31922$auto$blifparse.cc:535:parse_blif$34148.A[0]      7 2.4ms
+                                                             U_reg_aes.reg_crypt_key[83]      3 2.4ms
+                                                             aes_core.ks_inst.state[201]      3 2.4ms
+                     $techmap39939$abc$31922$auto$blifparse.cc:535:parse_blif$32456.A[1]      2 2.4ms
+                                                  U_reg_aes.reg_crypt_cipherout_usb[106]      1 2.4ms
+                     $techmap39679$abc$31922$auto$blifparse.cc:535:parse_blif$34378.A[0]      2 2.4ms
+                     $techmap38802$abc$31922$auto$blifparse.cc:535:parse_blif$33904.A[3]      7 2.4ms
+                                                                      aes_core.sbb_i[11]      9 2.4ms
+                     $techmap37253$abc$31922$auto$blifparse.cc:535:parse_blif$33094.A[5]      4 2.4ms
+                                                            U_reg_aes.reg_crypt_key[122]      3 2.3ms
+                     $techmap37661$abc$31922$auto$blifparse.cc:535:parse_blif$33499.A[1]      5 2.3ms
+                                                             aes_core.ks_inst.w3_new[31]      5 2.3ms
+                     $techmap39407$abc$31922$auto$blifparse.cc:535:parse_blif$32482.A[1]      3 2.3ms
+                                                        U_reg_aes.reg_crypt_cipherin[26]      2 2.3ms
+                                                             aes_core.ks_inst.state[191]      4 2.3ms
+                     $techmap38498$abc$31922$auto$blifparse.cc:535:parse_blif$34519.A[0]      5 2.3ms
+                     $techmap37566$abc$31922$auto$blifparse.cc:535:parse_blif$33377.A[0]      3 2.3ms
+                                                      U_reg_aes.reg_crypt_cipherout[118]      1 2.3ms
+                     $techmap37425$abc$31922$auto$blifparse.cc:535:parse_blif$33228.A[2]      2 2.3ms
+                                                             U_reg_aes.reg_crypt_key[25]      3 2.3ms
+                                                       U_reg_aes.reg_crypt_cipherout[83]      1 2.3ms
+                     $techmap37625$abc$31922$auto$blifparse.cc:535:parse_blif$33463.A[0]      5 2.3ms
+                                                             aes_core.ks_inst.state[131]      6 2.3ms
+                                                             U_reg_aes.reg_crypt_key[19]      3 2.3ms
+                     $techmap37213$abc$31922$auto$blifparse.cc:535:parse_blif$33013.A[1]      9 2.3ms
+                                                          U_reg_aes.reg_crypt_textin[78]      3 2.3ms
+                     $techmap40043$abc$31922$auto$blifparse.cc:535:parse_blif$32428.A[1]      2 2.3ms
+                     $techmap38358$abc$31922$auto$blifparse.cc:535:parse_blif$34302.A[0]      4 2.3ms
+                     $techmap37816$abc$31922$auto$blifparse.cc:535:parse_blif$33252.A[0]      2 2.3ms
+                     $techmap37436$abc$31922$auto$blifparse.cc:535:parse_blif$33246.A[2]      3 2.3ms
+                                                             U_reg_aes.reg_crypt_key[35]      3 2.3ms
+                     $techmap38279$abc$31922$auto$blifparse.cc:535:parse_blif$34227.A[4]      9 2.3ms
+                     $techmap40085$abc$31922$auto$blifparse.cc:535:parse_blif$32557.A[1]      4 2.3ms
+                     $techmap38685$abc$31922$auto$blifparse.cc:535:parse_blif$35152.A[0]      8 2.3ms
+                     $techmap37190$abc$31922$auto$blifparse.cc:535:parse_blif$33117.A[1]      4 2.3ms
+                     $techmap37235$abc$31922$auto$blifparse.cc:535:parse_blif$33110.A[0]      2 2.3ms
+                                                              U_reg_aes.reg_crypt_key[1]      3 2.3ms
+                                                          U_reg_aes.reg_crypt_textin[28]      3 2.3ms
+                                                             aes_core.ks_inst.state[130]      9 2.3ms
+                                                          U_reg_aes.reg_crypt_textin[96]      3 2.3ms
+                     $techmap39128$abc$31922$auto$blifparse.cc:535:parse_blif$32099.A[4]      8 2.3ms
+                                              $auto$alumacc.cc:495:replace_alu$9814.Y[0]      1 2.3ms
+                     $techmap39235$abc$31922$auto$blifparse.cc:535:parse_blif$32520.A[1]      5 2.3ms
+                                                           U_reg_aes.reg_crypt_textin[0]      3 2.3ms
+                     $techmap39779$abc$31922$auto$blifparse.cc:535:parse_blif$32575.A[1]      4 2.3ms
+                                                            U_reg_aes.reg_crypt_key[117]      3 2.3ms
+                     $techmap37673$abc$31922$auto$blifparse.cc:535:parse_blif$33357.A[4]      2 2.3ms
+                     $techmap37786$abc$31922$auto$blifparse.cc:535:parse_blif$33612.A[1]      3 2.3ms
+                     $techmap37615$abc$31922$auto$blifparse.cc:535:parse_blif$33457.A[4]      9 2.3ms
+                                                          U_reg_aes.reg_crypt_textin[94]      3 2.3ms
+                                                       U_reg_aes.reg_crypt_cipherout[16]      1 2.3ms
+                     $techmap37659$abc$31922$auto$blifparse.cc:535:parse_blif$33497.A[1]      5 2.3ms
+                     $techmap37255$abc$31922$auto$blifparse.cc:535:parse_blif$33134.A[3]      5 2.3ms
+                     $techmap38291$abc$31922$auto$blifparse.cc:535:parse_blif$34281.A[2]      4 2.3ms
+                     $techmap38595$abc$31922$auto$blifparse.cc:535:parse_blif$32327.A[0]      8 2.3ms
+                     $techmap37645$abc$31922$auto$blifparse.cc:535:parse_blif$33483.A[1]      4 2.3ms
+                     $techmap37444$abc$31922$auto$blifparse.cc:535:parse_blif$33255.A[3]     10 2.3ms
+                                                             aes_core.ks_inst.w2_new[16]      3 2.3ms
+                                                         U_reg_aes.reg_crypt_textin[122]      3 2.3ms
+                     $techmap39286$abc$31922$auto$blifparse.cc:535:parse_blif$32616.A[0]      3 2.3ms
+                     $techmap39939$abc$31922$auto$blifparse.cc:535:parse_blif$32456.A[0]      6 2.3ms
+                                                             aes_core.ks_inst.state[169]      4 2.3ms
+                     $techmap39072$abc$31922$auto$blifparse.cc:535:parse_blif$31994.A[4]      6 2.3ms
+                     $techmap37699$abc$31922$auto$blifparse.cc:535:parse_blif$33527.A[5]      4 2.3ms
+                                                      U_reg_aes.reg_crypt_cipherout[109]      1 2.3ms
+                     $techmap38565$abc$31922$auto$blifparse.cc:535:parse_blif$34636.A[4]      6 2.3ms
+                     $techmap38731$abc$31922$auto$blifparse.cc:535:parse_blif$35334.A[0]     12 2.3ms
+                     $techmap38182$abc$31922$auto$blifparse.cc:535:parse_blif$34125.A[5]      9 2.3ms
+                     $techmap37985$abc$31922$auto$blifparse.cc:535:parse_blif$33891.A[3]      6 2.3ms
+                     $techmap37850$abc$31922$auto$blifparse.cc:535:parse_blif$33294.A[0]      2 2.3ms
+                                                             aes_core.ks_inst.state[112]      5 2.3ms
+                     $techmap37421$abc$31922$auto$blifparse.cc:535:parse_blif$33235.A[5]      2 2.3ms
+                     $techmap37704$abc$31922$auto$blifparse.cc:535:parse_blif$33523.A[4]      3 2.3ms
+                     $techmap39234$abc$31922$auto$blifparse.cc:535:parse_blif$32288.A[3]      4 2.3ms
+                     $techmap37864$abc$31922$auto$blifparse.cc:535:parse_blif$33692.A[3]      1 2.3ms
+                     $techmap38374$abc$31922$auto$blifparse.cc:535:parse_blif$34356.A[3]      2 2.2ms
+                                                             aes_core.ks_inst.w2_new[13]      3 2.2ms
+                     $techmap37889$abc$31922$auto$blifparse.cc:535:parse_blif$33739.A[1]      9 2.2ms
+                     $techmap39207$abc$31922$auto$blifparse.cc:535:parse_blif$32221.A[1]      5 2.2ms
+                     $techmap37651$abc$31922$auto$blifparse.cc:535:parse_blif$33493.A[2]      8 2.2ms
+                                                         U_reg_aes.reg_crypt_textin[109]      3 2.2ms
+                     $techmap39707$abc$31922$auto$blifparse.cc:535:parse_blif$32228.A[2]      1 2.2ms
+                     $techmap38231$abc$31922$auto$blifparse.cc:535:parse_blif$34194.A[0]      4 2.2ms
+                     $techmap37681$abc$31922$auto$blifparse.cc:535:parse_blif$33355.A[3]      4 2.2ms
+                                                                     aes_core.sbb_i[108]     12 2.2ms
+                     $techmap37925$abc$31922$auto$blifparse.cc:535:parse_blif$33807.A[1]      6 2.2ms
+                                                             aes_core.ks_inst.state[242]      3 2.2ms
+                     $techmap37271$abc$31922$auto$blifparse.cc:535:parse_blif$33076.A[1]      8 2.2ms
+                     $techmap37691$abc$31922$auto$blifparse.cc:535:parse_blif$33531.A[5]      2 2.2ms
+                                              $auto$alumacc.cc:495:replace_alu$9805.Y[4]      1 2.2ms
+                     $techmap38182$abc$31922$auto$blifparse.cc:535:parse_blif$34125.A[1]      9 2.2ms
+                     $techmap37245$abc$31922$auto$blifparse.cc:535:parse_blif$33116.A[0]      9 2.2ms
+                                                           U_reg_aes.reg_crypt_textin[2]      3 2.2ms
+                     $techmap38115$abc$31922$auto$blifparse.cc:535:parse_blif$34013.A[3]      6 2.2ms
+                     $techmap37380$abc$31922$auto$blifparse.cc:535:parse_blif$33187.A[1]      5 2.2ms
+                                                                      aes_core.sbb_i[69]      8 2.2ms
+                                                             aes_core.ks_inst.state[188]      4 2.2ms
+                                                                 U_reg_aes.buildtime[23]      1 2.2ms
+                                                         U_reg_aes.reg_crypt_textin[114]      3 2.2ms
+                     $techmap38231$abc$31922$auto$blifparse.cc:535:parse_blif$34194.A[1]      4 2.2ms
+                                                                    aes_core.ks_val[123]      2 2.2ms
+                     $techmap38279$abc$31922$auto$blifparse.cc:535:parse_blif$34227.A[3]      9 2.2ms
+                     $techmap37894$abc$31922$auto$blifparse.cc:535:parse_blif$33718.A[2]      5 2.2ms
+                     $techmap37371$abc$31922$auto$blifparse.cc:535:parse_blif$33174.A[0]      2 2.2ms
+                     $techmap38190$abc$31922$auto$blifparse.cc:535:parse_blif$34131.A[1]      3 2.2ms
+                     $techmap37313$abc$31922$auto$blifparse.cc:535:parse_blif$33028.A[3]      3 2.2ms
+                     $techmap38326$abc$31922$auto$blifparse.cc:535:parse_blif$34292.A[3]      4 2.2ms
+                                                             U_reg_aes.reg_crypt_key[79]      3 2.2ms
+                     $techmap37472$abc$31922$auto$blifparse.cc:535:parse_blif$33281.A[1]      4 2.2ms
+                     $techmap38034$abc$31922$auto$blifparse.cc:535:parse_blif$33955.A[0]      4 2.2ms
+                     $techmap38014$abc$31922$auto$blifparse.cc:535:parse_blif$33935.A[0]      5 2.2ms
+                     $techmap37412$abc$31922$auto$blifparse.cc:535:parse_blif$33222.A[5]      4 2.2ms
+                                                        U_reg_aes.reg_crypt_cipherin[77]      2 2.2ms
+                     $techmap37303$abc$31922$auto$blifparse.cc:535:parse_blif$33158.A[5]      2 2.2ms
+                                                                 U_reg_aes.buildtime[27]      1 2.2ms
+                     $techmap38255$abc$31922$auto$blifparse.cc:535:parse_blif$34255.A[5]      2 2.2ms
+                     $techmap39286$abc$31922$auto$blifparse.cc:535:parse_blif$32616.A[1]      2 2.2ms
+                     $techmap37676$abc$31922$auto$blifparse.cc:535:parse_blif$33419.A[2]      2 2.2ms
+                     $techmap39893$abc$31922$auto$blifparse.cc:535:parse_blif$32421.A[2]      4 2.2ms
+                                                             aes_core.ks_inst.state[124]      5 2.2ms
+Info: Router2 time 10.24s
+Info: Running router1 to check that route is legal...
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 0 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:          0 |        0          0 |    0     0 |         0|       0.12       0.12|
+Info: Routing complete.
+Info: Router1 time 0.12s
+Info: Checksum: 0x047a13b8
+
+Info: Critical path report for clock 'aes_clk' (posedge -> posedge):
+Info: curr total
+Info:  0.1  0.1  Source $auto$ff.cc:266:slice$10377.Q
+Info:  2.3  2.4    Net reg_bytecnt[1] budget 6.351000 ns (97,81) -> (84,73)
+Info:                Sink $abc$31922$auto$blifparse.cc:535:parse_blif$35469.A1
+Info:  0.1  2.6  Source $abc$31922$auto$blifparse.cc:535:parse_blif$35469.O6
+Info:  0.0  2.6    Net $auto$alumacc.cc:495:replace_alu$9808.BB[4] budget 5.287000 ns (84,73) -> (84,73)
+Info:                Sink $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[1].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.S0
+Info:  0.5  3.1  Source $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[1].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  3.2    Net $auto$alumacc.cc:495:replace_alu$9808.CO[7] budget 4.065000 ns (84,73) -> (84,72)
+Info:                Sink $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.1  3.3  Source $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  3.4    Net $auto$alumacc.cc:495:replace_alu$9808.CO[11] budget 4.065000 ns (84,72) -> (84,71)
+Info:                Sink $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[3].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.1  3.5  Source $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[3].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  3.6    Net $auto$alumacc.cc:495:replace_alu$9808.CO[15] budget 4.065000 ns (84,71) -> (84,70)
+Info:                Sink $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[4].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.1  3.7  Source $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[4].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  3.8    Net $auto$alumacc.cc:495:replace_alu$9808.CO[19] budget 4.064000 ns (84,70) -> (84,69)
+Info:                Sink $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[5].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.1  4.0  Source $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[5].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  4.1    Net $auto$alumacc.cc:495:replace_alu$9808.CO[23] budget 4.064000 ns (84,69) -> (84,68)
+Info:                Sink $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[6].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.1  4.2  Source $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[6].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  4.3    Net $auto$alumacc.cc:495:replace_alu$9808.CO[27] budget 4.064000 ns (84,68) -> (84,67)
+Info:                Sink $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[7].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.1  4.4  Source $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[7].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CO3
+Info:  0.1  4.5    Net $auto$alumacc.cc:495:replace_alu$9808.CO[31] budget 4.064000 ns (84,67) -> (84,66)
+Info:                Sink $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[8].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.CIN
+Info:  0.2  4.7  Source $auto$alumacc.cc:495:replace_alu$9808.genblk1.slice[8].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.O0
+Info:  1.3  6.0    Net $auto$alumacc.cc:495:replace_alu$9808.Y[32] budget 4.234000 ns (84,66) -> (100,76)
+Info:                Sink $abc$31922$auto$blifparse.cc:535:parse_blif$34828.A5
+Info:  0.1  6.2  Source $abc$31922$auto$blifparse.cc:535:parse_blif$34828.O6
+Info:  0.3  6.5    Net $techmap38643$abc$31922$auto$blifparse.cc:535:parse_blif$34827.A[0] budget 3.674000 ns (100,76) -> (100,76)
+Info:                Sink $abc$31922$auto$blifparse.cc:535:parse_blif$34827.A1
+Info:  0.1  6.6  Source $abc$31922$auto$blifparse.cc:535:parse_blif$34827.O6
+Info:  0.4  7.0    Net $techmap38644$abc$31922$auto$blifparse.cc:535:parse_blif$34826.A[0] budget 4.109000 ns (100,76) -> (97,76)
+Info:                Sink $abc$31922$auto$blifparse.cc:535:parse_blif$34826.A1
+Info:  0.1  7.1  Source $abc$31922$auto$blifparse.cc:535:parse_blif$34826.O6
+Info:  0.4  7.6    Net $techmap38645$abc$31922$auto$blifparse.cc:535:parse_blif$34847.A[0] budget 4.109000 ns (97,76) -> (100,76)
+Info:                Sink $abc$31922$auto$blifparse.cc:535:parse_blif$34847.A4
+Info:  0.1  7.7  Source $abc$31922$auto$blifparse.cc:535:parse_blif$34847.O5
+Info:  1.3  9.0    Net $techmap38647$abc$31922$auto$blifparse.cc:535:parse_blif$34888.A[5] budget 4.234000 ns (100,76) -> (100,59)
+Info:                Sink $abc$31922$auto$blifparse.cc:535:parse_blif$34905.A2
+Info:  0.1  9.1  Source $abc$31922$auto$blifparse.cc:535:parse_blif$34905.O6
+Info:  1.0 10.1    Net $techmap38654$abc$31922$auto$blifparse.cc:535:parse_blif$34927.A[1] budget 4.235000 ns (100,59) -> (91,59)
+Info:                Sink $abc$31922$auto$blifparse.cc:535:parse_blif$34941.A2
+Info:  0.2 10.2  Source $abc$31922$auto$blifparse.cc:535:parse_blif$34941.O5
+Info:  1.4 11.6    Net $techmap38729$abc$31922$auto$blifparse.cc:535:parse_blif$34965.A[1] budget 4.236000 ns (91,59) -> (101,74)
+Info:                Sink $abc$31922$auto$blifparse.cc:535:parse_blif$34961.A3
+Info:  0.2 11.8  Source $abc$31922$auto$blifparse.cc:535:parse_blif$34961.O5
+Info:  0.7 12.5    Net $techmap39318$abc$31922$auto$blifparse.cc:535:parse_blif$35101.A[0] budget 4.205000 ns (101,74) -> (100,76)
+Info:                Sink $abc$31922$auto$blifparse.cc:535:parse_blif$35406.A1
+Info:  0.1 12.6  Source $abc$31922$auto$blifparse.cc:535:parse_blif$35406.O6
+Info:  0.0 12.7    Net $abc$31922$flatten\U_reg_aes.$or$/media/dillibabu/PortableSSD/code/croc_cvxif_mlkem_25Apr/nextpnr_smoke_test_2026-06-04/aes128_verilog/aes128_verilog.srcs/sources_1/imports/aes128_verilog/cw305_reg_aes.v:0$5022_Y[86] budget 3.530000 ns (100,76) -> (100,76)
+Info:                Sink $auto$ff.cc:266:slice$11120.D
+Info:  0.1 12.8  Setup $auto$ff.cc:266:slice$11120.D
+Info: 2.8 ns logic, 10.0 ns routing
+
+Info: Max frequency for clock 'aes_clk': 78.33 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 5 endpoint(s)
+Info:          + represents [1,5) endpoint(s)
+Info: [ 70567,  71174) |**+
+Info: [ 71174,  71781) |*********************+
+Info: [ 71781,  72388) |************************+
+Info: [ 72388,  72995) |************+
+Info: [ 72995,  73602) |******+
+Info: [ 73602,  74209) |**********+
+Info: [ 74209,  74816) |**********************+
+Info: [ 74816,  75423) |******************************************+
+Info: [ 75423,  76030) |***************************************+
+Info: [ 76030,  76637) |**************************+
+Info: [ 76637,  77244) |*******************+
+Info: [ 77244,  77851) |******************************+
+Info: [ 77851,  78458) |*************************+
+Info: [ 78458,  79065) |******************+
+Info: [ 79065,  79672) |**************************+
+Info: [ 79672,  80279) |**********************+
+Info: [ 80279,  80886) |************+
+Info: [ 80886,  81493) |***+
+Info: [ 81493,  82100) |******************************************+
+Info: [ 82100,  82707) |************************************************************ 
+Info: Running post-routing legalisation...
+

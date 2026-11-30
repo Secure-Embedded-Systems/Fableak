@@ -1,0 +1,78 @@
+AES-P1, ciphertext-load cycle (model cycle 11), N = 2000 simulated traces
+
+L1 register bits. State register: 128 bits, toggle probability 0.435 to 0.571 (mean 0.501)
+site                           cell type  register bit                        toggles
+SLICE_X46Y93_A5Q               FDRE       aes_core.sbb_i[88]                    0.571
+SLICE_X32Y96_CQ                FDRE       aes_core.sbb_i[24]                    0.558
+SLICE_X26Y100_BQ               FDRE       aes_core.sbb_i[56]                    0.557
+SLICE_X43Y72_AQ                FDRE       aes_core.sbb_i[126]                   0.555
+SLICE_X32Y97_AQ                FDRE       aes_core.sbb_i[120]                   0.550
+SLICE_X42Y74_BQ                FDRE       aes_core.sbb_i[92]                    0.540
+SLICE_X26Y101_BQ               FDRE       aes_core.sbb_i[57]                    0.538
+SLICE_X26Y100_AQ               FDRE       aes_core.sbb_i[121]                   0.533
+key register: 397 bits, 124 toggle in every trace, 273 never, 0 sometimes (mean 0.00)
+ciphertext and other registers: 1141 bits, 3 toggle in every trace, 1010 never, 128 sometimes (mean 0.50)
+
+L2 cells (cell delays): most transitions on average, key schedule excluded
+site (output pin)      type    operation                signal name                                                 trans  other   r(HD)  segs
+SLICE_X47Y85_AO6       LUT6_2  AddRoundKey              aes_core.state_new[114]                                      3.10   2.23  -0.001    21
+SLICE_X35Y99_AO6       LUT6_2  AddRoundKey              aes_core.state_new[58]                                       3.07   2.72  -0.030    17
+SLICE_X45Y90_BO6       LUT6_2  AddRoundKey              aes_core.state_new[26]                                       3.02   2.34  +0.046    15
+SLICE_X45Y92_DO6       LUT6_2  AddRoundKey              aes_core.state_new[18]                                       3.01   2.24  -0.013    17
+SLICE_X47Y85_BO6       LUT6_2  AddRoundKey              aes_core.state_new[82]                                       3.01   2.71  -0.008    17
+SLICE_X38Y91_AO6       LUT6_2  AddRoundKey              flatten\aes_core.\ks_inst.$procmux$5694_Y[3]                 3.00   3.00  +0.000     3
+SLICE_X42Y91_CO6       LUT6_2  AddRoundKey              flatten\aes_core.\ks_inst.$0\ks_o[127:0][67]                 3.00   3.00  +0.000     3
+SLICE_X42Y92_AO6       LUT6_2  AddRoundKey              xilinx_dffopt.cc:347:execute$41618                           3.00   3.00  +0.000     3
+
+L2 cells (cell delays): most transitions on average, key schedule
+site (output pin)      type    operation                signal name                                                 trans  other   r(HD)  segs
+SLICE_X36Y103_BO5      LUT6_2  key schedule             xilinx_dffopt.cc:347:execute$41450                           4.00   2.00  +0.000     3
+SLICE_X36Y105_BO6      LUT6_2  key schedule             aes_core.ks_inst.w3_new[17]                                  4.00   2.00  +0.000    45
+SLICE_X36Y94_CO5       LUT6_2  key schedule             auto$blifparse.cc:535:parse_blif$32590.A[0]                  4.00   2.00  +0.000    33
+SLICE_X37Y94_AO5       LUT6_2  key schedule             flatten\aes_core.\ks_inst.$procmux$5694_Y[32]                4.00   2.00  +0.000     3
+SLICE_X37Y94_BO5       LUT6_2  key schedule             flatten\aes_core.\ks_inst.$procmux$5694_Y[0]                 4.00   2.00  +0.000     3
+SLICE_X38Y94_CO6       LUT6_2  key schedule             flatten\aes_core.\ks_inst.$0\ks_o[127:0][64]                 4.00   2.00  +0.000     3
+SLICE_X38Y95_AO5       LUT6_2  key schedule             xilinx_dffopt.cc:347:execute$41616                           4.00   2.00  +0.000     3
+SLICE_X39Y92_BO6       LUT6_2  key schedule             flatten\aes_core.\ks_inst.$0\ks_o[127:0][96]                 4.00   2.00  +0.000     3
+
+L2 cells (cell delays): strongest correlation with the state-register Hamming distance
+SLICE_X30Y91_BO6       LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$33188.A[0]                  1.01   1.25  +0.100    21
+SLICE_X41Y80_BO6       LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$33893.A[5]                  0.51   1.50  +0.089    15
+SLICE_X28Y76_DO6       LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$34283.A[0]                  1.00   1.24  +0.088    23
+SLICE_X31Y84_DO6       LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$33561.A[0]                  0.88   1.52  +0.086    21
+SLICE_X24Y100_CO6      LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$33557.A[0]                  1.02   1.96  +0.086    23
+SLICE_X22Y102_AO6      LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$33531.A[0]                  0.81   2.34  +0.083    21
+SLICE_X41Y93_BO6       LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$33965.A[3]                  1.26   1.61  +0.082    33
+SLICE_X37Y87_AO6       LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$33228.A[2]                  1.44   1.42  +0.079    25
+
+L3 nets (interconnect delays): most transitions on average, key schedule excluded
+site (output pin)      type    operation                signal name                                                 trans  other   r(HD)  segs
+SLICE_X35Y76_BO6       LUT6_2  ShiftRows and MixColumns auto$blifparse.cc:535:parse_blif$34416.A[0]                  6.37   1.48  +0.024    33
+SLICE_X32Y74_AO6       LUT6_2  ShiftRows and MixColumns auto$blifparse.cc:535:parse_blif$34411.A[0]                  5.61   1.68  +0.037    23
+SLICE_X34Y76_BO6       LUT6_2  ShiftRows and MixColumns auto$blifparse.cc:535:parse_blif$34347.A[1]                  5.47   1.47  +0.000    35
+SLICE_X32Y74_BO6       LUT6_2  ShiftRows and MixColumns auto$blifparse.cc:535:parse_blif$34441.A[0]                  5.33   1.62  +0.037    27
+SLICE_X34Y76_DO6       LUT6_2  ShiftRows and MixColumns auto$blifparse.cc:535:parse_blif$34386.A[0]                  5.29   1.52  +0.013    31
+SLICE_X35Y76_DO5       LUT6_2  ShiftRows and MixColumns auto$blifparse.cc:535:parse_blif$34447.A[1]                  5.19   1.31  +0.005    37
+SLICE_X32Y84_AO6       LUT6_2  ShiftRows and MixColumns auto$blifparse.cc:535:parse_blif$34090.A[0]                  4.76   1.77  +0.043    31
+SLICE_X37Y82_DO6       LUT6_2  ShiftRows and MixColumns auto$blifparse.cc:535:parse_blif$33215.A[0]                  4.44   1.61  -0.001    31
+
+L3 nets (interconnect delays): most transitions on average, key schedule
+site (output pin)      type    operation                signal name                                                 trans  other   r(HD)  segs
+SLICE_X31Y102_BO6      LUT6_2  key schedule             auto$blifparse.cc:535:parse_blif$32578.A[1]                  6.00   0.00  +0.000    39
+SLICE_X31Y103_AO6      LUT6_2  key schedule             aes_core.ks_inst.w2_new[27]                                  5.00   3.00  +0.000    47
+SLICE_X31Y103_CO6      LUT6_2  key schedule             auto$blifparse.cc:535:parse_blif$32527.A[0]                  5.00   1.00  +0.000    23
+SLICE_X37Y76_AO6       LUT6_2  key schedule             aes_core.ks_inst.w3_new[28]                                  5.00   1.00  +0.000    39
+SLICE_X38Y97_BO6       LUT6_2  key schedule             auto$blifparse.cc:535:parse_blif$32517.A[0]                  5.00   1.00  +0.000    83
+SLICE_X44Y80_BO6       LUT6_2  key schedule             auto$blifparse.cc:535:parse_blif$32031.A[3]                  5.00   1.00  +0.000    23
+SLICE_X31Y104_AO6      LUT6_2  key schedule             auto$blifparse.cc:535:parse_blif$32471.A[0]                  4.00   2.00  +0.000    33
+SLICE_X36Y100_CO5      LUT6_2  key schedule             auto$blifparse.cc:535:parse_blif$32826.A[3]                  4.00   0.00  +0.000    43
+
+L3 nets (interconnect delays): strongest correlation with the state-register Hamming distance
+SLICE_X43Y94_BO6       LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$33919.A[0]                  2.06   0.80  +0.198    23
+SLICE_X43Y94_BO5       LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$33770.A[2]                  1.52   0.53  +0.186    49
+SLICE_X32Y71_CO5       LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$34155.A[3]                  2.06   0.67  +0.178    25
+SLICE_X30Y96_BO6       LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$33471.A[1]                  0.98   0.51  +0.163    59
+SLICE_X24Y100_CO6      LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$33557.A[0]                  1.96   1.02  +0.161    23
+SLICE_X31Y78_DO6       LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$34120.A[3]                  2.04   0.75  +0.159    23
+SLICE_X30Y91_AO5       LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$33163.A[2]                  1.01   0.50  +0.158    43
+SLICE_X39Y80_CO6       LUT6_2  SubBytes                 auto$blifparse.cc:535:parse_blif$33806.A[0]                  0.97   0.51  +0.156    29

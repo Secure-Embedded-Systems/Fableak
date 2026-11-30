@@ -1,0 +1,40 @@
+AES N=2159 window 11; register models: scalar = C_reg * sum of 128 state-bit HDs, per-byte = 16 byte HDs of the state register, per-bit = 128 state-bit HDs
+  sum of the 16 correct-key byte hypotheses == L1/C_reg: True
+  bits (128 FF toggles) sum == L1/C_reg: True
+  r(byte hypothesis, L1) per byte: min 0.217 mean 0.251 max 0.293
+  in-sample residual L3|L1: cov(e, L1) = 9.855e-08, r(e, L1) = 9.16e-16
+
+  trace                                bytes@0 mean rank   max|t| r(hb sum)
+  L3 whole raw                           15/16      0.06     8.87   +0.4814
+  L3 whole | scalar, in-sample            1/16     58.88     7.52   +0.0000
+  L3 whole | scalar, cross-fit            1/16     58.94     7.53   +0.0003
+  L3 whole | per-byte, in-sample          0/16    255.00     7.11   +0.0000
+  L3 whole | per-byte, cross-fit          0/16    245.19     7.12   +0.0007
+  L3 whole | per-bit, cross-fit           0/16    233.62     0.50   +0.0013
+  L3 glitch part raw                     15/16      0.06     9.02   +0.4847
+  L3 glitch part | scalar, in-sample      2/16     69.44     7.68   +0.0000
+  L3 glitch part | scalar, cross-fit      2/16     69.94     7.69   +0.0001
+  L3 glitch part | per-byte, in-sample    0/16    255.00     7.33   -0.0000
+  L3 glitch part | per-byte, cross-fit    0/16    244.44     7.33   +0.0002
+  L3 glitch part | per-bit, cross-fit     0/16    235.75     0.45   +0.0006
+  L3 function part raw                    0/16     90.19     3.34   +0.0481
+  L3 function part | scalar, in-sample    0/16    101.56     3.45   +0.0000
+  L3 function part | scalar, cross-fit    0/16    100.12     3.44   +0.0005
+  L3 function part | per-byte, in-sample    0/16    255.00     2.76   +0.0000
+  L3 function part | per-byte, cross-fit    0/16    245.44     2.76   +0.0017
+  L3 function part | per-bit, cross-fit    0/16    228.94     0.53   +0.0023
+  L1 raw                                 16/16      0.00     6.28   +1.0000
+  L1 | scalar, in-sample               zero variance
+  L1 | scalar, cross-fit               zero variance
+  L1 | per-byte, in-sample             zero variance
+  L1 | per-byte, cross-fit             zero variance
+  L1 | per-bit, cross-fit              zero variance
+  L1 | L3 whole, cross-fit               16/16      0.00     6.38   +0.8765
+
+  10000-trace sweep, MTD per byte (persistent lead to N=10000), register model fitted at each n:
+    raw       disclosed 16/16  leading at N 16/16  MTD [200, 1200, 800, 400, 2200, 3100, 1200, 2900, 700, 500, 200, 1800, 300, 900, 300, 500]
+    scalar    disclosed  4/16  leading at N  4/16  MTD [3400, None, None, None, None, 4400, None, 3500, 3500, None, None, None, None, None, None, None]
+    per-byte  disclosed  0/16  leading at N  0/16  MTD [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+    per-bit   disclosed  0/16  leading at N  0/16  MTD [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+
+wrote aes_register_models.json

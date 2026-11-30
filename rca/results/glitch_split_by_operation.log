@@ -1,0 +1,12 @@
+N=2000, state-register HD mean 64.1 sd 5.51
+operation                  delays       func mean      sd r with HD | glitch mean      sd r with HD
+SubBytes                   cell             442.0   19.25    +0.059 |     244.2   30.50    +0.217
+SubBytes                   interconnect     442.0   19.25    +0.059 |     791.6   63.64    +0.539
+ShiftRows and MixColumns   cell             106.9    7.41    +0.025 |     190.9   17.47    +0.056
+ShiftRows and MixColumns   interconnect     106.9    7.41    +0.025 |     414.3   31.55    +0.136
+AddRoundKey                cell             102.8    8.33    -0.009 |     313.2   19.42    +0.074
+AddRoundKey                interconnect     102.8    8.33    -0.009 |     429.2   24.40    +0.093
+key schedule               cell             342.0    0.00      +nan |     430.0    0.00      +nan
+key schedule               interconnect     342.0    0.00      +nan |     526.0    0.00      +nan
+all four, cell         functional r with HD +0.056, glitches r with HD +0.198, total r +0.218
+all four, interconnect functional r with HD +0.056, glitches r with HD +0.476, total r +0.475

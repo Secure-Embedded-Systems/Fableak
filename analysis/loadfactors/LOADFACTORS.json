@@ -1,0 +1,230 @@
+{
+  "_meta": {
+    "campaign": "FabLeak power-model load factors, re-derived from database evidence",
+    "date": "2026-07-29",
+    "working_dir": "/media/dillibabu/PortableSSD/code/MX_SE_SCA/evidence_models_2026-07-29/loadfactors/",
+    "read_only_sources": [
+      "/media/dillibabu/PortableSSD/code/MX_SE_SCA/esl_crosslayer_paper_2026-07-16/chipdb_xc7a35t_classes_2026-07-22.txt",
+      "/home/dillibabu/f4pga-xc-fasm2bels/third_party/prjxray-db/artix7/timings/slicel.sdf",
+      "/home/dillibabu/f4pga-xc-fasm2bels/third_party/prjxray-db/artix7/timings/slicem.sdf",
+      "/media/dillibabu/PortableSSD/code/MX_SE_SCA/aes_naive_sca_L1L2L3_2026-07-27/netmap.json",
+      "/media/dillibabu/PortableSSD/code/MX_SE_SCA/aes_naive_sca_L1L2L3_2026-07-27/sca/build_netmap.py",
+      "/home/dillibabu/f4pga-xc-fasm2bels/third_party/prjxray-db/artix7/tile_type_*.json",
+      "/media/dillibabu/PortableSSD/code/MX_SE_SCA/cw305_aes_opensource_2026-07-22/aes/cw305_sdfrun_routed.json"
+    ],
+    "rejected_old_values": {
+      "C_reg": {
+        "value": 8,
+        "reason": "un-referenced hand ratio, no provenance"
+      },
+      "C_cell_CARRY4": {
+        "value": 2.9,
+        "reason": "weak/unstated provenance (a second version used 2.5 -- see artifact/aes/work/netmap_rt.json _meta.L2_CLASS_W.CARRY4)"
+      },
+      "C_WIRE_route": {
+        "value": 7955.0,
+        "reason": "mis-labelled as chipdb median; it is actually the capacitance of chipdb wire class w033 specifically (R=0, C=7955)"
+      }
+    }
+  },
+  "C_REG": {
+    "value": 2.7419,
+    "unit": "dimensionless ratio (delay-proxy for RC charge time; NOT a capacitance)",
+    "provenance": "derived-ratio",
+    "definition": "REG_INIT_FF CLK->Q IOPATH delay (slow-process corner, max) / LUT6 A-input->O6 IOPATH delay (slow-process corner, max)",
+    "physical_meaning": "Both numerator and denominator are measured cell PROPAGATION DELAYS from prjxray's per-tile SDF timing model. The ratio is used as an RC-time-constant proxy for switched capacitance under the assumption delay ~ R*C -- this is an ASSUMPTION, not a measurement, because prjxray-db's SDF carries no register/cell capacitance field at all (only delay, in nanoseconds).",
+    "numerator": {
+      "cell": "REG_INIT_FF",
+      "instance": "SLICEL",
+      "pin": "CLK->Q",
+      "source_file": "/home/dillibabu/f4pga-xc-fasm2bels/third_party/prjxray-db/artix7/timings/slicel.sdf",
+      "raw_sdf_value": "(0.112::0.139)(0.274::0.34)",
+      "value_used_ns": 0.34,
+      "corner_used": "slow-process corner, max (second parenthesis group, second number)",
+      "cell_to_verilog_mapping_evidence": "/home/dillibabu/prjxray/fuzzers/011-clb-ffconfig/generate.py:69: 'CLBLM_L CLBLM_L_X10Y137 30 13 SLICE_X13Y137/AFF REG_INIT 1 FDRE' -- FDRE is fuzzed through the REG_INIT configuration bit, which is the same bit that selects the REG_INIT_FF SDF celltype (as opposed to FF_INIT). This design's registers are FDRE (see artifact/aes/work/netmap_rt.json _meta.L1_ff_types == ['FDRE'])."
+    },
+    "denominator": {
+      "cell": "LUT6",
+      "instance": "SLICEL/A6LUT (identical on B/C/D6LUT and across all A1..A6 input pins: [0.124, 0.124, 0.124, 0.124, 0.124, 0.124])",
+      "source_file": "/home/dillibabu/f4pga-xc-fasm2bels/third_party/prjxray-db/artix7/timings/slicel.sdf",
+      "raw_sdf_value": "(0.045::0.056)(0.1::0.124)",
+      "value_used_ns": 0.124,
+      "corner_used": "slow-process corner, max"
+    },
+    "computation": "0.34 / 0.124 = 2.741935",
+    "cross_check_slicem": {
+      "REG_INIT_FF_SLICEM_CLK_Q_max": 0.362,
+      "note": "SLICEM register is slightly slower (0.362 vs 0.34 ns) but not needed for this design; kept for consistency-of-methodology check only."
+    },
+    "alternatives_considered": {
+      "REG_INIT_FF_over_LUT6_fast_min": 2.4889,
+      "FF_INIT_over_LUT6_slow_max": 2.4435,
+      "FF_INIT_over_LUT6_fast_min": 2.2,
+      "note": "FF_INIT is a different SDF celltype (no REG_INIT config bit); REG_INIT_FF was selected because prjxray's own fuzzer (011-clb-ffconfig/generate.py) maps FDRE through the REG_INIT bit, and this design's registers are FDRE."
+    },
+    "old_value_rejected": 8
+  },
+  "C_CELL": {
+    "LUT": {
+      "value": 1.0,
+      "unit": "dimensionless ratio (anchor)",
+      "provenance": "measured-from-database (anchor point)",
+      "definition": "Baseline of the ratio scale. LUT6 A-input->O6 delay (slow-process, max) = 0.124 ns is the reference unit; every other C_CELL entry is expressed relative to it.",
+      "source_file": "/home/dillibabu/f4pga-xc-fasm2bels/third_party/prjxray-db/artix7/timings/slicel.sdf",
+      "note": "Uniform across all 6 input pins and all 4 LUT6 instances (A/B/C/D6LUT) in slicel.sdf -- no per-input or per-instance variation to average over."
+    },
+    "CARRY4": {
+      "value": 2.9251,
+      "unit": "dimensionless ratio (delay-proxy)",
+      "provenance": "derived-ratio",
+      "definition": "Mean CARRY4 IOPATH delay (slow-process, max) over all dynamic input->output paths (S0..S3, CIN -> O0..O3, CO0..CO3; CYINIT excluded, see below) / LUT6 baseline delay.",
+      "source_file": "/home/dillibabu/f4pga-xc-fasm2bels/third_party/prjxray-db/artix7/timings/slicel.sdf",
+      "n_iopaths_averaged": 28,
+      "iopaths_excluded": "CYINIT->{O,CO}0..3 (8 of 36 IOPATHs): CYINIT is the carry-chain's static tie-off/initialization input (tied to a constant or to the fabric CIN at the bottom slice of a chain); it does not toggle every cycle like S and CIN do, so including it would bias the switching-delay proxy toward a rarely-active path.",
+      "mean_delay_ns": 0.3627,
+      "computation": "0.3627 / 0.124 = 2.9251",
+      "cross_check_slicem_dyn_mean": 0.3605,
+      "alternatives_considered": {
+        "all_36_IOPATHs_incl_CYINIT_mean_over_LUT6": 3.2849,
+        "same_bit_S(n)_to_O(n)_only_mean_over_LUT6": 1.7762,
+        "CIN_to_O_only_mean_over_LUT6": 2.2339,
+        "dynamic_paths_fast_min_corner": 2.173
+      },
+      "old_value_rejected": 2.9,
+      "note_on_coincidence": "The recommended value (2.93) happens to be close to the previously-used hand value 2.90; this is NOT the basis for the recommendation (which follows from the dynamic-paths-excl-CYINIT methodology chosen independently) -- it is reported only as an observation."
+    },
+    "note": "The AES design's actual cell population (from netmap.json's own 'cell' field) has exactly three classes: LUT, FF, CARRY4. Earlier work's finer LUT1..LUT6/MUXF7/MUXF8/INV/XORCY/MUXCY hand-dictionary (see artifact/aes/work/netmap_rt.json _meta.L2_CLASS_W) is not used by the current build_netmap.py flow and is superseded here; LUT6 and LUT5 delays were spot-checked in slicel.sdf and are close (LUT6=0.124ns, LUT5 O5 outputs ~0.15-0.154ns depending on input pin) but the current netmap.json does not distinguish LUT5 vs LUT6, so no separate per-size class is defined."
+  },
+  "L3_ROUTE": {
+    "class_level_2constant_model": {
+      "description": "Same two-constant functional form as the rejected model (c_route = C_WIRE*N_wire + C_PIP*N_pip, N_wire=wires+longs, N_pip=pips from netmap.json), with corrected/verified constants.",
+      "C_WIRE": {
+        "old_value": 7955.0,
+        "old_value_verdict": "WRONG. This is the capacitance of chipdb wire class w033 (R=0, C=7955), not any kind of median.",
+        "corrected_value": 7536.0,
+        "provenance": "measured-from-database",
+        "source": "/media/dillibabu/PortableSSD/code/MX_SE_SCA/esl_crosslayer_paper_2026-07-16/chipdb_xc7a35t_classes_2026-07-22.txt header SUMMARY line: 'wire_classes: 127 (126 with C>0) C median=7536'"
+      },
+      "C_PIP": {
+        "old_value": 8473.0,
+        "old_value_verdict": "CORRECT as labelled. Matches the chipdb header ('pip_classes: 268 (49 with C>0) C median=8473') AND is the modal (most frequent) nonzero PIP-class capacitance: [(8473, 14), (8429, 11), (9979, 11)].",
+        "corrected_value": 8473.0,
+        "provenance": "measured-from-database"
+      },
+      "structural_caveat": "Both C_WIRE and C_PIP collapse 127 wire classes and 268 PIP classes into ONE number each -- 126 wire and 48 nonzero PIP classes never enter the per-net result. See SANITY.md."
+    },
+    "R_vs_RC_for_L3": {
+      "question": "Should L3 use per-class C alone (current) or per-class R*C (an alternative that would be dimensionally consistent with the delay-proxy ratios used for C_REG and C_CELL[CARRY4])?",
+      "recommendation": "KEEP C ALONE. Do not switch to R*C.",
+      "physics_framing_adopted": "Switching ENERGY per transition is (1/2) C V^2 and does not depend on R. L3's job in this model is to weight switching-activity counts by a load a net presents to the driver, which is an energy/power proxy -- so C alone is the physically correct quantity for L3, not a compromise. It is L1 (C_REG) and L2 (C_CELL[CARRY4]) that are the compromise: they use DELAY ratios only because prjxray-db's SDF has no register/cell capacitance field to measure directly. The three layers are therefore honestly heterogeneous -- L3 is a real capacitance ratio, L1/L2 are delay-as-RC-proxy ratios -- and the cross-layer power SPLIT (how much of total switching power is attributed to L1 vs L2 vs L3) is not on a common physical footing even though within-layer ranks (Welch |t|, Pearson rho) are scale-invariant and unaffected. This should be stated as an explicit limitation in the paper, not resolved by forcing R*C into L3.",
+      "why_RC_is_rejected_on_data_grounds": {
+        "wire_classes_with_R_eq_0": 71,
+        "wire_classes_total": 127,
+        "wire_R_eq_0_fraction": 0.5591,
+        "pip_classes_with_R_eq_0": 188,
+        "pip_classes_total": 268,
+        "pip_R_eq_0_fraction": 0.7015,
+        "consequence": "R=0 for the majority of BOTH wire (71/127 = 56%) and PIP (188/268 = 70%) classes. An R*C product silently zeroes those classes' capacitance contribution -- a serious artefact, not a refinement. Using the SAME 'take the median across all classes' methodology that produced the (corrected) C_WIRE=7536/C_PIP=8473 constants, the R*C median is: wire R*C median (all classes) = 0, pip R*C median (all classes) = 0.0 -- i.e. LITERALLY ZERO for both, because more than half the classes have R=0. R*C is therefore not usable at the per-class-median level with this database; only a nonzero-only median (5.126e+08 wire, 1.004e+10 pip) is even computable, and that is itself a discretionary exclusion of the R=0 classes with no physical justification (a real net routed through an R=0-class wire/PIP does not have zero delay in reality; R=0 in this table most likely means 'below the fuzzer's measurable resolution / dominated by driver resistance elsewhere', not 'no resistance')."
+      },
+      "candidate_factor_sets": {
+        "C_only_corrected": {
+          "C_WIRE": 7536.0,
+          "C_PIP": 8473,
+          "provenance": "measured-from-database",
+          "status": "RECOMMENDED"
+        },
+        "RC_nonzero_median": {
+          "RC_WIRE": 512624872.0,
+          "RC_PIP": 10041504814.0,
+          "provenance": "derived-ratio (excludes R=0 classes, undocumented physical justification for the exclusion)",
+          "status": "NOT RECOMMENDED -- see why_RC_is_rejected_on_data_grounds"
+        },
+        "RC_all_class_median": {
+          "RC_WIRE": 0,
+          "RC_PIP": 0.0,
+          "provenance": "measured-from-database",
+          "status": "DEGENERATE (=0 for both), NOT USABLE"
+        }
+      },
+      "decisive_correlation_check": {
+        "description": "Per-net c_route recomputed on the real 5527-net netmap.json for each candidate, correlated against raw per-net token count (N_wire+N_pip).",
+        "corr_C_only_corrected_vs_tokencount": 1.0,
+        "corr_C_only_corrected_vs_tokencount_R2": 1.0,
+        "corr_RC_nonzero_median_vs_tokencount": 1.0,
+        "corr_RC_nonzero_median_vs_tokencount_R2": 1.0,
+        "root_cause": "N_wire - N_pip = 1 for 100.0% of all 5527 nets (corr(N_wire,N_pip)=1.000000). Since N_pip = N_wire - 1 almost universally, ANY two-constant model a*N_wire + b*N_pip is affine in a SINGLE variable (N_wire) for essentially the whole dataset, regardless of what a and b are. Switching from C to R*C does NOT add a degree of freedom -- it only rescales the same affine-in-token-count line. This confirms the earlier campaign's finding that class-level L3 is occupancy-aware (counts hops) and not capacitance-aware (does not distinguish which specific wire/PIP classes were used), and the R-vs-RC question does not change that conclusion either way."
+      }
+    },
+    "per_token_model": {
+      "upgrade_attempted": "Map each ROUTING token to its own named wire/PIP and hence its own (measured) capacitance, instead of one of two blanket class-median constants.",
+      "original_blocker_as_stated": "chipdb dump lists 127 wire classes and 268 PIP classes by INDEX ONLY (w000..w126, p000..p267); a ROUTING token cannot be mapped to its class without the nextpnr-xilinx chipdb binary (to decode index->name).",
+      "blocker_status_on_this_machine": "CONFIRMED STILL BLOCKED for the originally-proposed route. `find / -iname '*nextpnr*'` and `find / -iname '*.bin'` were run to completion; oss-cad-suite (/home/dillibabu/oss-cad-suite) ships nextpnr-ice40, -ecp5, -nexus, -machxo2, -himbaechel, -generic, but NO nextpnr-xilinx binary and NO xc7a35t*.bin chipdb exist anywhere on this filesystem. The w000..w126/p000..p267 class *names* remain unrecoverable here.",
+      "alternative_route_used": "prjxray-db per-tile-type JSON files (third_party/prjxray-db/artix7/tile_type_<TYPE>.json) carry NAME-KEYED wire and PIP tables with direct cap/res fields, independent of the nextpnr chipdb binary. This is the route the original blocker note flagged as unconfirmed ('reachable from prjxray-db's name-keyed timing tables') -- it IS reachable, with partial coverage (see below).",
+      "resolve_tokens_py": "/media/dillibabu/PortableSSD/code/MX_SE_SCA/evidence_models_2026-07-29/loadfactors/resolve_tokens.py",
+      "coverage": {
+        "total_tokens": 187413,
+        "resolved_direct": 77131,
+        "resolved_secondary": 0,
+        "unresolved": 110282,
+        "coverage_fraction": 0.4115562954544242,
+        "kind_counts": {
+          "node_site": 28745,
+          "pip_site_edge": 27791,
+          "node": 67725,
+          "pip_cross_tile": 47278,
+          "pip_same_tile": 15874
+        },
+        "unresolved_reasons_top10": [
+          [
+            "SITEWIRE node; site-internal",
+            28745
+          ],
+          [
+            "one endpoint is SITEWIRE (site-internal); not in prjxray-db tile fabric R/C tables",
+            27791
+          ],
+          [
+            "cross-tile arc, source wire not in db",
+            18600
+          ],
+          [
+            "wire LOGIC_OUTS16 not in tile_type_INT_R.json wires{} or as any pip dst",
+            208
+          ],
+          [
+            "wire LOGIC_OUTS20 not in tile_type_INT_R.json wires{} or as any pip dst",
+            192
+          ],
+          [
+            "wire LOGIC_OUTS_L16 not in tile_type_INT_L.json wires{} or as any pip dst",
+            191
+          ],
+          [
+            "wire LOGIC_OUTS21 not in tile_type_INT_R.json wires{} or as any pip dst",
+            169
+          ],
+          [
+            "wire LOGIC_OUTS_L20 not in tile_type_INT_L.json wires{} or as any pip dst",
+            163
+          ],
+          [
+            "wire CLBLM_M_A5 not in tile_type_CLBLM_R.json wires{} or as any pip dst",
+            158
+          ],
+          [
+            "wire CLBLM_M_A1 not in tile_type_CLBLM_R.json wires{} or as any pip dst",
+            157
+          ]
+        ],
+        "nets_fully_resolved": 0,
+        "nets_zero_resolved": 1182,
+        "n_nets": 5527,
+        "mean_per_net_resolution_fraction": 0.292823820531286,
+        "corr_partial_c_vs_tokencount": 0.9928568519707041,
+        "distinct_partial_c_values": 2265,
+        "n_nets_with_ge1_resolved_token": 4345
+      },
+      "verdict": "PARTIALLY ACHIEVABLE, NOT a clean success. 77131 / 187413 ROUTING tokens (41.2%) across all 5527 netmap.json-referenced nets resolve to a named, database-measured capacitance via prjxray-db tile_type_*.json. Coverage is highly uneven: same-tile PIPs resolve at 93.1% (prjxray-db's per-named-PIP in_cap table is nearly complete), but SITEWIRE tokens (site-internal wires at the LUT/FF pins, present on almost every net) resolve at 0% -- prjxray-db's per-tile tables only cover the general routing fabric, not SLICE site-internal wiring, and every net that terminates at a LUT or FF necessarily has a SITEWIRE token. Consequence: 0 of 5527 nets are FULLY resolved; the mean per-net token-resolution fraction is 29.3%. The per-token capacitances computed on the resolvable subset are therefore PARTIAL SUMS, not full net capacitances, and cannot directly replace c_route in netmap.json without a documented fallback for the unresolved ~59% of tokens."
+    }
+  }
+}

@@ -1,0 +1,27 @@
+==========================================================================
+B. RECOVERY (CPA) -- PRINCE round-1, k0^k1, N=1000, 16 nibbles x 16 guesses
+   chance level is 1/16 nibbles at rank one
+==========================================================================
+
+B1. Round-1 cone (64 nets), E = F + eta*G
+    annotation             0.000  0.250  0.500  0.637  0.700  0.850  0.908  1.000
+    L2  cell annotation       16     16     16     16     16     16     16     16
+    L3  routing annotation    16     16     12      8      7      6      6      4
+    FULL cells + routing      16     16     12      7      6      5      5      3
+    (nibbles of 16)        
+
+    activity decomposition of the cone
+    annotation                  T/F      G/T  r(T,HW)  r(G,HW)
+    L2  cell annotation       1.000    0.000   +1.000   +0.000
+    L3  routing annotation    2.090    0.522   +0.463   -0.058
+    FULL cells + routing      2.028    0.507   +0.439   -0.085
+
+B2. Whole-design layer scalar (one power number per trace)
+    the same quantity the detection test scored
+    layer                         nibbles mean |r| true    perm null
+    L1  registers                   1/16       0.0936     1.03 (p95 3)
+    L2  cells (cell annot.)         2/16       0.0314     1.18 (p95 3)
+    L3  routing (rout. annot.)      1/16       0.0371     0.97 (p95 3)
+    L3  routing (full annot.)       0/16       0.0342     1.01 (p95 2)
+
+    wrote an_cpa.npz

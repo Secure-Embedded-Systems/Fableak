@@ -1,0 +1,15 @@
+(ChipWhisperer Other WARNING|File __init__.py:69) ChipWhisperer update available! See https://chipwhisperer.readthedocs.io/en/latest/installing.html for updating instructions
+(ChipWhisperer Target WARNING|File CW305.py:345) Verilog defines not found in default location (/home/dillibabu/.local/lib/python3.8/site-packages/chipwhisperer/../../hardware/victims/cw305_artixtarget/fpga/common/cw305_defines.v).
+Using defines from CW305.py.If this isn't what you want, either add 'slurp=False', or provide defines location in 'defines_files'
+programmed: True
+target clock 6000228, clkgen 24000000 locked True, adc 96003753 locked True
+  1000
+  2000
+  3000
+  4000
+  5000
+captured 5000 rejected 0 range -0.307 0.129
+mean trace:
+[ 0.11  0.11  0.12  0.11  0.11 -0.15 -0.26 -0.27 -0.24 -0.19 -0.13 -0.07 -0.02  0.02  0.06  0.08  0.1   0.11  0.12  0.11  0.1  -0.15 -0.26 -0.26 -0.23 -0.18 -0.13 -0.07 -0.01  0.02  0.06  0.08  0.1   0.11  0.12  0.11  0.1  -0.15 -0.25 -0.26 -0.23
+ -0.18 -0.12 -0.06 -0.01  0.02  0.06  0.08  0.1   0.11  0.12  0.11  0.1   0.02 -0.02 -0.03 -0.03 -0.02 -0.    0.01  0.03  0.03  0.04  0.05  0.06  0.06  0.07  0.07  0.07 -0.03 -0.07 -0.07 -0.06 -0.04 -0.02  0.01  0.03  0.03  0.05  0.06  0.07  0.07
+  0.07  0.07  0.07 -0.02 -0.07 -0.07 -0.06 -0.04 -0.02  0.    0.03  0.03  0.05  0.06]

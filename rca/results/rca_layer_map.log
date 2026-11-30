@@ -1,0 +1,9 @@
+columns: L1 | L2 eta=0 | L2 eta=1 | L3 eta=0 | L3 eta=1   (mean transitions, |r| with the summed CPA hypothesis)
+State register         64.1 (1.00)         -                -                -                -       
+S-box logic               -            442.0 (0.06)     686.2 (0.22)     442.0 (0.06)    1233.6 (0.53)
+MixColumns                -            106.9 (0.02)     297.8 (0.07)     106.9 (0.02)     521.2 (0.15)
+AddRoundKey               -            102.8 (0.01)     416.0 (0.08)     102.8 (0.01)     532.0 (0.10)
+Input registers        77.9 (0.03)         -                -                -                -       
+S-box, round 1            -             31.9 (1.00)      31.9 (1.00)      31.9 (1.00)      66.7 (0.44)
+M-layer, round 1          -             31.9 (0.02)      31.9 (0.02)      31.9 (0.02)      94.3 (0.43)
+Later rounds              -           1023.7 (0.02)    8135.0 (0.03)    1023.7 (0.02)   15507.2 (0.05)

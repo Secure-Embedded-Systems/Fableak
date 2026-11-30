@@ -1,0 +1,400 @@
+(SAIFILE
+(SAIFVERSION "2.0")
+(DIRECTION "backward")
+(DESIGN cw305_top)
+(DATE "2026-09-23 01:08")
+(VENDOR "FabLeak")
+(PROGRAM_NAME "vcd2saif_layers.py")
+(VERSION "1.0")
+(DIVIDER / )
+(TIMESCALE 1 ps)
+(DURATION 20000)
+(INSTANCE cw305_top
+  (NET
+    (aes_core.sbb_i[121]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[56]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[59]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[57]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[113]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[17]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[105]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[25]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[115]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[27]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[24]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[120]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[40]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[123]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[112]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[58]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[48]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[124]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[104]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[32]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[19]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[16]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[107]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[41]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[60]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[34]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[96]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[0]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[35]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[8]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[97]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[49]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[43]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[33]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[127]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[116]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[52]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[28]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[20]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[36]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[63]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[99]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[2]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[3]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[51]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[44]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[100]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[4]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[31]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[1]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[81]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[108]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[84]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[102]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[92]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[98]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[23]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[12]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[5]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[106]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[122]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[126]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[68]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[103]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[7]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[55]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[39]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[15]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[67]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[50]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[26]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[18]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[72]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[64]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[11]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[75]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[80]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[83]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[91]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[89]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[62]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[94]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[65]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[117]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[85]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[118]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[87]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[76]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[30]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[70]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[22]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[71]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[114]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[82]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[66]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[45]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[90]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[88]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[73]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[9]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[47]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[95]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[38]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[6]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[101]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[42]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[125]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[53]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[21]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[110]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[119]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[79]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[74]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[111]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[86]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[46]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[69]
+      (T0 20000) (T1 0) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[37]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[14]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[77]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[10]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[29]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[61]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[78]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[54]
+      (T0 20000) (T1 0) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[109]
+      (T0 0) (T1 20000) (TX 0) (TC 0) (IG 0)
+    )
+    (aes_core.sbb_i[93]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+    (aes_core.sbb_i[13]
+      (T0 0) (T1 20000) (TX 0) (TC 1) (IG 0)
+    )
+  )
+)
+)

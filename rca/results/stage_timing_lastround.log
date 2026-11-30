@@ -1,0 +1,26 @@
+
+interconnect-delay run, trace 0, final-round cycle: transitions per operation
+operation                         nets  trans   first  median    last   per 5 ns sample
+state register                      65     65       0       0       0   [65, 0, 0, 0]
+key register                       124    124       0       0       0   [124, 0, 0, 0]
+ciphertext and other registers      71     71       0       0       0   [71, 0, 0, 0]
+control register                     1      1       0       0       0   [1, 0, 0, 0]
+SubBytes                           677   1242     150    2085    4974   [1242, 0, 0, 0]
+ShiftRows and MixColumns           197    494     744    3489    6521   [434, 60, 0, 0]
+AddRoundKey                        259    552       0    3430    8455   [460, 92, 0, 0]
+key schedule                       506    872     150    2608    9075   [709, 163, 0, 0]
+other                               15     15       0     584    4089   [15, 0, 0, 0]
+
+cell-delay run, trace 0, final-round cycle: transitions per operation
+operation                         nets  trans   first  median    last   per 5 ns sample
+state register                      65     65       0       0       0   [65, 0, 0, 0]
+key register                       124    124       0       0       0   [124, 0, 0, 0]
+ciphertext and other registers      71     71       0       0       0   [71, 0, 0, 0]
+control register                     1      1       0       0       0   [1, 0, 0, 0]
+SubBytes                           535    705     116     275     697   [705, 0, 0, 0]
+ShiftRows and MixColumns           174    307     123     615     991   [307, 0, 0, 0]
+AddRoundKey                        214    386     116     615    1141   [386, 0, 0, 0]
+key schedule                       488    772     116     519    1119   [772, 0, 0, 0]
+other                               15     15     123     123     301   [15, 0, 0, 0]
+
+all nets by operation: {'other': 1350, 'AddRoundKey': 380, 'key schedule': 986, 'SubBytes': 925, 'state register': 128, 'control register': 6, 'ciphertext and other registers': 1141, 'key register': 397, 'ShiftRows and MixColumns': 214}

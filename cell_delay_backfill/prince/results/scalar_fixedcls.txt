@@ -1,0 +1,15 @@
+whole-design scalars, N=1000, same plaintexts as the paper campaign
+  check: paper-definition L2 from this capture == stored n1000_l2 S[:,1]: True
+  sim                        scalar           max|t|  null p95   nib@0  mean / notes
+  L2 sim, paper SDF          L2                 2.62      3.35     2/16  mean 17843.0 (no CARRY4 nets)
+  L2 sim, paper SDF          L2                 2.62      3.36     2/16  mean 17889.8 (CARRY4 nets in)
+  L2 sim, paper SDF          CARRY4 output transitions/trace 16.00 (max 16); MUXF7/8 output transitions/trace 1.00 (max 1)
+  L2 sim, paper SDF          corr(L2 without, L2 with CARRY4 nets) = 1.000000
+  L2 sim, backfilled         L2                 2.62      3.36     2/16  mean 17843.0 (no CARRY4 nets)
+  L2 sim, backfilled         L2                 2.62      3.40     2/16  mean 17913.2 (CARRY4 nets in)
+  L2 sim, backfilled         CARRY4 output transitions/trace 24.00 (max 24); MUXF7/8 output transitions/trace 1.00 (max 1)
+  L2 sim, backfilled         corr(L2 without, L2 with CARRY4 nets) = 1.000000
+  L3 sim (routing)           L3                 6.64      3.37     1/16  mean 192850950.0 (no CARRY4 nets)
+  L3 sim (routing)           L3                 6.64      3.34     1/16  mean 193077030.0 (CARRY4 nets in)
+  L3 sim (routing)           CARRY4 output transitions/trace 30.00 (max 30); MUXF7/8 output transitions/trace 1.00 (max 1)
+  before vs backfilled L2 sim: paper-def scalars identical: True ; with-CARRY4 scalars identical: False ; carry toggles identical: False

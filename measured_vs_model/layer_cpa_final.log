@@ -1,0 +1,12 @@
+L1 fit on 10000 simulated traces: held-out r 1.000, bit weights min 1.00 max 1.00 (relative to mean)
+L2 fit on  4159 simulated traces: held-out r 0.348, bit weights min -2.68 max 6.50 (relative to mean)
+L3 fit on 10000 simulated traces: held-out r 0.559, bit weights min -0.37 max 3.77 (relative to mean)
+measured N=1000  hypothesis from L1:  8/16 bytes  ranks [21, 60, 4, 1, 0, 1, 0, 9, 0, 0, 3, 0, 5, 0, 0, 0]
+measured N=1000  hypothesis from L2:  3/16 bytes  ranks [0, 89, 28, 23, 108, 2, 161, 10, 54, 1, 16, 0, 7, 30, 0, 4]
+measured N=1000  hypothesis from L3:  5/16 bytes  ranks [7, 47, 9, 3, 2, 0, 2, 7, 2, 0, 11, 17, 3, 0, 0, 0]
+measured N=2000  hypothesis from L1: 14/16 bytes  ranks [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+measured N=2000  hypothesis from L2:  9/16 bytes  ranks [76, 108, 2, 1, 47, 0, 138, 0, 240, 0, 0, 0, 0, 0, 0, 0]
+measured N=2000  hypothesis from L3: 14/16 bytes  ranks [0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 1, 0, 0, 0, 0, 0]
+measured N=5000  hypothesis from L1: 16/16 bytes  ranks [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+measured N=5000  hypothesis from L2: 14/16 bytes  ranks [127, 0, 0, 0, 118, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+measured N=5000  hypothesis from L3: 16/16 bytes  ranks [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]

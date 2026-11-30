@@ -1,0 +1,13 @@
+AES-P1, ciphertext-load cycle, N = 2000, unweighted transition counts, recovered key bytes (mean |r| of the correct key)
+nets                       delays          functional     glitches          all
+SubBytes                   cell             0 (0.023)    3 (0.053)    5 (0.054)
+SubBytes                   interconnect     0 (0.023)   16 (0.131)   16 (0.129)
+ShiftRows and MixColumns   cell             0 (0.023)    1 (0.029)    1 (0.028)
+ShiftRows and MixColumns   interconnect     0 (0.023)    2 (0.043)    2 (0.044)
+AddRoundKey                cell             0 (0.016)    0 (0.021)    0 (0.025)
+AddRoundKey                interconnect     0 (0.016)    1 (0.032)    2 (0.031)
+all logic nets             cell             0 (0.022)    4 (0.048)    4 (0.053)
+all logic nets             interconnect     0 (0.022)   14 (0.116)   15 (0.116)
+all but SubBytes           cell             0 (0.022)    1 (0.027)    1 (0.027)
+all but SubBytes           interconnect     0 (0.022)    3 (0.042)    3 (0.044)
+state register (control): 16 (0.244)

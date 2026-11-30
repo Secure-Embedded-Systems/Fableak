@@ -1,0 +1,5 @@
+routed-json placed cells: 5435
+fasm2bels phys instances indexed: 6640
+SDF INTERCONNECT arcs: total=25545  mapped=19478  (76.2%)
+unmapped by class: {'iob/pad': 102, 'internal': 5965}
+wrote /media/dillibabu/PortableSSD/code/MX_SE_SCA/aes_seed2_2026-09-21/flow/cw305_sdfrun_phys.sdf

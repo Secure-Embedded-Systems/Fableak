@@ -1,0 +1,8 @@
+PoI net set = LUT outputs driving the 128 state FFs: 128 nets
+  L2 PoI whole             max|t| 3.18 (null p95 3.51)   CPA  0/16 mean rank 162.31   r(L1)=+0.0080
+  L2 PoI function-only     max|t| 3.20 (null p95 3.59)   CPA  0/16 mean rank 125.44   r(L1)=-0.0249
+  L2 PoI glitch-only       max|t| 2.74 (null p95 3.52)   CPA  0/16 mean rank 152.19   r(L1)=+0.0182
+  L3 PoI whole             max|t| 4.39 (null p95 3.48)   CPA  0/16 mean rank 131.31   r(L1)=+0.0077
+  L3 PoI function-only     max|t| 3.20 (null p95 3.59)   CPA  0/16 mean rank 125.44   r(L1)=-0.0249
+  L3 PoI glitch-only       max|t| 3.56 (null p95 3.60)   CPA  0/16 mean rank 126.25   r(L1)=+0.0162
+  glitch share on PoI set: L2 0.853  L3 0.898

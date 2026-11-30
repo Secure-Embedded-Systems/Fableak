@@ -1,0 +1,43 @@
+============================================================================
+L2   cell delays (IOPATH)   (prince_cw305_l2_iopath.sdf)
+============================================================================
+  IOPATH  (cell)             15672 arcs,    14 distinct values, range 115..157 ps
+      most frequent: 123 ps x9021 (57.6%), 151 ps x1494 (9.5%), 150 ps x1353 (8.6%), 119 ps x728 (4.6%), 149 ps x702 (4.5%)
+      all values: [115, 116, 118, 119, 123, 145, 148, 149, 150, 151, 152, 153, 156, 157] ps
+  INTERCONNECT (routing)   none
+
+============================================================================
+L3   routing delays (INTERCONNECT)   (prince_cw305_phys.sdf)
+============================================================================
+  IOPATH  (cell)           none
+  INTERCONNECT (routing)     15197 arcs,  1100 distinct values, range 0..3730 ps
+      most frequent: 150 ps x2047 (13.5%), 0 ps x972 (6.4%), 25 ps x448 (2.9%), 720 ps x439 (2.9%), 675 ps x425 (2.8%)
+      percentiles 5/25/50/75/95: [0, 384, 764, 1215, 2085] ps
+      zero-delay arcs: 972 (6.4%)
+
+============================================================================
+FULL cells + routing   (prince_cw305_full.sdf)
+============================================================================
+  IOPATH  (cell)             15672 arcs,    14 distinct values, range 115..157 ps
+      most frequent: 123 ps x9021 (57.6%), 151 ps x1494 (9.5%), 150 ps x1353 (8.6%), 119 ps x728 (4.6%), 149 ps x702 (4.5%)
+      all values: [115, 116, 118, 119, 123, 145, 148, 149, 150, 151, 152, 153, 156, 157] ps
+  INTERCONNECT (routing)     15197 arcs,  1100 distinct values, range 0..3730 ps
+      most frequent: 150 ps x2047 (13.5%), 0 ps x972 (6.4%), 25 ps x448 (2.9%), 720 ps x439 (2.9%), 675 ps x425 (2.8%)
+      percentiles 5/25/50/75/95: [0, 384, 764, 1215, 2085] ps
+      zero-delay arcs: 972 (6.4%)
+
+============================================================================
+Against Table I of the letter (PRINCE column)
+============================================================================
+  distinct cell delays      claimed 14      measured 14 OK
+  most frequent cell delay  claimed 123 ps  measured 123 ps OK
+  cell delay range          claimed 116-153 ps  measured 115-157 ps
+  distinct routing delays   claimed 1100    measured 1100 OK
+  routing delay range       claimed 0-3730 ps   measured 0-3730 ps OK
+
+  Spread available to open a glitch window at one cell:
+    cell annotation   : max-min =   42 ps over 14 distinct values
+    routing annotation: max-min = 3730 ps over 1100 distinct values
+    Routing therefore supplies roughly 89x the arrival skew that
+    cell delay does, which is why the depth-2 cone glitches under
+    routing timing and is glitch-free under cell timing.

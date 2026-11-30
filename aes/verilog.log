@@ -1,0 +1,17 @@
+OSS_CVC_7.00b-x86_64-rhel6x of 07/07/14 (Linux-elf).
+Copyright (c) 1991-2014 Tachyon Design Automation Corp.
+  All Rights reserved.  Licensed software subject to prohibitions and
+  restrictions.  See OSS CVC artistic license included with release.
+Today is Sun Jul 19 11:52:10 2026.
+Elaborating source file "rtl/tb_single.sv"
+Elaborating source file "work/aes_xil.v"
+Elaborating source file "work/cvc_cells.v"
+**rtl/tb_single.sv(14) WARN** [531] dut(aes128) explicit connection list fewer ports 9 connected than type's 10
+Highest level modules:
+tb_trace
+GND
+VCC
+
+  EXECUTABLE SAVED TO 'cvcsim'.
+
+End of OSS_CVC_7.00b-x86_64-rhel6x at Sun Jul 19 11:52:15 2026 (elapsed 4.5 seconds).

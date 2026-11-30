@@ -1,0 +1,17 @@
+==========================================================================
+A. LEAKAGE DETECTION -- PRINCE, N=1000, 64 transition-bit partitions, 1000 permutations
+==========================================================================
+  layer     what it scores               max|t|   null p95   null p99   verdict
+  L1        registers, HD                  7.87       3.35       3.70   LEAKS
+  L2        cells, cell annotation         2.50       3.35       3.77   no detection
+  L3        routing, routing annot.        2.59       3.34       3.84   no detection
+  L3-full   routing, both annot.           3.10       3.34       3.70   no detection
+
+  With the L1 trace regressed out (does the layer detect on its own?)
+  L2        residual after L1              2.52       3.42              no detection
+  L3        residual after L1              2.48       3.41              no detection
+  L3-full   residual after L1              3.06       3.33              no detection
+
+  r(L1, L2      ) = -0.0163   ->  L1 explains 0.0% of its variance
+  r(L1, L3      ) = +0.0685   ->  L1 explains 0.5% of its variance
+  r(L1, L3-full ) = +0.0558   ->  L1 explains 0.3% of its variance
